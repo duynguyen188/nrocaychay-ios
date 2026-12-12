@@ -1,0 +1,46 @@
+name: build-ipa
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ipa:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare
+        run: |
+          cd app
+          cat Libraries/libiPhone-lib.a.part* > Libraries/libiPhone-lib.a
+          rm Libraries/libiPhone-lib.a.part*
+          echo "28e7693057b2a4c86914ab28ce95debb027524bcf3f79d67673580f8bfaf9412  Libraries/libiPhone-lib.a" | shasum -a 256 -c -
+          chmod -R u+x Il2CppOutputProject/IL2CPP/build *.sh
+          xcodebuild -version
+      - name: Build (unsigned)
+        run: |
+          set -o pipefail
+          xcodebuild -project app/Unity-iPhone.xcodeproj -scheme Unity-iPhone -configuration Release \
+            -sdk iphoneos -destination "generic/platform=iOS" -derivedDataPath "$RUNNER_TEMP/dd" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            DEBUG_INFORMATION_FORMAT=dwarf COMPILER_INDEX_STORE_ENABLE=NO build > build.log 2>&1 \
+            || { grep -nE "error:|Undefined symbols|ld: " build.log | head -100; tail -60 build.log; exit 1; }
+      - name: Pack IPA
+        run: |
+          APP=$(find "$RUNNER_TEMP/dd/Build/Products/Release-iphoneos" -maxdepth 1 -name "*.app" | head -1)
+          test -d "$APP"
+          mkdir Payload && cp -R "$APP" Payload/
+          zip -qry NROCAYCHAY_unsigned.ipa Payload
+          ls -la NROCAYCHAY_unsigned.ipa "Payload/$(basename "$APP")" "Payload/$(basename "$APP")/Frameworks"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NROCAYCHAY_ipa
+          path: NROCAYCHAY_unsigned.ipa
+          retention-days: 7
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-log
+          path: build.log
+          retention-days: 7

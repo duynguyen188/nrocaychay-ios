@@ -1,0 +1,1248 @@
+// NROCAYCHAY iOS: implementation of nro_mod.h. Included once, at the end of Assembly-CSharp__8.cpp.
+#include "nro_mod.h"
+#include "il2cpp-api.h"
+#include <string.h>
+
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F;
+struct DirectoryInfo_tEAEEC018EB49B4A71907FFEAFE935FAA8F9C1FE2;
+struct Main_t6125012C4D88701077DD3C4660130C5535730E1E;
+struct Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D;
+struct SpineGiftPopupGuiOverlay_tA9362CB8150BA72D7655B1379A02B0DCE78F80C4;
+struct SpineGiftPopupSequence_tF8A2B22FC798B2137674074350E5DA9DF27874CE;
+struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700;
+struct Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F;
+struct bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD;
+struct br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF;
+struct dl_t0E1D0A1C79E829D5BF678F79F3355B9C1498CEB1;
+struct dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8;
+struct eg_t03C8D25E3CBB4588EFFC4E752D3A8082772A6C76;
+struct fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669;
+struct fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC;
+struct fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F;
+struct gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315;
+struct ha_t123F82CE697135A54BDC07003C039B6D00A26877;
+struct hy_t4B2D3EB819928FBEFABF671C46351057121CEE34;
+struct if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A;
+struct jb_t651F47C07C9AE415A769F45484E2E11A29613AE5;
+struct String_t;
+IL2CPP_EXTERN_C RuntimeClass* Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Main2_tB9B179DAFACE6D1676908E0B0FF0195406463256_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* eb_t0D511E492A3A1150C37E5DEFDF419235734DEA82_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* eo_tDAD39B150BE7A8666A9546717C995FD64B41B048_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* gf_t78001BD8B33B1A32786535A65C8306F7841497AF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ha_t123F82CE697135A54BDC07003C039B6D00A26877_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ib_t74282B44F582BEE7E1BCC02D0599A153800DEDA2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* jb_t651F47C07C9AE415A769F45484E2E11A29613AE5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* kh_tD0CE86108C526F9178CB43B1B6CC93811D636D42_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* lk_tF726E2442BF86DA116ABDFD53EF2FCB0FD80FC3A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* lm_tF4A29952BF2CEBAF4D301F1DF318B8770E41D961_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* lo_tD793B78FB5AD91279F02C9C21D2870AF9709A90F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* lz_t5E4F8232A248AF81BBEADEDCEFE55D3AEE3357AF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* mo_t6E5EB09905C5B9961CB7E9A746C88B4BBA5DF012_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* nr_tA3340F45012E366D672ACC158F5F12E9EE686EAB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ov_t6E9C9AF76DE9063595A36767AD694D6FEFB45E2D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* pu_t3D01B9061E877954A8C2A6E6950034D2CAB85295_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* qb_t97DA14CB454FF819C5C77273820372A242FACCB8_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* qe_t7A252B62FA90379C0DF6C67C7E5AFB1E6DBA5288_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral65C362B8857447DBB8A2FB10864886FC66F8CD3E;
+IL2CPP_EXTERN_C String_t* _stringLiteral745372BC5398F86F16BC2CA77C34A67E849BBEA6;
+IL2CPP_EXTERN_C String_t* _stringLiteralA15C898F015A9B0BC3268E8883CD03008A56DE26;
+IL2CPP_EXTERN_C String_t* _stringLiteralEEEC6BDB9F98FE3A328F6B13E78E1A6F772F88E5;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisSpineGiftPopupSequence2_tA6F12ADE3A76442E04002E2964E73C73367F7BD1_m7C859250BDB5AFB1E3E35E78111A110B00EFF16F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisSpineGiftPopupGuiOverlay2_t0FEEE89C1DF2CAC0C0DA0B85F00FF1425C148A21_m9275E4773AFFF2C6FF6CB1B6D2BDCE0166002458_RuntimeMethod_var;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Application_get_persistentDataPath_mC58BD3E1A20732E0A536491DBCAE6505B1624399 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DirectoryInfo_tEAEEC018EB49B4A71907FFEAFE935FAA8F9C1FE2* Directory_CreateDirectory_m16EC5CE8561A997C6635E06DC24C77590F29D94F (String_t* ___0_path, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Graphics_DrawTexture_m3A59D4F8533A5C833090389AF5CDF3A7BDE31F2C (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___0_screenRect, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___1_texture, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___2_sourceRect, int32_t ___3_leftBorder, int32_t ___4_rightBorder, int32_t ___5_topBorder, int32_t ___6_bottomBorder, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_Equals_m3354EFE6393BED8DD6E18F69BEA131AAADCC622D (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Thread_Sleep_m71DE163765BF465EC4A0163F2ED4D43143094549 (int32_t ___0_millisecondsTimeout, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void Thread_Start_m2230799AA331CA9ACEF49D5500281D0C1A9F72FA (Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD* bo_bgl_m8DBDBA08C92C16CEEA2AF2F030445EA418EDEB50 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD* bo_bgm_m09009F4832FD5961A8484190EAC420FC77073CE2 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* br_bnk_m6CC49E7F057C5FCF90A321DCE1BEA6D37511364D (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* dk_byk_mB5A680601446C771E9F0D5E78790FC9CD42D4ECB (String_t* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dl_bzc_m51018D13A9617BFDF77D7E51B98B7C09575D3260 (dl_t0E1D0A1C79E829D5BF678F79F3355B9C1498CEB1* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void eg_addInfo_m0BE8A8961EE3CE599B32B1289210F66A2A4D84AB (eg_t03C8D25E3CBB4588EFFC4E752D3A8082772A6C76* __this, String_t* ___0_s, int32_t ___1_Type, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fi_cpv_m7BB69D007C84E47121109A5770ED0D7763722629 (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, String_t* ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fi_cpy_m957AB7A9CAE1AA9B2762E23A9A634CF88A3F9A21 (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, String_t* ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___5_f, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___6_g, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fi_cqb_mB8A53EBF0A15D8592E3209C610041DD4805275BC (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, String_t* ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* ___5_f, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fi_cqi_mD15AF5CB91679FD52D6BE9EBA4FF8474903461E0 (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* __this, String_t* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fi_cql_mDE5E9E4F25622340D90429AAC56E23E587E1F9E8 (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_cqt_mE46E68401D45A4640F021B427441FF80A4F7D6D9 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, int32_t ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_crc_m4E15D805ABE4DA8D3FAEC0CF74A3B1DC0935A814 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, int32_t ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_crd_m1BAF2D47500228DB31697154E9B8EA974BC7E6D8 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, int32_t ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_cro_mD7F476E16C25D9AD37E42F85A5E85ACCF14EFF95 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* fu_cvm_m1DE158988424F9E1BCE8B72BD5A03B2AA15F4BB0 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fu_dkg_m22D29614CA7A1AE417F4F20F0F204C41F555317F (fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* __this, br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* ___0_a, String_t* ___1_b, String_t* ___2_c, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gi_dol_mF1DF599BDD85E18EF7C2124D893894ED70215CAD (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t gn_dps_m6265D25325F622CAF54E274137328528C93505AB (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t gn_dpy_m580762A9925B996B8AC1A10BCF9C30620542EEBE (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t gn_dqa_m4792FD73BDF0EF200B42D947FB0526C741F3CBA2 (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t gn_dqb_m7EC0CBC091F21FD781342A9AFD037C996CAC4DFC (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* ha_ebl_mE4F7BB03BF47F98A7ECD354B6782091AA0B3112E (int32_t ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_ecz_m498986941B8E386F064D59704C97DF67ABCA87F2 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edm_m5679745F4F639667732FEC23BEA576D101A44288 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hk_ejt_mCA6CB3100C26D4B8C6B982D334B5CBF5CBCC5AE7 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, int32_t ___5_f, bool ___6_g, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_etz_mBFA8F24A209A3A19CB99D1A3EE8A3EBE34A6B280 (hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* __this, int8_t ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void jb_fbf_mCBED6DE1A418929855F7FDD847D32E7B9D8251EF (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* __this, int32_t ___0_a, const RuntimeMethod* method);
+
+#define NRO_AT(T, p, o) (*(T*)((char*)(p) + (o)))
+#define NRO_META(v) il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&(v))
+
+// Field offsets are those of the managed classes on a 64-bit target.
+
+static inline char* nro_sf(RuntimeClass* k)
+{
+	il2cpp_codegen_runtime_class_init_inline(k);
+	return (char*)il2cpp_codegen_static_fields_for(k);
+}
+
+static inline String_t* nro_str(const char* s) { return (String_t*)il2cpp_string_new(s); }
+static inline int32_t nro_strlen(String_t* s) { return s ? NRO_AT(int32_t, s, 0x10) : 0; }
+static inline uint16_t nro_chr(String_t* s, int32_t i) { return NRO_AT(uint16_t, s, 0x14 + 2 * i); }
+static inline int32_t nro_arrlen(void* a) { return (int32_t)NRO_AT(uintptr_t, a, 0x18); }
+
+static inline void nro_setref(void* where, void* v)
+{
+	*(void**)where = v;
+	Il2CppCodeGenWriteBarrier((void**)where, v);
+}
+
+// ======================================================================
+//  two tabs: the static data of these classes exists twice
+// ======================================================================
+struct NroName { const char* ns; const char* outer; const char* name; };
+static const NroName NRO_NAMES[] = {
+	{ "", NULL, "bb" },
+	{ "", NULL, "bg" },
+	{ "", NULL, "bh" },
+	{ "", NULL, "bi" },
+	{ "", NULL, "bj" },
+	{ "", NULL, "bl" },
+	{ "", NULL, "bn" },
+	{ "", NULL, "bo" },
+	{ "", NULL, "bq" },
+	{ "", NULL, "br" },
+	{ "", NULL, "bs" },
+	{ "", NULL, "bu" },
+	{ "", NULL, "bw" },
+	{ "", NULL, "ca" },
+	{ "", NULL, "cb" },
+	{ "", NULL, "cc" },
+	{ "", NULL, "cd" },
+	{ "", NULL, "ce" },
+	{ "", NULL, "ci" },
+	{ "", NULL, "cm" },
+	{ "", NULL, "cn" },
+	{ "", NULL, "co" },
+	{ "", NULL, "cq" },
+	{ "", NULL, "ct" },
+	{ "", NULL, "cv" },
+	{ "", NULL, "dc" },
+	{ "", NULL, "df" },
+	{ "", NULL, "dk" },
+	{ "", NULL, "dl" },
+	{ "", NULL, "dn" },
+	{ "", NULL, "dq" },
+	{ "", NULL, "dr" },
+	{ "", NULL, "dw" },
+	{ "", NULL, "ec" },
+	{ "", NULL, "ed" },
+	{ "", NULL, "ee" },
+	{ "", NULL, "eg" },
+	{ "", NULL, "en" },
+	{ "", NULL, "ep" },
+	{ "", NULL, "eu" },
+	{ "", NULL, "ew" },
+	{ "", NULL, "fa" },
+	{ "", NULL, "fb" },
+	{ "", NULL, "Main" },
+	{ "", NULL, "fd" },
+	{ "", NULL, "Menu" },
+	{ "", NULL, "fi" },
+	{ "", NULL, "fj" },
+	{ "", NULL, "fl" },
+	{ "", NULL, "fm" },
+	{ "", "fu", "<>c" },
+	{ "", NULL, "fu" },
+	{ "", NULL, "gb" },
+	{ "", NULL, "gc" },
+	{ "", NULL, "gd" },
+	{ "", NULL, "gf" },
+	{ "", NULL, "gg" },
+	{ "", NULL, "gi" },
+	{ "", NULL, "gl" },
+	{ "", NULL, "gs" },
+	{ "", NULL, "gt" },
+	{ "", NULL, "gw" },
+	{ "", NULL, "gy" },
+	{ "", NULL, "ha" },
+	{ "", NULL, "hj" },
+	{ "", NULL, "hk" },
+	{ "", NULL, "hn" },
+	{ "", NULL, "ho" },
+	{ "", NULL, "hq" },
+	{ "", NULL, "hr" },
+	{ "", NULL, "hs" },
+	{ "", "hv", "<>c" },
+	{ "", NULL, "hv" },
+	{ "", NULL, "hy" },
+	{ "", NULL, "il" },
+	{ "", NULL, "io" },
+	{ "", NULL, "iq" },
+	{ "", NULL, "ir" },
+	{ "", NULL, "it" },
+	{ "", NULL, "iv" },
+	{ "", NULL, "iz" },
+	{ "", NULL, "ja" },
+	{ "", NULL, "jb" },
+	{ "", NULL, "jc" },
+	{ "", NULL, "jd" },
+	{ "", NULL, "jf" },
+	{ "Assets.src.g", NULL, "rz" },
+	{ "Assets.src.g", NULL, "sa" },
+	{ "Assets.src.g", NULL, "ImageSource" },
+	{ "Assets.src.g", NULL, "Mabu" },
+	{ "Assets.src.g", NULL, "se" },
+	{ "Mod.XMAP", NULL, "yw" },
+	{ "Mod.XMAP", NULL, "yz" },
+	{ "Mod.XMAP", NULL, "za" },
+	{ "Mod.XMAP", NULL, "zc" },
+	{ "Mod.XMAP", NULL, "zf" },
+	{ "Mod.XMAP", "zg", "<>c" },
+	{ "Mod.XMAP", NULL, "zg" },
+	{ "", NULL, "bv" },
+	{ "", NULL, "do" },
+	{ "", NULL, "dp" },
+	{ "", NULL, "VoiceChat" },
+	{ "", NULL, "gn" },
+	{ "", NULL, "hi" },
+};
+enum { NRO_N = sizeof(NRO_NAMES) / sizeof(NRO_NAMES[0]) };
+
+struct NroAlt { void* sf; uint32_t exc; uint32_t started; uint32_t finished; size_t thread; };
+static RuntimeClass* nro_kl[NRO_N];
+static NroAlt nro_alt[NRO_N];           // data of the tab that is not live
+
+struct NroData { int32_t flag; int32_t state; int32_t maxlen; int64_t interval[2]; };
+static NroData nro_d[2];
+#define NRO_D nro_d[nro_live ? 1 : 0]
+
+// references held by this code, in memory the garbage collector scans
+struct NroRefs { String_t* title[2]; void* labels; String_t* use; String_t* lbl1; void* parked; };
+static NroRefs* nro_refs;
+
+volatile int32_t nro_live = 0;
+static int32_t nro_lock = 0;            // 0 free, 1 switching tabs, 2 a worker thread is running
+static volatile int32_t nro_ready = 0;
+static int32_t nro_worker_tab = 0;
+static int32_t nro_dlg_on = 0;
+static int32_t nro_any = 0;             // 1: letters, 0: digits only
+RuntimeClass* volatile nro_k_qb = NULL;
+RuntimeClass* volatile nro_k_qe = NULL;
+RuntimeClass* volatile nro_p1_dl = NULL;
+RuntimeClass* volatile nro_p1_dk = NULL;
+RuntimeClass* volatile nro_p1_Main = NULL;
+RuntimeClass* volatile nro_p1_hv = NULL;
+RuntimeClass* volatile nro_p1_dn = NULL;
+static RuntimeClass* nro_f1_cb = NULL;
+static RuntimeClass* nro_f2_cb = NULL;
+
+// UnloadUnusedAssets only looks at the static fields in place, so the objects of the
+// parked tab are also listed in an array that hangs from a class the game never uses.
+struct NroRef { int32_t k; int32_t off; };
+static NroRef* nro_rf = NULL;
+static int32_t nro_rfn = 0;
+
+static void nro_park()
+{
+	if (!nro_refs || !nro_refs->parked)
+		return;
+	void** dst = (void**)((char*)nro_refs->parked + 0x20);
+	for (int32_t i = 0; i < nro_rfn; i++)
+	{
+		void* v = NRO_AT(void*, nro_alt[nro_rf[i].k].sf, nro_rf[i].off);
+		if (dst[i] != v)
+			nro_setref(&dst[i], v);
+	}
+	char* ov = (char*)ov_t6E9C9AF76DE9063595A36767AD694D6FEFB45E2D_il2cpp_TypeInfo_var->static_fields;
+	if (NRO_AT(void*, ov, 0x168) != nro_refs->parked)
+		nro_setref(ov + 0x168, nro_refs->parked);
+}
+
+static void nro_toggle()
+{
+	for (int32_t i = 0; i < NRO_N; i++)
+	{
+		RuntimeClass* k = nro_kl[i];
+		NroAlt a = nro_alt[i];
+		nro_alt[i].sf = k->static_fields;
+		nro_alt[i].exc = k->initializationExceptionGCHandle;
+		nro_alt[i].started = k->cctor_started;
+		nro_alt[i].finished = k->cctor_finished_or_no_cctor;
+		nro_alt[i].thread = k->cctor_thread;
+		k->static_fields = a.sf;
+		k->initializationExceptionGCHandle = a.exc;
+		k->cctor_started = a.started;
+		k->cctor_finished_or_no_cctor = a.finished;
+		k->cctor_thread = a.thread;
+	}
+	__atomic_thread_fence(__ATOMIC_SEQ_CST);
+	__atomic_store_n(&nro_live, nro_live ? 0 : 1, __ATOMIC_SEQ_CST);
+	nro_park();
+}
+
+static void nro_switch()
+{
+	if (!nro_ready)
+		return;
+	for (int32_t spin = 0; ; spin++)
+	{
+		int32_t want = 0;
+		if (__atomic_compare_exchange_n(&nro_lock, &want, 1, false, __ATOMIC_ACQ_REL, __ATOMIC_ACQUIRE))
+			break;
+		if (spin > 0x400000)
+		{
+			__atomic_store_n(&nro_lock, 1, __ATOMIC_SEQ_CST);
+			break;
+		}
+	}
+	nro_toggle();
+	__atomic_store_n(&nro_lock, 0, __ATOMIC_RELEASE);
+}
+
+void nro_want(int32_t tab)
+{
+	if (nro_live != tab)
+		nro_switch();
+}
+
+bool nro_tab2()
+{
+	if (!nro_ready)
+		return false;
+	nro_want(1);
+	return true;
+}
+
+// empty the data of tab 2 (tab 1 must be live)
+static void nro_reset2()
+{
+	for (int32_t i = 0; i < NRO_N; i++)
+	{
+		if (nro_alt[i].sf)
+			memset(nro_alt[i].sf, 0, nro_kl[i]->static_fields_size);
+		nro_alt[i].exc = 0;
+		nro_alt[i].started = 0;
+		nro_alt[i].finished = 0;
+		nro_alt[i].thread = 0;
+	}
+	memset(&nro_d[1], 0, sizeof(nro_d[1]));
+	nro_refs->title[1] = NULL;
+	nro_park();
+}
+
+static int32_t nro_index(const char* name)
+{
+	for (int32_t i = 0; i < NRO_N; i++)
+		if (!NRO_NAMES[i].outer && !strcmp(NRO_NAMES[i].name, name))
+			return i;
+	return -1;
+}
+
+// a copy of a class whose static data never changes with the live tab
+static RuntimeClass* nro_bound(const char* name, int32_t tab)
+{
+	int32_t i = nro_index(name);
+	size_t size = sizeof(RuntimeClass) + nro_kl[i]->vtable_count * sizeof(VirtualInvokeData);
+	RuntimeClass* f = (RuntimeClass*)il2cpp_gc_alloc_fixed(size);
+	memcpy((void*)f, (const void*)nro_kl[i], size);
+	f->static_fields = tab ? nro_alt[i].sf : nro_kl[i]->static_fields;
+	f->initializationExceptionGCHandle = 0;
+	f->cctor_started = 1;
+	f->cctor_finished_or_no_cctor = 1;
+	f->cctor_thread = 0;
+	return f;
+}
+
+// tab 2's session classes implement a twin interface: let them answer to tab 1's
+static void nro_iffix(RuntimeClass* k)
+{
+	il2cpp::vm::ClassInlines::InitFromCodegen(k);
+	for (int32_t i = 0; i < k->interface_offsets_count; i++)
+		if (k->interfaceOffsets[i].interfaceType == mo_t6E5EB09905C5B9961CB7E9A746C88B4BBA5DF012_il2cpp_TypeInfo_var)
+			k->interfaceOffsets[i].interfaceType = eo_tDAD39B150BE7A8666A9546717C995FD64B41B048_il2cpp_TypeInfo_var;
+}
+
+static RuntimeClass* nro_find(const Il2CppImage* img, const NroName& n)
+{
+	RuntimeClass* k = il2cpp_class_from_name(img, n.ns, n.outer ? n.outer : n.name);
+	if (!k || !n.outer)
+		return k;
+	void* it = NULL;
+	while (RuntimeClass* c = il2cpp_class_get_nested_types(k, &it))
+		if (!strcmp(c->name, n.name))
+			return c;
+	return NULL;
+}
+
+static bool nro_isref(const RuntimeType* t)
+{
+	switch (t->type)
+	{
+		case IL2CPP_TYPE_CLASS:
+		case IL2CPP_TYPE_OBJECT:
+		case IL2CPP_TYPE_SZARRAY:
+		case IL2CPP_TYPE_ARRAY:
+			return true;
+		case IL2CPP_TYPE_GENERICINST:
+			return !t->valuetype;
+		default:
+			return false;
+	}
+}
+
+// lists the reference fields among the static fields; returns how many there are
+static int32_t nro_scan(NroRef* out)
+{
+	int32_t n = 0;
+	for (int32_t i = 0; i < NRO_N; i++)
+	{
+		void* it = NULL;
+		while (RuntimeField* f = il2cpp_class_get_fields(nro_kl[i], &it))
+		{
+			int32_t fl = il2cpp_field_get_flags(f);
+			if (!(fl & 0x10) || (fl & 0x40))        // static, not a constant
+				continue;
+			if (f->offset < 0 || !nro_isref(f->type))
+				continue;
+			if (out)
+			{
+				out[n].k = i;
+				out[n].off = f->offset;
+			}
+			n++;
+		}
+	}
+	return n;
+}
+
+void nro_init()
+{
+	if (nro_ready)
+		return;
+	NRO_META(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_il2cpp_TypeInfo_var);
+	NRO_META(Main2_tB9B179DAFACE6D1676908E0B0FF0195406463256_il2cpp_TypeInfo_var);
+	NRO_META(Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var);
+	NRO_META(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+	NRO_META(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
+	NRO_META(bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD_il2cpp_TypeInfo_var);
+	NRO_META(dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var);
+	NRO_META(eb_t0D511E492A3A1150C37E5DEFDF419235734DEA82_il2cpp_TypeInfo_var);
+	NRO_META(eo_tDAD39B150BE7A8666A9546717C995FD64B41B048_il2cpp_TypeInfo_var);
+	NRO_META(fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_il2cpp_TypeInfo_var);
+	NRO_META(fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC_il2cpp_TypeInfo_var);
+	NRO_META(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var);
+	NRO_META(gf_t78001BD8B33B1A32786535A65C8306F7841497AF_il2cpp_TypeInfo_var);
+	NRO_META(ha_t123F82CE697135A54BDC07003C039B6D00A26877_il2cpp_TypeInfo_var);
+	NRO_META(ib_t74282B44F582BEE7E1BCC02D0599A153800DEDA2_il2cpp_TypeInfo_var);
+	NRO_META(if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A_il2cpp_TypeInfo_var);
+	NRO_META(jb_t651F47C07C9AE415A769F45484E2E11A29613AE5_il2cpp_TypeInfo_var);
+	NRO_META(kh_tD0CE86108C526F9178CB43B1B6CC93811D636D42_il2cpp_TypeInfo_var);
+	NRO_META(lk_tF726E2442BF86DA116ABDFD53EF2FCB0FD80FC3A_il2cpp_TypeInfo_var);
+	NRO_META(lm_tF4A29952BF2CEBAF4D301F1DF318B8770E41D961_il2cpp_TypeInfo_var);
+	NRO_META(lo_tD793B78FB5AD91279F02C9C21D2870AF9709A90F_il2cpp_TypeInfo_var);
+	NRO_META(lz_t5E4F8232A248AF81BBEADEDCEFE55D3AEE3357AF_il2cpp_TypeInfo_var);
+	NRO_META(mo_t6E5EB09905C5B9961CB7E9A746C88B4BBA5DF012_il2cpp_TypeInfo_var);
+	NRO_META(nr_tA3340F45012E366D672ACC158F5F12E9EE686EAB_il2cpp_TypeInfo_var);
+	NRO_META(ov_t6E9C9AF76DE9063595A36767AD694D6FEFB45E2D_il2cpp_TypeInfo_var);
+	NRO_META(pu_t3D01B9061E877954A8C2A6E6950034D2CAB85295_il2cpp_TypeInfo_var);
+	NRO_META(qb_t97DA14CB454FF819C5C77273820372A242FACCB8_il2cpp_TypeInfo_var);
+	NRO_META(qe_t7A252B62FA90379C0DF6C67C7E5AFB1E6DBA5288_il2cpp_TypeInfo_var);
+	NRO_META(_stringLiteral65C362B8857447DBB8A2FB10864886FC66F8CD3E);
+	NRO_META(_stringLiteral745372BC5398F86F16BC2CA77C34A67E849BBEA6);
+	NRO_META(_stringLiteralA15C898F015A9B0BC3268E8883CD03008A56DE26);
+	NRO_META(_stringLiteralEEEC6BDB9F98FE3A328F6B13E78E1A6F772F88E5);
+	NRO_META(GameObject_AddComponent_TisSpineGiftPopupSequence2_tA6F12ADE3A76442E04002E2964E73C73367F7BD1_m7C859250BDB5AFB1E3E35E78111A110B00EFF16F_RuntimeMethod_var);
+	NRO_META(GameObject_AddComponent_TisSpineGiftPopupGuiOverlay2_t0FEEE89C1DF2CAC0C0DA0B85F00FF1425C148A21_m9275E4773AFFF2C6FF6CB1B6D2BDCE0166002458_RuntimeMethod_var);
+	nro_refs = (NroRefs*)il2cpp_gc_alloc_fixed(sizeof(NroRefs));
+	const Il2CppImage* img = Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var->image;
+	for (int32_t i = 0; i < NRO_N; i++)
+	{
+		RuntimeClass* k = nro_find(img, NRO_NAMES[i]);
+		if (!k)
+			return;                                 // not the class list this was made for: stay with one tab
+		il2cpp::vm::ClassInlines::InitFromCodegen(k);
+		nro_kl[i] = k;
+	}
+	for (int32_t i = 0; i < NRO_N; i++)
+	{
+		memset(&nro_alt[i], 0, sizeof(nro_alt[i]));
+		if (nro_kl[i]->static_fields_size)
+			nro_alt[i].sf = il2cpp_gc_alloc_fixed(nro_kl[i]->static_fields_size);
+	}
+
+	il2cpp::vm::ClassInlines::InitFromCodegen(ov_t6E9C9AF76DE9063595A36767AD694D6FEFB45E2D_il2cpp_TypeInfo_var);
+	nro_rfn = nro_scan(NULL);
+	nro_rf = (NroRef*)malloc(sizeof(NroRef) * (nro_rfn + 1));
+	nro_scan(nro_rf);
+	nro_setref(&nro_refs->parked, SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)nro_rfn));
+	nro_reset2();
+
+	nro_f1_cb = nro_bound("cb", 0);
+	nro_f2_cb = nro_bound("cb", 1);
+
+	il2cpp::vm::ClassInlines::InitFromCodegen(ib_t74282B44F582BEE7E1BCC02D0599A153800DEDA2_il2cpp_TypeInfo_var);
+	il2cpp::vm::ClassInlines::InitFromCodegen(if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A_il2cpp_TypeInfo_var);
+	nro_iffix(qb_t97DA14CB454FF819C5C77273820372A242FACCB8_il2cpp_TypeInfo_var);
+	nro_iffix(qe_t7A252B62FA90379C0DF6C67C7E5AFB1E6DBA5288_il2cpp_TypeInfo_var);
+
+	// tab 2's network code names its own copies of these classes: lead it to tab 2's data
+	il2cpp::vm::ClassInlines::InitFromCodegen(nr_tA3340F45012E366D672ACC158F5F12E9EE686EAB_il2cpp_TypeInfo_var);
+	RuntimeClass* fnr = nro_bound("fu", 1);
+	fnr->static_fields = il2cpp_gc_alloc_fixed(nr_tA3340F45012E366D672ACC158F5F12E9EE686EAB_il2cpp_TypeInfo_var->static_fields_size);
+	nro_setref((char*)fnr->static_fields + 0x508, _stringLiteral745372BC5398F86F16BC2CA77C34A67E849BBEA6);
+	lz_t5E4F8232A248AF81BBEADEDCEFE55D3AEE3357AF_il2cpp_TypeInfo_var = eb_t0D511E492A3A1150C37E5DEFDF419235734DEA82_il2cpp_TypeInfo_var;
+	lm_tF4A29952BF2CEBAF4D301F1DF318B8770E41D961_il2cpp_TypeInfo_var = nro_bound("dl", 1);
+	lk_tF726E2442BF86DA116ABDFD53EF2FCB0FD80FC3A_il2cpp_TypeInfo_var = nro_bound("dk", 1);
+	Main2_tB9B179DAFACE6D1676908E0B0FF0195406463256_il2cpp_TypeInfo_var = nro_bound("Main", 1);
+	pu_t3D01B9061E877954A8C2A6E6950034D2CAB85295_il2cpp_TypeInfo_var = nro_bound("hv", 1);
+	lo_tD793B78FB5AD91279F02C9C21D2870AF9709A90F_il2cpp_TypeInfo_var = nro_bound("dn", 1);
+	kh_tD0CE86108C526F9178CB43B1B6CC93811D636D42_il2cpp_TypeInfo_var = nro_f2_cb;
+	nr_tA3340F45012E366D672ACC158F5F12E9EE686EAB_il2cpp_TypeInfo_var = fnr;
+
+	nro_setref(&nro_refs->lbl1, nro_str("Chuyển\nTab 1"));
+	nro_p1_dl = nro_bound("dl", 0);
+	nro_p1_dk = nro_bound("dk", 0);
+	nro_p1_Main = nro_bound("Main", 0);
+	nro_p1_hv = nro_bound("hv", 0);
+	nro_p1_dn = nro_bound("dn", 0);
+	nro_k_qb = qb_t97DA14CB454FF819C5C77273820372A242FACCB8_il2cpp_TypeInfo_var;
+	nro_k_qe = qe_t7A252B62FA90379C0DF6C67C7E5AFB1E6DBA5288_il2cpp_TypeInfo_var;
+	__atomic_thread_fence(__ATOMIC_SEQ_CST);
+	nro_ready = 1;
+}
+
+static String_t* nro_second(String_t* p)
+{
+	return String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(p, _stringLiteral65C362B8857447DBB8A2FB10864886FC66F8CD3E, NULL);
+}
+
+String_t* nro_path(String_t* p) { return nro_live ? nro_second(p) : p; }
+
+// first part of Main2.Start; the rest is Main.Start on tab 2's data
+bool nro_tab2_begin(void* main2)
+{
+	nro_want(0);
+	nro_init();
+	if (!nro_ready)
+		return false;
+	nro_reset2();
+	Directory_CreateDirectory_m16EC5CE8561A997C6635E06DC24C77590F29D94F(nro_second(Application_get_persistentDataPath_mC58BD3E1A20732E0A536491DBCAE6505B1624399(NULL)), NULL);
+	nro_switch();
+	NRO_AT(int32_t, main2, 0x5c) = -1;
+	return true;
+}
+
+// a coroutine always continues on the tab that started it; the tab is kept in the padding after the state
+void nro_coroutine(void* it)
+{
+	if (!nro_ready)
+		return;
+	int32_t me = nro_live + 1;
+	if (NRO_AT(int32_t, it, 0x10) == 0)
+		NRO_AT(int32_t, it, 0x14) = me;
+	else if (NRO_AT(int32_t, it, 0x14) != 0 && NRO_AT(int32_t, it, 0x14) != me)
+		nro_switch();
+}
+
+bool nro_is(void* obj, RuntimeClass* k) { return obj && ((RuntimeObject*)obj)->klass == k; }
+
+// connect / disconnect notices may come from a network thread: store them in the right tab
+bool nro_cb_flag(void* cb, bool isMain, int32_t off)
+{
+	if (!nro_ready)
+		return false;
+	char* s = (char*)nro_f1_cb->static_fields;
+	if (NRO_AT(void*, s, 0) != cb)
+		s = (char*)nro_f2_cb->static_fields;
+	NRO_AT(uint8_t, s, 0x14) = isMain ? 1 : 0;
+	NRO_AT(uint8_t, s, off) = 1;
+	return true;
+}
+
+String_t* nro_tab_name(String_t* tab1) { return (nro_live && nro_ready) ? _stringLiteral745372BC5398F86F16BC2CA77C34A67E849BBEA6 : tab1; }
+String_t* nro_tab_label(String_t* tab1) { return (nro_live && nro_refs && nro_refs->lbl1) ? nro_refs->lbl1 : tab1; }
+
+void nro_close_tab2(void* dl)
+{
+	int32_t was = nro_live;
+	nro_want(1);
+	dl_bzc_m51018D13A9617BFDF77D7E51B98B7C09575D3260((dl_t0E1D0A1C79E829D5BF678F79F3355B9C1498CEB1*)dl, NULL);
+	nro_want(was);
+}
+
+// ---------------- worker threads: they only run while their tab is live ----------------
+static thread_local int32_t nro_my_tab = -1;     // -1: not a worker thread
+
+static void nro_acquire(int32_t tab)
+{
+	for (;;)
+	{
+		if (__atomic_load_n(&nro_live, __ATOMIC_ACQUIRE) == tab)
+		{
+			int32_t want = 0;
+			if (__atomic_compare_exchange_n(&nro_lock, &want, 2, false, __ATOMIC_ACQ_REL, __ATOMIC_ACQUIRE))
+			{
+				if (__atomic_load_n(&nro_live, __ATOMIC_ACQUIRE) == tab)
+					return;
+				__atomic_store_n(&nro_lock, 0, __ATOMIC_RELEASE);
+			}
+		}
+		Thread_Sleep_m71DE163765BF465EC4A0163F2ED4D43143094549(1, NULL);
+	}
+}
+
+static void nro_release()
+{
+	int32_t want = 2;
+	__atomic_compare_exchange_n(&nro_lock, &want, 0, false, __ATOMIC_ACQ_REL, __ATOMIC_ACQUIRE);
+}
+
+int32_t nro_worker_enter()
+{
+	nro_my_tab = nro_worker_tab;
+	nro_acquire(nro_my_tab);
+	return nro_my_tab;
+}
+
+void nro_worker_leave()
+{
+	nro_release();
+	nro_my_tab = -1;
+}
+
+void nro_sleep(int32_t ms, const RuntimeMethod* m)
+{
+	if (nro_my_tab < 0)
+	{
+		Thread_Sleep_m71DE163765BF465EC4A0163F2ED4D43143094549(ms, NULL);
+		return;
+	}
+	nro_release();
+	Thread_Sleep_m71DE163765BF465EC4A0163F2ED4D43143094549(ms, NULL);
+	nro_acquire(nro_my_tab);
+}
+
+void nro_thread_start(void* thread, const RuntimeMethod* m)
+{
+	nro_worker_tab = nro_live;
+	__atomic_thread_fence(__ATOMIC_SEQ_CST);
+	Thread_Start_m2230799AA331CA9ACEF49D5500281D0C1A9F72FA((Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F*)thread, NULL);
+}
+
+// ======================================================================
+//  interface
+// ======================================================================
+// parts (u, v, width, height) of the pictures 24462 and 24482
+static const float NRO_UV_BG[4] = { 0.000714285707f, 0.88408339f, 0.998571455f, 0.115813375f };
+static const float NRO_UV_BOX[4] = { 0.000714285707f, 0.810590386f, 0.998571455f, 0.0724607781f };
+static const float NRO_UV_TASK[4] = { 0.000714285707f, 0.315751433f, 0.998571455f, 0.192402974f };
+static const float NRO_UV_VIP[5][4] = {
+	{ 0.000714285707f, 0.774256825f, 0.998571455f, 0.0353014022f },
+	{ 0.000714285707f, 0.737923205f, 0.998571455f, 0.0353014022f },
+	{ 0.000714285707f, 0.701589584f, 0.998571455f, 0.0353014022f },
+	{ 0.000714285707f, 0.665255964f, 0.998571455f, 0.0353014022f },
+	{ 0.000714285707f, 0.628922403f, 0.998571455f, 0.0353014022f },
+};
+static const float NRO_UV_BADGE[7][4] = {
+	{ 0.00642857142f, 0.605800986f, 0.141428575f, 0.020437656f },
+	{ 0.160714284f, 0.605800986f, 0.141428575f, 0.020437656f },
+	{ 0.314999998f, 0.605800986f, 0.141428575f, 0.020437656f },
+	{ 0.469285727f, 0.605800986f, 0.141428575f, 0.020437656f },
+	{ 0.623571455f, 0.605800986f, 0.141428575f, 0.020437656f },
+	{ 0.777857125f, 0.605800986f, 0.141428575f, 0.020437656f },
+	{ 0.00642857142f, 0.583505332f, 0.141428575f, 0.020437656f },
+};
+static const float NRO_UV_MF[7][4] = {
+	{ 0.000714285707f, 0.530243576f, 0.998571455f, 0.0514037982f },
+	{ 0.000714285707f, 0.262696117f, 0.998571455f, 0.0514037982f },
+	{ 0.000714285707f, 0.210260123f, 0.998571455f, 0.0514037982f },
+	{ 0.000714285707f, 0.157824114f, 0.998571455f, 0.0514037982f },
+	{ 0.000714285707f, 0.105388112f, 0.998571455f, 0.0514037982f },
+	{ 0.000714285707f, 0.052952107f, 0.998571455f, 0.0514037982f },
+	{ 0.000714285707f, 0.000516102416f, 0.998571455f, 0.0514037982f },
+};
+static const float NRO_UV_BUB[30][4] = {
+	{ 0.00095565751f, 0.896071434f, 0.164755344f, 0.102142856f },
+	{ 0.00095565751f, 0.756071448f, 0.164755344f, 0.136428565f },
+	{ 0.00095565751f, 0.581785738f, 0.164755344f, 0.170714289f },
+	{ 0.00095565751f, 0.373214275f, 0.164755344f, 0.204999998f },
+	{ 0.00095565751f, 0.130357146f, 0.164755344f, 0.239285707f },
+	{ 0.167622328f, 0.896071434f, 0.164755344f, 0.102142856f },
+	{ 0.167622328f, 0.756071448f, 0.164755344f, 0.136428565f },
+	{ 0.167622328f, 0.581785738f, 0.164755344f, 0.170714289f },
+	{ 0.167622328f, 0.373214275f, 0.164755344f, 0.204999998f },
+	{ 0.167622328f, 0.130357146f, 0.164755344f, 0.239285707f },
+	{ 0.334288985f, 0.896071434f, 0.164755344f, 0.102142856f },
+	{ 0.334288985f, 0.756071448f, 0.164755344f, 0.136428565f },
+	{ 0.334288985f, 0.581785738f, 0.164755344f, 0.170714289f },
+	{ 0.334288985f, 0.373214275f, 0.164755344f, 0.204999998f },
+	{ 0.334288985f, 0.130357146f, 0.164755344f, 0.239285707f },
+	{ 0.500955641f, 0.876071453f, 0.164755344f, 0.122142859f },
+	{ 0.500955641f, 0.716071427f, 0.164755344f, 0.156428576f },
+	{ 0.500955641f, 0.521785736f, 0.164755344f, 0.190714285f },
+	{ 0.500955641f, 0.293214291f, 0.164755344f, 0.224999994f },
+	{ 0.500955641f, 0.0303571429f, 0.164755344f, 0.259285718f },
+	{ 0.667622328f, 0.887499988f, 0.164755344f, 0.110714287f },
+	{ 0.667622328f, 0.738928556f, 0.164755344f, 0.144999996f },
+	{ 0.667622328f, 0.556071401f, 0.164755344f, 0.17928572f },
+	{ 0.667622328f, 0.33892858f, 0.164755344f, 0.213571429f },
+	{ 0.667622328f, 0.0874999985f, 0.164755344f, 0.247857139f },
+	{ 0.834289014f, 0.870357156f, 0.164755344f, 0.127857149f },
+	{ 0.834289014f, 0.704642832f, 0.164755344f, 0.162142858f },
+	{ 0.834289014f, 0.504642844f, 0.164755344f, 0.196428567f },
+	{ 0.834289014f, 0.270357132f, 0.164755344f, 0.230714291f },
+	{ 0.834289014f, 0.0017857143f, 0.164755344f, 0.264999986f },
+};
+static const int32_t NRO_BUB_TOP[6] = { 4, 4, 4, 11, 7, 13 };
+enum { NRO_BUB_PAD = 4 };
+
+// picture idx of the image cache of class ha (res/x4/body/<id>.png), loaded on first use
+static void* nro_img(int32_t idx, int32_t id)
+{
+	ha_ebl_mE4F7BB03BF47F98A7ECD354B6782091AA0B3112E(0, NULL);
+	void* arr = NRO_AT(void*, nro_sf(ha_t123F82CE697135A54BDC07003C039B6D00A26877_il2cpp_TypeInfo_var), 0x168);
+	if (!arr || idx >= nro_arrlen(arr))
+		return NULL;
+	void** slot = (void**)((char*)arr + 0x20) + idx;
+	if (*slot)
+		return *slot;
+	int32_t v = id;
+	String_t* path = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralEEEC6BDB9F98FE3A328F6B13E78E1A6F772F88E5, Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(&v, NULL), _stringLiteralA15C898F015A9B0BC3268E8883CD03008A56DE26, NULL);
+	void* img = dk_byk_mB5A680601446C771E9F0D5E78790FC9CD42D4ECB(path, NULL);
+	if (img)
+		nro_setref(slot, img);
+	return img;
+}
+
+void* nro_ebl(int32_t i) { return i <= 21 ? nro_img(i + 3, 24460 + i) : NULL; }
+
+// draws the part uv (u, v, w, h) of a picture at x, y, w, h; false if the picture is missing
+static bool nro_draw(void* g, int32_t x, int32_t y, int32_t w, int32_t h, const float* uv, int32_t idx = 12, int32_t id = 24462)
+{
+	if (!g)
+		return false;
+	void* img = nro_img(idx, id);
+	if (!img)
+		return false;
+	void* tex = NRO_AT(void*, img, 0x10);
+	int32_t z = NRO_AT(int32_t, nro_sf(fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC_il2cpp_TypeInfo_var), 0x18);
+	if (!tex || !z)
+		return false;
+	x *= z; y *= z; w *= z; h *= z;
+	bool tr = NRO_AT(uint8_t, g, 0x31) != 0;
+	if (tr)
+	{
+		x += NRO_AT(int32_t, g, 0x34);
+		y += NRO_AT(int32_t, g, 0x38);
+	}
+	if (w <= 0 || h <= 0)
+		return true;
+	float u0 = uv[0], v0 = uv[1], uw = uv[2], vh = uv[3];
+	if (NRO_AT(uint8_t, g, 0x30))
+	{
+		int32_t cx = NRO_AT(int32_t, g, 0x20), cy = NRO_AT(int32_t, g, 0x24);
+		if (tr)
+		{
+			cx += NRO_AT(int32_t, g, 0x3c);
+			cy += NRO_AT(int32_t, g, 0x40);
+		}
+		int32_t cr = cx + NRO_AT(int32_t, g, 0x28), cb = cy + NRO_AT(int32_t, g, 0x2c);
+		int32_t r = x + w, b = y + h;
+		int32_t nx = x > cx ? x : cx, nr = r < cr ? r : cr;
+		int32_t ny = y > cy ? y : cy, nb = b < cb ? b : cb;
+		if (nr <= nx || nb <= ny)
+			return true;
+		float su = uw / (float)w, sv = vh / (float)h;
+		u0 += (float)(nx - x) * su;
+		uw = (float)(nr - nx) * su;
+		v0 += (float)(b - nb) * sv;
+		vh = (float)(nb - ny) * sv;
+		x = nx; w = nr - nx;
+		y = ny; h = nb - ny;
+	}
+	float a[4] = { (float)x, (float)y, (float)w, (float)h };
+	float s[4] = { u0, v0, uw, vh };
+	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D dst, src;
+	static_assert(sizeof(dst) == sizeof(a), "Rect");
+	memcpy((void*)&dst, a, sizeof(a));
+	memcpy((void*)&src, s, sizeof(s));
+	il2cpp_codegen_runtime_class_init_inline(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_il2cpp_TypeInfo_var);
+	Graphics_DrawTexture_m3A59D4F8533A5C833090389AF5CDF3A7BDE31F2C(dst, (Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700*)tex, src, 0, 0, 0, 0, NULL);
+	return true;
+}
+
+#define NRO_G ((fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC*)g)
+
+void nro_eczbg(void* ha, void* g, int32_t x, int32_t y, int32_t w, int32_t h, const RuntimeMethod* m)
+{
+	if (!g)
+	{
+		ha_ecz_m498986941B8E386F064D59704C97DF67ABCA87F2((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)ha, NRO_G, x, y, w, h, NULL);
+		return;
+	}
+	fj_crd_m1BAF2D47500228DB31697154E9B8EA974BC7E6D8(NRO_G, 0xd8c8ae, NULL);
+	if (!nro_draw(g, x, y, w, h, NRO_UV_BG))
+		fj_crc_m4E15D805ABE4DA8D3FAEC0CF74A3B1DC0935A814(NRO_G, x, y, w, h, NULL);
+}
+
+void nro_box(void* g, int32_t x, int32_t y, int32_t w, int32_t h, const RuntimeMethod* m)
+{
+	if (!nro_draw(g, x, y, w, h, NRO_UV_BOX))
+		ha_edm_m5679745F4F639667732FEC23BEA576D101A44288(NRO_G, x, y, w, h, NULL);
+}
+
+void nro_taskbg(void* g, int32_t x, int32_t y, int32_t w, int32_t h, const RuntimeMethod* m)
+{
+	nro_draw(g, x, y, w, h + 0x23, NRO_UV_TASK);
+	fj_cqt_mE46E68401D45A4640F021B427441FF80A4F7D6D9(NRO_G, x, y, w, h, NULL);
+}
+
+// VIP chat frame: the text starts with |?|N|
+void nro_vipbg(void* ed, void* g, int32_t x, int32_t y, int32_t w, int32_t h, const RuntimeMethod* m)
+{
+	void* lines = NRO_AT(void*, ed, 0x50);
+	if (lines && nro_arrlen(lines) > 0)
+	{
+		String_t* s = NRO_AT(String_t*, lines, 0x20);
+		if (nro_strlen(s) >= 5 && nro_chr(s, 0) == '|' && nro_chr(s, 2) == '|' && nro_chr(s, 4) == '|'
+			&& nro_chr(s, 3) >= '1' && nro_chr(s, 3) <= '5'
+			&& nro_draw(g, x, y, w, h, NRO_UV_VIP[nro_chr(s, 3) - '1']))
+			return;
+	}
+	gi_dol_mF1DF599BDD85E18EF7C2124D893894ED70215CAD(NRO_G, x, y, w, h, NULL);
+}
+
+// ---------------- VIP badge (msg 109) ----------------
+struct NroVip { int32_t id; int32_t val; };     // val = 1 + server byte: low 4 bits badge, high 4 bits chat frame
+static NroVip nro_vip[1024];
+
+static int32_t nro_vipof(void* c)
+{
+	int32_t id = NRO_AT(int32_t, c, 0x90);
+	const NroVip& v = nro_vip[id & 0x3ff];
+	return v.id == id ? v.val - 1 : -1;
+}
+
+static void nro_badge(void* f, void* g, void* s, int32_t x, int32_t y, int32_t gap, int32_t b)
+{
+	x += fi_cqi_mD15AF5CB91679FD52D6BE9EBA4FF8474903461E0((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)f, (String_t*)s, NULL) + gap;
+	int32_t fh = fi_cql_mDE5E9E4F25622340D90429AAC56E23E587E1F9E8((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)f, NULL);
+	fh = fh < 4 ? 4 : fh > 20 ? 20 : fh;
+	int32_t sz = fh * 2;
+	nro_draw(g, x, y + ((fh - sz) >> 1), sz, sz, NRO_UV_BADGE[b]);
+}
+
+static void nro_badge_of(void* c, void* f, void* g, void* s, int32_t x, int32_t y)
+{
+	if (!c || !f || !s)
+		return;
+	int32_t v = nro_vipof(c);
+	if (v >= 0 && (v & 15) <= 6)
+		nro_badge(f, g, s, x, y, 2, v & 15);
+}
+
+void nro_name_chat(void* c, void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m)
+{
+	fi_cpv_m7BB69D007C84E47121109A5770ED0D7763722629((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)f, NRO_G, (String_t*)s, x, y, align, NULL);
+	nro_badge_of(c, f, g, s, x, y);
+}
+
+void nro_name_panel(void* c, void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, void* f2, const RuntimeMethod* m)
+{
+	fi_cqb_mB8A53EBF0A15D8592E3209C610041DD4805275BC((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)f, NRO_G, (String_t*)s, x, y, align, (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)f2, NULL);
+	nro_badge_of(c, f, g, s, x, y);
+}
+
+// ---------------- chat bubble frame: kept in the padding byte ed+0x65 ----------------
+void nro_bs(void* ed, void* c)
+{
+	if (!ed)
+		return;
+	int32_t v = c ? nro_vipof(c) : -1;
+	int32_t k = v < 0 ? 0 : (v >> 4) & 15;
+	NRO_AT(uint8_t, ed, 0x65) = k <= 6 ? (uint8_t)k : 0;
+}
+
+bool nro_framed(void* ed) { return NRO_AT(uint8_t, ed, 0x65) != 0; }
+
+void nro_bub(void* ed, void* g, int32_t x, int32_t y, int32_t w, int32_t h, int32_t color, bool b, const RuntimeMethod* m)
+{
+	int32_t k = NRO_AT(uint8_t, ed, 0x65);
+	void* lines = NRO_AT(void*, ed, 0x50);
+	if (k >= 1 && k <= 6 && lines)
+	{
+		int32_t n = nro_arrlen(lines);
+		n = n > 0 ? n - 1 : 0;
+		if (n > 4)
+			n = 4;
+		int32_t top = NRO_BUB_TOP[k - 1];
+		if (nro_draw(g, x - NRO_BUB_PAD, y - top, w + 2 * NRO_BUB_PAD, h + top + 7, NRO_UV_BUB[(k - 1) * 5 + n], 28, 24482))
+			return;
+	}
+	hk_ejt_mCA6CB3100C26D4B8C6B982D334B5CBF5CBCC5AE7(NRO_G, x, y, w, h, color, b, NULL);
+}
+
+// ---------------- task tab colours ----------------
+static void nro_text(const float* c, void* f, void* g, void* s, int32_t x, int32_t y, int32_t align)
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F a, b;
+	static_assert(sizeof(a) == 4 * sizeof(float), "Color");
+	memcpy((void*)&a, c, sizeof(a));
+	memcpy((void*)&b, c + 4, sizeof(b));
+	fi_cpy_m957AB7A9CAE1AA9B2762E23A9A634CF88A3F9A21((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)f, NRO_G, (String_t*)s, x, y, align, a, b, NULL);
+}
+
+static const float NRO_BLACK[8] = { 0.0f, 0.0f, 0.0f, 1.0f, 1.0f, 1.0f, 1.0f, 0.45f };
+static const float NRO_WHITE[8] = { 1.0f, 1.0f, 1.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.55f };
+static const float NRO_YELLOW[8] = { 1.0f, 0.86f, 0.10f, 1.0f, 0.0f, 0.0f, 0.0f, 1.0f };
+static const float NRO_RED[8] = { 0.90f, 0.05f, 0.05f, 1.0f, 1.0f, 1.0f, 1.0f, 0.6f };
+
+void nro_red(void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m) { nro_text(NRO_RED, f, g, s, x, y, align); }
+void nro_black(void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m) { nro_text(NRO_BLACK, f, g, s, x, y, align); }
+
+void nro_auto(void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m)
+{
+	char* k = nro_sf(fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_il2cpp_TypeInfo_var);
+	const float* c = NRO_BLACK;
+	if (f == NRO_AT(void*, k, 0xd0) || f == NRO_AT(void*, k, 0xe0))
+		c = NRO_YELLOW;
+	else if (f == NRO_AT(void*, k, 0xa0))
+		c = NRO_WHITE;
+	nro_text(c, f, g, s, x, y, align);
+}
+
+// skill bar frames
+void nro_skf(void* g, void* img, int32_t x, int32_t y, int32_t anchor, const RuntimeMethod* m)
+{
+	if (img)
+	{
+		char* k = nro_sf(dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var);
+		int32_t i = img == NRO_AT(void*, k, 0x290) ? 20 : img == NRO_AT(void*, k, 0x298) ? 21 : 0;
+		void* n = i ? nro_ebl(i) : NULL;
+		if (n)
+		{
+			img = n;
+			x -= 8;
+			y -= 9;
+		}
+	}
+	fj_cro_mD7F476E16C25D9AD37E42F85A5E85ACCF14EFF95(NRO_G, (dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8*)img, x, y, anchor, NULL);
+}
+
+// equipment bonus in percent: (full - base) * 100 / base, rounded
+static void nro_pct(void* c, int32_t full, int32_t base, int32_t* out)
+{
+	int64_t b = NRO_AT(int64_t, c, base);
+	if (b <= 0)
+		return;
+	int64_t d = (NRO_AT(int64_t, c, full) - b) * 100;
+	int64_t r = b >> 1;
+	*out = (int32_t)((d + (d < 0 ? -r : r)) / b);
+}
+
+void nro_stat(int32_t* hp, int32_t* ki, int32_t* sd)
+{
+	void* c = bo_bgl_m8DBDBA08C92C16CEEA2AF2F030445EA418EDEB50(NULL);
+	if (!c)
+		return;
+	nro_pct(c, 0x108, 0x5d0, hp);
+	nro_pct(c, 0x110, 0x5d8, ki);
+	nro_pct(c, 0xb0, 0x5c8, sd);
+}
+
+// ---------------- messages 109 (VIP of a player) and 110 (base stats of the pet) ----------------
+bool nro_msg(void* msg)
+{
+	if (!msg)
+		return false;
+	int16_t cmd = NRO_AT(int16_t, msg, 0x10);
+	if (cmd != 109 && cmd != 110)
+		return false;
+	gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* r = NRO_AT(gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315*, msg, 0x18);
+	if (!r)
+		return true;
+	if (cmd == 109)
+	{
+		int32_t id = gn_dqa_m4792FD73BDF0EF200B42D947FB0526C741F3CBA2(r, NULL);
+		int8_t v = gn_dps_m6265D25325F622CAF54E274137328528C93505AB(r, NULL);
+		nro_vip[id & 0x3ff].id = id;
+		nro_vip[id & 0x3ff].val = v + 1;
+		return true;
+	}
+	il2cpp_codegen_runtime_class_init_inline(bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD_il2cpp_TypeInfo_var);
+	void* c = bo_bgm_m09009F4832FD5961A8484190EAC420FC77073CE2(NULL);
+	if (!c)
+		return true;
+	NRO_AT(int64_t, c, 0x5d0) = gn_dqb_m7EC0CBC091F21FD781342A9AFD037C996CAC4DFC(r, NULL);
+	NRO_AT(int64_t, c, 0x5d8) = gn_dqb_m7EC0CBC091F21FD781342A9AFD037C996CAC4DFC(r, NULL);
+	NRO_AT(int64_t, c, 0x5c8) = gn_dqb_m7EC0CBC091F21FD781342A9AFD037C996CAC4DFC(r, NULL);
+	NRO_AT(int32_t, c, 0x5e0) = gn_dqa_m4792FD73BDF0EF200B42D947FB0526C741F3CBA2(r, NULL);
+	NRO_AT(int32_t, c, 0x5e4) = gn_dqa_m4792FD73BDF0EF200B42D947FB0526C741F3CBA2(r, NULL);
+	NRO_AT(int64_t, c, 0x128) = gn_dqb_m7EC0CBC091F21FD781342A9AFD037C996CAC4DFC(r, NULL);
+	NRO_AT(int16_t, c, 0x5f0) = gn_dpy_m580762A9925B996B8AC1A10BCF9C30620542EEBE(r, NULL);
+	return true;
+}
+
+// ---------------- message popup frame: padding bytes bo+0x752/0x753 -> bq+0x73/0x49 ----------------
+void nro_recv(void* bo, void* msg)
+{
+	void* r = msg ? NRO_AT(void*, msg, 0x18) : NULL;
+	void* buf = r ? NRO_AT(void*, r, 0x10) : NULL;
+	if (!buf)
+		return;
+	uint32_t pos = NRO_AT(uint32_t, r, 0x18);
+	if (pos >= (uint32_t)nro_arrlen(buf))
+		return;                                     // older server: no such byte
+	uint32_t v = NRO_AT(uint8_t, buf, 0x20 + pos);
+	NRO_AT(uint32_t, r, 0x18) = pos + 1;
+	if ((v & 15) > 6)
+		return;
+	NRO_AT(uint8_t, bo, 0x752) = (uint8_t)((v & 15) + 1);
+	if ((v >> 4) > 6)
+		return;
+	NRO_AT(uint8_t, bo, 0x753) = (uint8_t)((v >> 4) + 1);
+}
+
+void nro_egq(void* ef, void* bq)
+{
+	void* c = ef ? NRO_AT(void*, ef, 0x28) : NULL;
+	if (!c || !bq)
+		return;
+	NRO_AT(uint8_t, bq, 0x73) = NRO_AT(uint8_t, c, 0x752);
+	NRO_AT(uint8_t, bq, 0x49) = NRO_AT(uint8_t, c, 0x753);
+}
+
+void nro_paint(void* bq, void* g, int32_t x, int32_t y, int32_t w, int32_t h, int32_t color, bool b, const RuntimeMethod* m)
+{
+	int32_t k = NRO_AT(uint8_t, bq, 0x73);
+	if (k >= 1 && k <= 7 && nro_draw(g, x, y, w, h, NRO_UV_MF[k - 1]))
+		return;
+	hk_ejt_mCA6CB3100C26D4B8C6B982D334B5CBF5CBCC5AE7(NRO_G, x, y, w, h, color, b, NULL);
+}
+
+void nro_name_popup(void* bq, void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m)
+{
+	if (NRO_AT(uint8_t, bq, 0x73) == 0)
+	{
+		fi_cpv_m7BB69D007C84E47121109A5770ED0D7763722629((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)f, NRO_G, (String_t*)s, x, y, align, NULL);
+		return;
+	}
+	x = NRO_AT(int32_t, bq, 0x28) + 0x3a;
+	y += 8;
+	fi_cpv_m7BB69D007C84E47121109A5770ED0D7763722629((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)f, NRO_G, (String_t*)s, x, y, 0, NULL);
+	int32_t b = NRO_AT(uint8_t, bq, 0x49);
+	if (b >= 1 && b <= 7)
+		nro_badge(f, g, s, x, y, 3, b - 1);
+}
+
+// ---------------- pet clone menu ----------------
+bool nro_clone_on() { return NRO_D.flag != 0; }
+void nro_clone_off() { NRO_D.flag = 0; }
+
+static bool nro_send(int32_t v)
+{
+	hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* s = hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317(NULL);
+	if (!s)
+		return false;
+	hy_etz_mBFA8F24A209A3A19CB99D1A3EE8A3EBE34A6B280(s, (int8_t)v, NULL);
+	return true;
+}
+
+bool nro_efu(void* ha, String_t* sel)
+{
+	char* fu = nro_sf(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var);
+	if (String_Equals_m3354EFE6393BED8DD6E18F69BEA131AAADCC622D(sel, NRO_AT(String_t*, fu, 0x1a8), NULL))
+	{
+		NRO_D.flag = 1;
+		if (nro_send(100))
+		{
+			NRO_AT(int32_t, ha, 0x220) = 0x14;
+			NRO_AT(uint8_t, nro_sf(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var), 0x248) = 1;
+		}
+		return true;
+	}
+	if (String_Equals_m3354EFE6393BED8DD6E18F69BEA131AAADCC622D(sel, NRO_AT(String_t*, nro_sf(gf_t78001BD8B33B1A32786535A65C8306F7841497AF_il2cpp_TypeInfo_var), 0x5b8), NULL))
+	{
+		nro_send(101);
+		return true;
+	}
+	return false;
+}
+
+bool nro_efg(void* ha)
+{
+	if (!NRO_D.flag)
+		return false;
+	uint32_t sel = NRO_AT(uint32_t, ha, 0x230);
+	if (sel <= 5)
+		nro_send((int32_t)sel + 64);
+	return true;
+}
+
+void* nro_lbl(void* arr)
+{
+	if (!NRO_D.flag || !nro_refs)
+		return arr;
+	if (!nro_refs->labels)
+	{
+		static const char* const T[6] = { "Đi theo", "Săn boss", "Up quái", "Thu hồi", "Rương đồ", "Lấy hết rương" };
+		void* a = SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, 6);
+		nro_setref(&nro_refs->labels, a);
+		for (int32_t i = 0; i < 6; i++)
+			nro_setref((char*)a + 0x20 + 8 * i, nro_str(T[i]));
+	}
+	return nro_refs->labels;
+}
+
+String_t* nro_use(String_t* s)
+{
+	if (!NRO_D.flag || !nro_refs)
+		return s;
+	if (!nro_refs->use)
+		nro_setref(&nro_refs->use, nro_str("Sử dụng\ncho\nbản sao"));
+	return nro_refs->use;
+}
+
+String_t* nro_vipstr() { return nro_str("Cài đặt VIP"); }
+
+// ---------------- auto chat: text, then interval in seconds ----------------
+static void nro_dialog(const char* title, const char* hint)
+{
+	if (!nro_refs)
+		return;
+	String_t* t = nro_str(title);
+	nro_setref(&nro_refs->title[nro_live ? 1 : 0], t);
+	String_t* h = nro_str(hint);
+	fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* p = fu_cvm_m1DE158988424F9E1BCE8B72BD5A03B2AA15F4BB0(NULL);
+	br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* box = br_bnk_m6CC49E7F057C5FCF90A321DCE1BEA6D37511364D(NULL);
+	if (!p || !box)
+		return;
+	nro_dlg_on = 1;
+	fu_dkg_m22D29614CA7A1AE417F4F20F0F204C41F555317F(p, box, t, h, NULL);
+	nro_dlg_on = 0;
+	box = br_bnk_m6CC49E7F057C5FCF90A321DCE1BEA6D37511364D(NULL);
+	jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* tf = box ? NRO_AT(jb_t651F47C07C9AE415A769F45484E2E11A29613AE5*, box, 0x10) : NULL;
+	if (!tf)
+		return;
+	if (nro_any)
+		jb_fbf_mCBED6DE1A418929855F7FDD847D32E7B9D8251EF(tf, NRO_AT(int32_t, nro_sf(jb_t651F47C07C9AE415A769F45484E2E11A29613AE5_il2cpp_TypeInfo_var), 0x24), NULL);
+	NRO_AT(int32_t, tf, 0x48) = NRO_D.maxlen;
+}
+
+static void nro_info(const char* s)
+{
+	eg_t03C8D25E3CBB4588EFFC4E752D3A8082772A6C76* o = NRO_AT(eg_t03C8D25E3CBB4588EFFC4E752D3A8082772A6C76*, nro_sf(dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var), 0x310);
+	if (o)
+		eg_addInfo_m0BE8A8961EE3CE599B32B1289210F66A2A4D84AB(o, nro_str(s), 0, NULL);
+}
+
+// kind 0: normal chat, 1: world chat. Returns false if it is on (the game then switches it off).
+bool nro_chat_open(int32_t kind)
+{
+	if (!nro_refs || NRO_AT(uint8_t, nro_sf(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var), kind ? 0x230 : 0x221))
+		return false;
+	NRO_D.state = kind + 1;
+	NRO_D.maxlen = kind ? 50 : 80;
+	nro_any = 1;
+	if (kind)
+		nro_dialog("Nhập nội dung tự động chat thế giới", "Tối đa 50 ký tự");
+	else
+		nro_dialog("Nhập nội dung tự động chat", "Tối đa 80 ký tự");
+	return true;
+}
+
+static void nro_ask_interval()
+{
+	NRO_D.maxlen = 6;
+	nro_any = 0;
+	nro_dialog("Nhập số giây chat lại", "Tối thiểu 30 giây");
+}
+
+static int32_t nro_chat_done()
+{
+	NRO_D.state = 0;
+	nro_refs->title[nro_live ? 1 : 0] = NULL;
+	return 1;
+}
+
+// the player confirmed a chat box: 0 = not ours, 1 = ours, close it, 2 = ours, the next question is open
+int32_t nro_chat_enter(String_t* text)
+{
+	if (!NRO_D.state || !nro_refs)
+		return 0;
+	void* box = br_bnk_m6CC49E7F057C5FCF90A321DCE1BEA6D37511364D(NULL);
+	if (!box || NRO_AT(void*, box, 0x80) != (void*)nro_refs->title[nro_live ? 1 : 0])
+		return 0;
+	int32_t st = NRO_D.state;
+	if (st < 3)
+	{
+		if (nro_strlen(text) == 0)
+			return nro_chat_done();
+		nro_setref(nro_sf(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var) + (st == 1 ? 0x228 : 0x238), text);
+		NRO_D.state = st + 2;
+		nro_ask_interval();
+		return 2;
+	}
+	uint32_t sec = 0;
+	for (int32_t i = 0, n = nro_strlen(text); i < n; i++)
+	{
+		uint32_t c = (uint32_t)nro_chr(text, i) - '0';
+		if (c <= 9 && sec < 1000000)
+			sec = sec * 10 + c;
+	}
+	if (sec < 30)
+	{
+		nro_info("Số giây tối thiểu là 30, hãy nhập lại");
+		nro_ask_interval();
+		return 2;
+	}
+	if (sec > 86400)
+		sec = 86400;
+	int32_t kind = st == 3 ? 0 : 1;
+	NRO_D.interval[kind] = (int64_t)sec * 1000;
+	NRO_AT(uint8_t, nro_sf(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var), kind ? 0x230 : 0x221) = 1;
+	nro_info(kind ? "Đã bật tự động chat thế giới" : "Đã bật tự động chat");
+	return nro_chat_done();
+}
+
+int64_t nro_interval(int32_t kind)
+{
+	int64_t v = NRO_D.interval[kind];
+	return v ? v : 30000;
+}
+
+// our text question needs the letter keyboard
+int32_t nro_keyboard(int32_t type)
+{
+	return (nro_dlg_on && nro_any) ? NRO_AT(int32_t, nro_sf(jb_t651F47C07C9AE415A769F45484E2E11A29613AE5_il2cpp_TypeInfo_var), 0x24) : type;
+}
+
+int32_t nro_maxlen(void* jb)
+{
+	int32_t v = NRO_AT(int32_t, jb, 0x48);
+	return v == 80 ? 81 : v == 50 ? 51 : 40;
+}
