@@ -9170,6 +9170,7 @@ IL_0009:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool fu_cvz_m1243FA14B5FCF2C64F1A0082B6A79D25F9EFCB63 (const RuntimeMethod* method) 
 {
+	return (bool)0;
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
