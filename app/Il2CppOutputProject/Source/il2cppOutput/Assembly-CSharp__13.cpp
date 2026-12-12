@@ -8895,7 +8895,7 @@ IL_01c3:
 
 IL_01fe:
 	{
-		nro_open_reg();
+		reg4_open();
 		return;
 		hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* L_52;
 		L_52 = hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317(NULL);
@@ -9002,7 +9002,7 @@ IL_028d:
 		fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E* L_70 = ((dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_StaticFields*)il2cpp_codegen_static_fields_for(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var))->___nmw;
 		NullCheck(L_70);
 		VirtualActionInvoker0::Invoke(4, L_70);
-		nro_open_reg();
+		reg4_open();
 		hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* L_71;
 		L_71 = hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317(NULL);
 		String_t* L_72 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;

@@ -22257,7 +22257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fa_cnn_m2217DB1542A1CE5878BBB6F85C6A937E
 		il2cpp_codegen_runtime_class_init_inline(dl_t0E1D0A1C79E829D5BF678F79F3355B9C1498CEB1_il2cpp_TypeInfo_var);
 		String_t* L_14 = ((dl_t0E1D0A1C79E829D5BF678F79F3355B9C1498CEB1_StaticFields*)il2cpp_codegen_static_fields_for(dl_t0E1D0A1C79E829D5BF678F79F3355B9C1498CEB1_il2cpp_TypeInfo_var))->___nsb;
 		NullCheck(L_4);
-		hy_eqj_m7D0294857E8CFD36DBDFB5C88672958AFC0A1774(L_4, L_5, L_7, L_10, L_13, L_14, NULL);
+		reg4_send(L_4, L_5, L_7, L_10, L_13, L_14, NULL);
 		String_t* L_15 = ___0_a;
 		
 		jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* L_16 = __this->___pab;
@@ -23413,6 +23413,7 @@ IL_002a:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fa_bqq_mF533C66E2BB485D4CFB93729DD6721E8AFAC97FC (fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E* __this, int32_t ___0_a, const RuntimeMethod* method) 
 {
+	reg4_char((char*)__this, ___0_a);
 	{
 		jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* L_0 = __this->___paa;
 		NullCheck(L_0);
@@ -23995,8 +23996,7 @@ IL_033b:
 IL_0465:
 	{
 		fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* L_166 = ___0_a;
-		gg_bnu_mAD86A92B057694E74ABD3332E5A575AF78C19768(__this, L_166, NULL);
-		nro_reg_title(__this, ___0_a);
+		reg4_paint((char*)__this, (char*)___0_a);
 		return;
 	}
 }
@@ -24007,13 +24007,31 @@ static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___paa) == 
 static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___pab) == 0x38, "offset");
 static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___pbo) == 0xd0, "offset");
 static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___pbp) == 0xd4, "offset");
+static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___pad) == 0x40, "offset");
+static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___pae) == 0x44, "offset");
+static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___pal) == 0x68, "offset");
+static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___pan) == 0x78, "offset");
+static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___pap) == 0x88, "offset");
+static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___paq) == 0x90, "offset");
+static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___paz) == 0xa0, "offset");
+static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___pba) == 0xa4, "offset");
+static_assert(offsetof(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E, ___pbc) == 0xac, "offset");
 static_assert(offsetof(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_StaticFields, ___nmw) == 0xf0, "offset");
 static_assert(offsetof(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_StaticFields, ___nmy) == 0x100, "offset");
 static_assert(offsetof(fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_StaticFields, ___pik) == 0xf0, "offset");
 static_assert(offsetof(fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_StaticFields, ___pig) == 0xd0, "offset");
 static_assert(offsetof(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_StaticFields, ___pvt) == 0x208, "offset");
+static_assert(offsetof(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_StaticFields, ___nmf) == 152, "offset");
+static_assert(offsetof(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_StaticFields, ___nmg) == 156, "offset");
+static_assert(offsetof(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_StaticFields, ___nmi) == 164, "offset");
+static_assert(offsetof(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_StaticFields, ___nlj) == 48, "offset");
+static_assert(offsetof(jb_t651F47C07C9AE415A769F45484E2E11A29613AE5_StaticFields, ___tbo) == 40, "offset");
+static_assert(offsetof(jb_t651F47C07C9AE415A769F45484E2E11A29613AE5_StaticFields, ___tbp) == 44, "offset");
+static_assert(offsetof(gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957_StaticFields, ___rhz) == 0, "offset");
+static_assert(offsetof(Main_t6125012C4D88701077DD3C4660130C5535730E1E_StaticFields, ___isPC) == 43, "offset");
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fa_bqb_m25C55B26FF3F4E2A6ADBD4CD176365C2B2DCBF10 (fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E* __this, const RuntimeMethod* method) 
 {
+	reg4_key((char*)__this);
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
@@ -25163,7 +25181,7 @@ IL_01f4:
 
 IL_01fc:
 	{
-		fa_cnm_mCAD7A815420A71EB3148A3A20F5116A557ADD717(__this, NULL);
+		reg4_submit((char*)__this);
 		return;
 	}
 

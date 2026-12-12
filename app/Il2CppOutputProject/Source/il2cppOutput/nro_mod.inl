@@ -22,6 +22,7 @@ struct fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E;
 struct fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669;
 struct fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC;
 struct fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F;
+struct gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957;
 struct gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315;
 struct ha_t123F82CE697135A54BDC07003C039B6D00A26877;
 struct hy_t4B2D3EB819928FBEFABF671C46351057121CEE34;
@@ -45,6 +46,7 @@ IL2CPP_EXTERN_C RuntimeClass* fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_il2cp
 IL2CPP_EXTERN_C RuntimeClass* fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* gf_t78001BD8B33B1A32786535A65C8306F7841497AF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ha_t123F82CE697135A54BDC07003C039B6D00A26877_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ib_t74282B44F582BEE7E1BCC02D0599A153800DEDA2_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A_il2cpp_TypeInfo_var;
@@ -83,10 +85,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD*
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void br_bng_m7E702BCE082B2ED4C34C4A1E08A24F73778CB97A (br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* __this, int32_t ___0_a, RuntimeObject* ___1_b, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* br_bnk_m6CC49E7F057C5FCF90A321DCE1BEA6D37511364D (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bwj_mA82021C8B7F287E85564F0C2F5AE04A2C5749C19 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bxp_mAB81801E7CD901D44327F0A13A5466A19A06ABA5 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bxv_mF1AE5EF0FD6FFD499899599E00C2CE4390094177 (String_t* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* dk_byk_mB5A680601446C771E9F0D5E78790FC9CD42D4ECB (String_t* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_byz_m7E8C461FF2576604A904CEFF3DAE82D282DE40E5 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dl_bzc_m51018D13A9617BFDF77D7E51B98B7C09575D3260 (dl_t0E1D0A1C79E829D5BF678F79F3355B9C1498CEB1* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void eg_addInfo_m0BE8A8961EE3CE599B32B1289210F66A2A4D84AB (eg_t03C8D25E3CBB4588EFFC4E752D3A8082772A6C76* __this, String_t* ___0_s, int32_t ___1_Type, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fa_cnm_mCAD7A815420A71EB3148A3A20F5116A557ADD717 (fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fa_cny_m039D3E2AF26D461244E3255F9A2A8480246C9AEB (fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fi_cpv_m7BB69D007C84E47121109A5770ED0D7763722629 (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, String_t* ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fi_cpx_m9F8B9DFA2F3537C55424A95C38EF03528F148B12 (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, String_t* ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* ___5_f, const RuntimeMethod* method);
@@ -106,7 +111,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvs_m6CFD8B616E4D63277E36D0C42F0F6
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool fu_cwj_m1B99529778402416E10F5977BEAC60B56F10FA62 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fu_dja_mCEACCFEE7F105E65EB813CF8727F5D2901418A37 (fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fu_dkg_m22D29614CA7A1AE417F4F20F0F204C41F555317F (fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* __this, br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* ___0_a, String_t* ___1_b, String_t* ___2_c, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gg_bnu_mAD86A92B057694E74ABD3332E5A575AF78C19768 (gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gi_dol_mF1DF599BDD85E18EF7C2124D893894ED70215CAD (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t gi_doo_m5999BDD80B137136FC45D00042F54B325C1C47E6 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t gn_dps_m6265D25325F622CAF54E274137328528C93505AB (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t gn_dpy_m580762A9925B996B8AC1A10BCF9C30620542EEBE (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t gn_dqa_m4792FD73BDF0EF200B42D947FB0526C741F3CBA2 (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
@@ -116,9 +123,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_ecz_m498986941B8E386F064D59704C97DF67
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edm_m5679745F4F639667732FEC23BEA576D101A44288 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hk_ejt_mCA6CB3100C26D4B8C6B982D334B5CBF5CBCC5AE7 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, int32_t ___5_f, bool ___6_g, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_eqj_m7D0294857E8CFD36DBDFB5C88672958AFC0A1774 (hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* __this, String_t* ___0_a, String_t* ___1_b, String_t* ___2_c, String_t* ___3_d, String_t* ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_etz_mBFA8F24A209A3A19CB99D1A3EE8A3EBE34A6B280 (hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* __this, int8_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* iq_exg_m1CD416CEF8F6FEFFECA1FC75ED8AFF1483C02C9C (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iq_eyq_m5F1222259B806C9F18E855386CB8AC4686259F86 (iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void jb__ctor_m4AB17D9D192B5AC85AE2C87D1513D727F2B23882 (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool jb_fan_mEB8F7F5427D788E3297F3D2CE86BEF24CDD11D0D (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* __this, int32_t ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void jb_faq_m4CC58E02853A6DC00065308795B14CDA631A8623 (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void jb_fau_mD65FB8CD1A150F79773B0ACE102305C697258312 (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void jb_fba_m52DA5C6D6ECA76CB50D2696B447F7CF53081F7D6 (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* __this, String_t* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void jb_fbf_mCBED6DE1A418929855F7FDD847D32E7B9D8251EF (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* __this, int32_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* o_zm_m762C40DF009D59B3734A9F68982AAE45B340234C (int32_t ___0_a, const RuntimeMethod* method);
@@ -484,6 +496,7 @@ void nro_init()
 	NRO_META(fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC_il2cpp_TypeInfo_var);
 	NRO_META(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var);
 	NRO_META(gf_t78001BD8B33B1A32786535A65C8306F7841497AF_il2cpp_TypeInfo_var);
+	NRO_META(gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957_il2cpp_TypeInfo_var);
 	NRO_META(ha_t123F82CE697135A54BDC07003C039B6D00A26877_il2cpp_TypeInfo_var);
 	NRO_META(ib_t74282B44F582BEE7E1BCC02D0599A153800DEDA2_il2cpp_TypeInfo_var);
 	NRO_META(if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A_il2cpp_TypeInfo_var);
@@ -1388,32 +1401,322 @@ void nro_gear_paint(void* g)
 }
 
 // ---------------- "Choi moi": register form ----------------
-// the login screen already has a register mode, it only was not reachable any more
-void nro_open_reg()
+#define R4_SF(c) nro_sf(R4_K_##c)
+#define R4_K_dk dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var
+#define R4_K_fi fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_il2cpp_TypeInfo_var
+#define R4_K_fu fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var
+#define R4_K_gg gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957_il2cpp_TypeInfo_var
+#define R4_K_jb jb_t651F47C07C9AE415A769F45484E2E11A29613AE5_il2cpp_TypeInfo_var
+#define R4_K_Main Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var
+#define R4_FN IL2CPP_EXTERN_C
+static inline void r4_wbarrier(void*, void** at, void* v) { *at = v; Il2CppCodeGenWriteBarrier(at, v); }
+#define r4_str(s) nro_str(s)
+static void* r4_newbox() { jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* b = (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5*)il2cpp_codegen_object_new(jb_t651F47C07C9AE415A769F45484E2E11A29613AE5_il2cpp_TypeInfo_var); jb__ctor_m4AB17D9D192B5AC85AE2C87D1513D727F2B23882(b, NULL); return b; }
+#define r4_millis() gi_doo_m5999BDD80B137136FC45D00042F54B325C1C47E6(NULL)
+#define r4_settext(b, s) jb_fba_m52DA5C6D6ECA76CB50D2696B447F7CF53081F7D6((jb_t651F47C07C9AE415A769F45484E2E11A29613AE5*)(b), s, NULL)
+#define r4_regmode(f) fa_cny_m039D3E2AF26D461244E3255F9A2A8480246C9AEB((fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E*)(f), NULL)
+#define r4_basepaint(f, g) gg_bnu_mAD86A92B057694E74ABD3332E5A575AF78C19768((gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957*)(f), NRO_G, NULL)
+#define r4_clip(g, w, h) fj_cqt_mE46E68401D45A4640F021B427441FF80A4F7D6D9(NRO_G, 0, 0, w, h, NULL)
+#define r4_frame(g, x, y, w, h) hk_ejt_mCA6CB3100C26D4B8C6B982D334B5CBF5CBCC5AE7(NRO_G, x, y, w, h, -1, (bool)1, NULL)
+#define r4_text(f, g, s, x, y, a, e) fi_cpx_m9F8B9DFA2F3537C55424A95C38EF03528F148B12((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)(f), NRO_G, s, x, y, a, (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)(e), NULL)
+#define r4_paintbox(b, g) jb_faq_m4CC58E02853A6DC00065308795B14CDA631A8623((jb_t651F47C07C9AE415A769F45484E2E11A29613AE5*)(b), NRO_G, NULL)
+#define r4_dialog(s) dk_bxv_mF1AE5EF0FD6FFD499899599E00C2CE4390094177(s, NULL)
+#define r4_confirm(f) fa_cnm_mCAD7A815420A71EB3148A3A20F5116A557ADD717((fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E*)(f), NULL)
+#define r4_update(b) jb_fau_mD65FB8CD1A150F79773B0ACE102305C697258312((jb_t651F47C07C9AE415A769F45484E2E11A29613AE5*)(b), NULL)
+#define r4_clearkeys() dk_bxp_mAB81801E7CD901D44327F0A13A5466A19A06ABA5(NULL)
+#define r4_type(b, c) jb_fan_mEB8F7F5427D788E3297F3D2CE86BEF24CDD11D0D((jb_t651F47C07C9AE415A769F45484E2E11A29613AE5*)(b), c, NULL)
+// Register form with four rows: account, password, password again, sum. Shared by PC, Android and iOS.
+// Extra state lives in fields of the login screen (fa) that the game never uses:
+//   0x88 / 0x90 the two extra text boxes, 0xa0 / 0xa4 / 0xac the sum (a, b, minus?)
+#define R4_B(p, o) (*(unsigned char*)((char*)(p) + (o)))
+#define R4_I(p, o) (*(int*)((char*)(p) + (o)))
+#define R4_P(p, o) (*(char**)((char*)(p) + (o)))
+#define R4_AGAIN 0x88
+#define R4_ANSWER 0x90
+
+static void r4_set(char* o, int f, void* v) { r4_wbarrier(o, (void**)(o + f), v); }
+
+static int r4_is(char* f)
 {
-	fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E* f = NRO_AT(fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E*, nro_sf(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var), 0xf0);
-	if (!f)
-		return;
-	NRO_AT(uint8_t, f, 0x108) = 0;
-	NRO_AT(uint8_t, f, 0x50) = 1;
-	jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* user = NRO_AT(jb_t651F47C07C9AE415A769F45484E2E11A29613AE5*, f, 0x30);
-	jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* pass = NRO_AT(jb_t651F47C07C9AE415A769F45484E2E11A29613AE5*, f, 0x38);
-	if (!user || !pass)
-		return;
-	jb_fba_m52DA5C6D6ECA76CB50D2696B447F7CF53081F7D6(user, nro_str(""), NULL);
-	jb_fba_m52DA5C6D6ECA76CB50D2696B447F7CF53081F7D6(pass, nro_str(""), NULL);
-	fa_cny_m039D3E2AF26D461244E3255F9A2A8480246C9AEB(f, NULL);
+	return f && f == R4_P(R4_SF(dk), 0xf0) && R4_B(f, 0x51) && R4_P(f, R4_AGAIN) && R4_P(f, R4_ANSWER);
 }
 
-void nro_reg_title(void* fa, void* g)
+static char* r4_num(char* p, int v)
 {
-	if (!g || !NRO_AT(uint8_t, fa, 0x51) || NRO_AT(void*, nro_sf(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var), 0x100) || NRO_AT(uint8_t, nro_sf(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var), 0x208))
+	if (v >= 10)
+		*p++ = (char)('0' + v / 10 % 10);
+	*p++ = (char)('0' + v % 10);
+	return p;
+}
+
+static int r4_result(char* f) { return R4_I(f, 0xac) ? R4_I(f, 0xa0) - R4_I(f, 0xa4) : R4_I(f, 0xa0) + R4_I(f, 0xa4); }
+
+static char* r4_sum(char* f, char* p)
+{
+	p = r4_num(p, R4_I(f, 0xa0));
+	*p++ = ' ';
+	*p++ = R4_I(f, 0xac) ? '-' : '+';
+	*p++ = ' ';
+	p = r4_num(p, R4_I(f, 0xa4));
+	*p++ = ' ';
+	*p++ = '=';
+	return p;
+}
+
+static void r4_question(char* f)
+{
+	char text[16];
+	char* p;
+	long long t = r4_millis();
+	int a, b, k;
+#ifdef R4_TEST
+	t = 86;
+#endif
+	if (t < 0)
+		t = -t;
+	a = (int)(t % 20) + 1;
+	b = (int)(t / 20 % 9) + 1;
+	k = (int)(t / 180 % 2);
+	if (k && a < b)
+	{
+		int x = a;
+		a = b;
+		b = x;
+	}
+	R4_I(f, 0xa0) = a;
+	R4_I(f, 0xa4) = b;
+	R4_I(f, 0xac) = k;
+	// the phone keyboard covers the form, so the hint of the box shows the sum too
+	p = r4_sum(f, text);
+	*p++ = ' ';
+	*p++ = '?';
+	*p = 0;
+	r4_set(R4_P(f, R4_ANSWER), 0x68, r4_str(text));
+	r4_settext(R4_P(f, R4_ANSWER), r4_str(""));
+}
+
+static void r4_box(char* f, int at, int type, const char* hint)
+{
+	char* b = R4_P(f, at);
+	if (!b)
+	{
+		b = (char*)r4_newbox();
+		r4_set(f, at, b);
+		r4_set(b, 0x68, r4_str(hint));
+		R4_I(b, 0x5c) = type;
+		R4_I(b, 0x20) = R4_I(R4_SF(gg), 0) + 2;
+	}
+	R4_B(b, 0x10) = 0;
+	r4_settext(b, r4_str(""));
+}
+
+R4_FN void reg4_open()
+{
+	char* f = R4_P(R4_SF(dk), 0xf0);
+	if (!f || !R4_P(f, 0x30) || !R4_P(f, 0x38))
 		return;
-	char* k = nro_sf(fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_il2cpp_TypeInfo_var);
-	fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* font = NRO_AT(fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*, k, 0xf0);
-	fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* edge = NRO_AT(fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*, k, 0xd0);
-	if (font && edge)
-		fi_cpx_m9F8B9DFA2F3537C55424A95C38EF03528F148B12(font, NRO_G, nro_str("Đăng ký tài khoản mới"), NRO_AT(int32_t, fa, 0xd0) + 90, NRO_AT(int32_t, fa, 0xd4) - 1, 2, edge, NULL);
+	R4_B(f, 0x108) = 0;
+	R4_B(f, 0x50) = 1;
+	R4_I(f, 0x40) = 0;
+	r4_settext(R4_P(f, 0x30), r4_str(""));
+	r4_settext(R4_P(f, 0x38), r4_str(""));
+	r4_box(f, R4_AGAIN, R4_I(R4_SF(jb), 44), "Nhập lại mật khẩu");
+	r4_box(f, R4_ANSWER, R4_I(R4_SF(jb), 40), "Đáp án");
+	r4_question(f);
+	r4_regmode(f);
+}
+
+static void r4_place(char* b, int x, int y, int w)
+{
+	R4_I(b, 0x14) = x;
+	R4_I(b, 0x18) = y;
+	R4_I(b, 0x1c) = w;
+}
+
+// in place of the base paint (the two buttons), last call of the login screen's paint
+R4_FN void reg4_paint(char* f, char* g)
+{
+	char* dk = R4_SF(dk);
+	char* fi = R4_SF(fi);
+	char text[16];
+	int w, h, x, top, bw, i;
+	if (!r4_is(f))
+	{
+		if (!R4_B(f, 0x51))
+			R4_I(f, 0xd4) = R4_I(dk, 164) - 30;
+		r4_basepaint(f, g);
+		return;
+	}
+	if (R4_P(dk, 0x100) || R4_B(R4_SF(fu), 0x208))
+	{
+		r4_basepaint(f, g);
+		return;
+	}
+	w = R4_I(dk, 152);
+	h = R4_I(dk, 156);
+	x = R4_I(f, 0xd0);
+	bw = R4_I(f, 0x44);
+	top = R4_I(dk, 164) - 40;
+	if (top > h - 187)
+		top = h - 187;
+	if (top < 2)
+		top = 2;
+	R4_I(f, 0xd4) = top + 10;
+	r4_clip(g, w, h);
+	r4_frame(g, x, top, w < 200 ? 160 : 180, 154);
+	if (R4_P(fi, 0xf0) && R4_P(fi, 0xd0))
+	{
+		r4_text(R4_P(fi, 0xf0), g, r4_str("Đăng ký tài khoản mới"), x + 90, top + 7, 2, R4_P(fi, 0xd0));
+		*r4_sum(f, text) = 0;
+		r4_text(R4_P(fi, 0xf0), g, r4_str(text), x + 68, top + 26 + 93 + 6, 1, R4_P(fi, 0xd0));
+	}
+	r4_place(R4_P(f, 0x30), x + 10, top + 26, bw);
+	r4_place(R4_P(f, 0x38), x + 10, top + 57, bw);
+	r4_place(R4_P(f, R4_AGAIN), x + 10, top + 88, bw);
+	r4_place(R4_P(f, R4_ANSWER), x + 74, top + 119, bw - 64);
+	r4_paintbox(R4_P(f, 0x30), g);
+	r4_paintbox(R4_P(f, 0x38), g);
+	r4_paintbox(R4_P(f, R4_AGAIN), g);
+	r4_paintbox(R4_P(f, R4_ANSWER), g);
+	for (i = 0x68; i <= 0x78; i += 0x10)
+		if (R4_P(f, i))
+			R4_I(R4_P(f, i), 0x54) = top + 160;
+	r4_clip(g, w, h);
+	r4_basepaint(f, g);
+}
+
+static int r4_bad(char* f, const char* msg)
+{
+	r4_dialog(r4_str(msg));
+	return 0;
+}
+
+static int r4_len(char* s) { return s ? R4_I(s, 0x10) : 0; }
+
+static int r4_plain(char* s)
+{
+	int i, n = r4_len(s);
+	for (i = 0; i < n; i++)
+	{
+		unsigned c = *(unsigned short*)(s + 0x14 + 2 * i);
+		if (!((c >= '0' && c <= '9') || (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')))
+			return 0;
+	}
+	return 1;
+}
+
+static int r4_check(char* f)
+{
+	char* u = R4_P(R4_P(f, 0x30), 0x28);
+	char* a = R4_P(R4_P(f, 0x38), 0x28);
+	char* b = R4_P(R4_P(f, R4_AGAIN), 0x28);
+	char* r = R4_P(R4_P(f, R4_ANSWER), 0x28);
+	int i, n, v = 0;
+	if (r4_len(u) < 6 || r4_len(u) > 20)
+		return r4_bad(f, "Tài khoản phải có từ 6 đến 20 ký tự");
+	if (!r4_plain(u))
+		return r4_bad(f, "Tài khoản chỉ được gồm chữ cái không dấu và số");
+	if (r4_len(a) < 6 || r4_len(a) > 20)
+		return r4_bad(f, "Mật khẩu phải có từ 6 đến 20 ký tự");
+	if (!r4_plain(a))
+		return r4_bad(f, "Mật khẩu chỉ được gồm chữ cái không dấu và số");
+	n = r4_len(a);
+	for (i = 0; i < n && r4_len(b) == n; i++)
+		if (*(unsigned short*)(a + 0x14 + 2 * i) != *(unsigned short*)(b + 0x14 + 2 * i))
+			break;
+	if (r4_len(b) != n || i < n)
+		return r4_bad(f, "Mật khẩu nhập lại không khớp");
+	n = r4_len(r);
+	if (!n)
+		return r4_bad(f, "Vui lòng trả lời phép tính");
+	for (i = 0; i < n && i < 5; i++)
+	{
+		unsigned c = *(unsigned short*)(r + 0x14 + 2 * i);
+		v = c >= '0' && c <= '9' ? v * 10 + (int)(c - '0') : 100000;
+		if (v >= 100000)
+			break;
+	}
+	if (i < n || v != r4_result(f))
+	{
+		r4_question(f);
+		return r4_bad(f, "Trả lời sai phép tính, vui lòng thử lại");
+	}
+	return 1;
+}
+
+// button "Đăng ký"
+R4_FN void reg4_submit(char* f)
+{
+	if (!r4_is(f) || r4_check(f))
+		r4_confirm(f);
+}
+
+// before the key handling of the login screen
+R4_FN void reg4_key(char* f)
+{
+	char* box[4];
+	char* k;
+	int i, cur = -1, next;
+	if (!r4_is(f) || R4_P(R4_SF(dk), 0x100) || R4_B(R4_SF(fu), 0x208))
+		return;
+	box[0] = R4_P(f, 0x30);
+	box[1] = R4_P(f, 0x38);
+	box[2] = R4_P(f, R4_AGAIN);
+	box[3] = R4_P(f, R4_ANSWER);
+	r4_update(box[2]);
+	r4_update(box[3]);
+	k = R4_P(R4_SF(dk), 48);
+	if (!R4_B(R4_SF(Main), 43) || !k || R4_I(k, 0x18) < 26)
+		return;
+	k += 0x20;
+	if (!k[16] && !k[21] && !k[22] && !k[25])
+		return;
+	for (i = 0; i < 4; i++)
+		if (R4_B(box[i], 0x10))
+			cur = i;
+	if (k[25] && cur == 3)
+	{
+		r4_clearkeys();
+		reg4_submit(f);
+		return;
+	}
+	next = k[21] ? (cur <= 0 ? 3 : cur - 1) : (cur + 1) % 4;
+	for (i = 0; i < 4; i++)
+		R4_B(box[i], 0x10) = (unsigned char)(i == next);
+	r4_clearkeys();
+}
+
+// typed character: the game itself only knows the first two boxes
+R4_FN void reg4_char(char* f, int c)
+{
+	if (!r4_is(f))
+		return;
+	if (R4_B(R4_P(f, R4_AGAIN), 0x10))
+		r4_type(R4_P(f, R4_AGAIN), c);
+	else if (R4_B(R4_P(f, R4_ANSWER), 0x10))
+		r4_type(R4_P(f, R4_ANSWER), c);
+}
+
+// text sent with the registration, the server checks it again: 7+5=12
+static void* r4_proof()
+{
+	char* f = R4_P(R4_SF(dk), 0xf0);
+	char text[16];
+	char* p = text;
+	if (!f || !R4_I(f, 0xa0))
+		return 0;
+	p = r4_num(p, R4_I(f, 0xa0));
+	*p++ = R4_I(f, 0xac) ? '-' : '+';
+	p = r4_num(p, R4_I(f, 0xa4));
+	*p++ = '=';
+	p = r4_num(p, r4_result(f));
+	*p = 0;
+	return r4_str(text);
+}
+R4_FN void reg4_send(void* hy, void* user, void* pass, void* a, void* b, void* ver, const RuntimeMethod* m)
+{
+	void* p = r4_proof();
+	hy_eqj_m7D0294857E8CFD36DBDFB5C88672958AFC0A1774((hy_t4B2D3EB819928FBEFABF671C46351057121CEE34*)hy, (String_t*)user, (String_t*)pass, (String_t*)(p ? p : a), (String_t*)b, (String_t*)ver, NULL);
 }
 
 // ---------------- text dialogs on a phone ----------------

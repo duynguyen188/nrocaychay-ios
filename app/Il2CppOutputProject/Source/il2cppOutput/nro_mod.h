@@ -16,10 +16,12 @@ struct fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E;
 struct fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669;
 struct fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F;
 struct gf_t78001BD8B33B1A32786535A65C8306F7841497AF;
+struct gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957;
 struct ha_t123F82CE697135A54BDC07003C039B6D00A26877;
 struct hv_t41424AC3354A1686268DFA97AEC01F1FA8721AAF;
 struct ib_t74282B44F582BEE7E1BCC02D0599A153800DEDA2;
 struct if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A;
+struct jb_t651F47C07C9AE415A769F45484E2E11A29613AE5;
 struct qb_t97DA14CB454FF819C5C77273820372A242FACCB8;
 struct qe_t7A252B62FA90379C0DF6C67C7E5AFB1E6DBA5288;
 struct String_t;
@@ -86,8 +88,12 @@ IL2CPP_EXTERN_C void NRO_O_SpineGiftPopupGuiOverlay_OnGUI(SpineGiftPopupGuiOverl
 IL2CPP_EXTERN_C if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A* NRO_O_if_evy(const RuntimeMethod* m);
 
 // ---------------- interface ----------------
-IL2CPP_EXTERN_C void nro_open_reg();
-IL2CPP_EXTERN_C void nro_reg_title(void* fa, void* g);
+IL2CPP_EXTERN_C void reg4_open();               // register form
+IL2CPP_EXTERN_C void reg4_paint(char* fa, char* g);
+IL2CPP_EXTERN_C void reg4_key(char* fa);
+IL2CPP_EXTERN_C void reg4_char(char* fa, int c);
+IL2CPP_EXTERN_C void reg4_submit(char* fa);
+IL2CPP_EXTERN_C void reg4_send(void* hy, void* user, void* pass, void* a, void* b, void* ver, const RuntimeMethod* m);
 IL2CPP_EXTERN_C void nro_gear_input();
 IL2CPP_EXTERN_C void nro_kb_done(void* br);
 IL2CPP_EXTERN_C void nro_gear_paint(void* g);
