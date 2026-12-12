@@ -8895,6 +8895,8 @@ IL_01c3:
 
 IL_01fe:
 	{
+		nro_open_reg();
+		return;
 		hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* L_52;
 		L_52 = hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317(NULL);
 		String_t* L_53 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
@@ -9000,13 +9002,13 @@ IL_028d:
 		fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E* L_70 = ((dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_StaticFields*)il2cpp_codegen_static_fields_for(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var))->___nmw;
 		NullCheck(L_70);
 		VirtualActionInvoker0::Invoke(4, L_70);
-		dk_bwh_mDC889F306A9308960209FB24AD1F07E593164550(NULL);
+		nro_open_reg();
 		hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* L_71;
 		L_71 = hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317(NULL);
 		String_t* L_72 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		NullCheck(L_71);
-		hy_etn_m793DD73EEF8B44501A1845BF465BED9C72ACE34C(L_71, L_72, NULL);
-		dk_bxy_mAA0799C825D20A8E09AFF45BF9DC6BB963CFFBDA(NULL);
+		
+		
 		il2cpp_codegen_runtime_class_init_inline(hv_t41424AC3354A1686268DFA97AEC01F1FA8721AAF_il2cpp_TypeInfo_var);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_73 = ((hv_t41424AC3354A1686268DFA97AEC01F1FA8721AAF_StaticFields*)il2cpp_codegen_static_fields_for(hv_t41424AC3354A1686268DFA97AEC01F1FA8721AAF_il2cpp_TypeInfo_var))->___smz;
 		int32_t L_74 = ((hv_t41424AC3354A1686268DFA97AEC01F1FA8721AAF_StaticFields*)il2cpp_codegen_static_fields_for(hv_t41424AC3354A1686268DFA97AEC01F1FA8721AAF_il2cpp_TypeInfo_var))->___sns;
