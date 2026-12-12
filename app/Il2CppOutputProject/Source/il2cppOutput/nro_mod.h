@@ -84,6 +84,9 @@ IL2CPP_EXTERN_C void NRO_O_SpineGiftPopupGuiOverlay_OnGUI(SpineGiftPopupGuiOverl
 IL2CPP_EXTERN_C if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A* NRO_O_if_evy(const RuntimeMethod* m);
 
 // ---------------- interface ----------------
+IL2CPP_EXTERN_C void nro_gear_input();
+IL2CPP_EXTERN_C void nro_kb_done(void* br);
+IL2CPP_EXTERN_C void nro_gear_paint(void* g);
 IL2CPP_EXTERN_C void* nro_ebl(int32_t i);
 IL2CPP_EXTERN_C void nro_eczbg(void* ha, void* g, int32_t x, int32_t y, int32_t w, int32_t h, const RuntimeMethod* m);
 IL2CPP_EXTERN_C void nro_box(void* g, int32_t x, int32_t y, int32_t w, int32_t h, const RuntimeMethod* m);

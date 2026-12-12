@@ -6806,6 +6806,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bwc_mB173BD681CF0637A78015F34496A41DF
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bwd_mFE44AC3D67484CF902E149304E9880186457C984 (dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079* __this, const RuntimeMethod* method) 
 {
+	nro_gear_input();
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
@@ -17936,6 +17937,7 @@ IL_033b_1:
 
 IL_03ff_1:
 		{
+			nro_gear_paint(__this->___nnm);
 			goto IL_0404;
 		}
 	}

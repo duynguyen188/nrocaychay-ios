@@ -10626,6 +10626,7 @@ IL_0009:
 		jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* L_1 = __this->___mhm;
 		NullCheck(L_1);
 		jb_fau_mD65FB8CD1A150F79773B0ACE102305C697258312(L_1, NULL);
+		nro_kb_done(__this);
 		il2cpp_codegen_runtime_class_init_inline(Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var);
 		bool L_2 = ((Main_t6125012C4D88701077DD3C4660130C5535730E1E_StaticFields*)il2cpp_codegen_static_fields_for(Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var))->___isWindowsPhone;
 		if (!L_2)

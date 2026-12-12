@@ -24191,7 +24191,7 @@ IL_0054:
 		String_t* L_9 = ((Main_t6125012C4D88701077DD3C4660130C5535730E1E_StaticFields*)il2cpp_codegen_static_fields_for(Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var))->___mainThreadName;
 		bool L_10;
 		L_10 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_8, L_9, NULL);
-		if (!L_10)
+		if (!L_10 || !___0_a)
 		{
 			goto IL_00fe;
 		}
