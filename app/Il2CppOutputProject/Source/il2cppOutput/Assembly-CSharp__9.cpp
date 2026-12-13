@@ -8967,6 +8967,7 @@ IL_0009:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvr_mF88194A0295EFFC41B98A67D4E67B05CD3F2F7FF (const RuntimeMethod* method) 
 {
+	return bxh_cvr(NULL);
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
@@ -9344,7 +9345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool fu_cwc_m67E6239D58C67F0735D8AAF5CD204033
 	{
 		il2cpp_codegen_runtime_class_init_inline(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var);
 		bool L_0;
-		L_0 = fu_cwa_m13B09C079F70BD2EBC6DEA2B834FCEF2018E54C1(NULL);
+		L_0 = bxh_cwa(NULL);
 		V_0 = L_0;
 		bool L_1 = V_0;
 		if (L_1)
@@ -63790,7 +63791,7 @@ IL_006a:
 	{
 		il2cpp_codegen_runtime_class_init_inline(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var);
 		bool L_13;
-		L_13 = fu_cwa_m13B09C079F70BD2EBC6DEA2B834FCEF2018E54C1(NULL);
+		L_13 = bxh_cwa(NULL);
 		if (!L_13)
 		{
 			goto IL_0095;
@@ -63813,7 +63814,7 @@ IL_006a:
 		}
 	}
 	{
-		fu_cxh_mD31465E38FBEA686B665377325FA8072D39BD1C9(__this, NULL);
+		bxh_cxh(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5_il2cpp_TypeInfo_var);
 		iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* L_16;
 		L_16 = iq_exg_m1CD416CEF8F6FEFFECA1FC75ED8AFF1483C02C9C(NULL);
@@ -65864,7 +65865,7 @@ IL_013d:
 		int32_t L_57;
 		L_57 = fu_cvo_m29493AFA71EFB5816CAEDCB8A04571F5B0DF3F48(NULL);
 		NullCheck(L_54);
-		fj_cro_mD7F476E16C25D9AD37E42F85A5E85ACCF14EFF95(L_54, L_55, L_56, L_57, 0, NULL);
+		bxh_paint(L_54, L_55, L_56, L_57, 0, NULL);
 	}
 
 IL_0172:

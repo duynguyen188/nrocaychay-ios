@@ -100,11 +100,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void br_bng_m7E702BCE082B2ED4C34C4A1E08A24F73
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* br_bnk_m6CC49E7F057C5FCF90A321DCE1BEA6D37511364D (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ca__ctor_m644BA713892F26A975D65E90F5B47BD7BB9A5351 (ca_t305E1BE84AA6F010B1134179942C8566882291FD* __this, String_t* ___0_a, RuntimeObject* ___1_b, int32_t ___2_c, RuntimeObject* ___3_d, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bwj_mA82021C8B7F287E85564F0C2F5AE04A2C5749C19 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool dk_bxn_mB3CBFCF21BFEE030CB3DDB7948F5BE08BF8C0E0C (int32_t ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bxp_mAB81801E7CD901D44327F0A13A5466A19A06ABA5 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bxv_mF1AE5EF0FD6FFD499899599E00C2CE4390094177 (String_t* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* dk_byk_mB5A680601446C771E9F0D5E78790FC9CD42D4ECB (String_t* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_byz_m7E8C461FF2576604A904CEFF3DAE82D282DE40E5 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dl_bzc_m51018D13A9617BFDF77D7E51B98B7C09575D3260 (dl_t0E1D0A1C79E829D5BF678F79F3355B9C1498CEB1* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t dw_cic_m019258412DA20E0F0B607F5544A9FD1A6BDC6E7D (dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t dw_cid_m4D0660FF1418AFB737BC8FD655709D4FFA7F0E61 (dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void eg_addInfo_m0BE8A8961EE3CE599B32B1289210F66A2A4D84AB (eg_t03C8D25E3CBB4588EFFC4E752D3A8082772A6C76* __this, String_t* ___0_s, int32_t ___1_Type, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fa_cnm_mCAD7A815420A71EB3148A3A20F5116A557ADD717 (fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fa_cny_m039D3E2AF26D461244E3255F9A2A8480246C9AEB (fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E* __this, const RuntimeMethod* method);
@@ -124,10 +127,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_cro_mD7F476E16C25D9AD37E42F85A5E85ACC
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_translate_m8881E0C3831C7E3BD2ECA7AC63B641D387C462E3 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, int32_t ___0_tx, int32_t ___1_ty, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* fu_cvm_m1DE158988424F9E1BCE8B72BD5A03B2AA15F4BB0 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvn_mB40DAA182441AA8CBAC3C929AF2E4F5408526079 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvo_m29493AFA71EFB5816CAEDCB8A04571F5B0DF3F48 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvp_mA039D69840E4A7A61D4EA8D840DEAE73021FC148 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvr_mF88194A0295EFFC41B98A67D4E67B05CD3F2F7FF (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvs_m6CFD8B616E4D63277E36D0C42F0F6B3EAE24BBFD (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool fu_cwa_m13B09C079F70BD2EBC6DEA2B834FCEF2018E54C1 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool fu_cwj_m1B99529778402416E10F5977BEAC60B56F10FA62 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fu_cxh_mD31465E38FBEA686B665377325FA8072D39BD1C9 (fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_dai_mC24572D4213E2436D35F9AA9B81726D6BCB70CA0 (int32_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fu_dja_mCEACCFEE7F105E65EB813CF8727F5D2901418A37 (fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fu_dkg_m22D29614CA7A1AE417F4F20F0F204C41F555317F (fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* __this, br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* ___0_a, String_t* ___1_b, String_t* ___2_c, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gg_bnu_mAD86A92B057694E74ABD3332E5A575AF78C19768 (gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
@@ -1376,7 +1383,7 @@ static bool nro_gear_hit(int32_t x, int32_t y)
 {
 	char* dk = nro_sf(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var);
 	int32_t cx = fu_cvr_mF88194A0295EFFC41B98A67D4E67B05CD3F2F7FF(NULL);
-	int32_t left = fu_cvn_mB40DAA182441AA8CBAC3C929AF2E4F5408526079(NULL) + fu_cvp_mA039D69840E4A7A61D4EA8D840DEAE73021FC148(NULL) + 2, right = cx + 36;
+	int32_t left = bxh_right() + 2, right = cx + 36;   // v43: the trophy right of the gift box is not part of the gear
 	void* p = NRO_AT(void*, dk, 0xd8);
 	if (p && NRO_AT(uint8_t, p, 0x10))
 	{
@@ -2576,6 +2583,100 @@ R4_FN void clone_input(void)
 		CL_HA(h, 0x220) = 0;
 		r4_closepanel(h);
 	}
+}
+
+
+// ---------------- v43: ranking trophy right of the gift box ----------------
+#define R4_K_dn dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var
+#define bxh_cvn() fu_cvn_mB40DAA182441AA8CBAC3C929AF2E4F5408526079(NULL)
+#define bxh_cvo() fu_cvo_m29493AFA71EFB5816CAEDCB8A04571F5B0DF3F48(NULL)
+#define bxh_cvp() fu_cvp_mA039D69840E4A7A61D4EA8D840DEAE73021FC148(NULL)
+#define bxh_dai(n) fu_dai_mC24572D4213E2436D35F9AA9B81726D6BCB70CA0(n, NULL)
+#define bxh_load(s) ((void*)dk_byk_mB5A680601446C771E9F0D5E78790FC9CD42D4ECB((String_t*)(s), NULL))
+#define bxh_width(t) dw_cic_m019258412DA20E0F0B607F5544A9FD1A6BDC6E7D((dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8*)(t), NULL)
+#define bxh_height(t) dw_cid_m4D0660FF1418AFB737BC8FD655709D4FFA7F0E61((dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8*)(t), NULL)
+#define bxh_inside(x, y, w, h) dk_bxn_mB3CBFCF21BFEE030CB3DDB7948F5BE08BF8C0E0C(x, y, w, h, NULL)
+#define bxh_orig_cwa() fu_cwa_m13B09C079F70BD2EBC6DEA2B834FCEF2018E54C1(NULL)
+#define bxh_orig_cxh(f) fu_cxh_mD31465E38FBEA686B665377325FA8072D39BD1C9((fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F*)(f), NULL)
+// v43: "Xep hang" trophy to the right of the gift box (Tan Thu). Shared by PC, Android and iOS.
+// Picture /body/24483 (new resource), kept in fu.pxr (static +0x358, never read by the game) so it stays alive.
+// Tap -> message -108 byte 106, the server opens the ranking menu (dragon.t.RankBoard).
+// The game logo / gear (fu.cvr) moves right by the trophy width + gap.
+#define BXH_GAP 4
+#define BXH_SLOT ((void**)(R4_SF(fu) + 0x358))
+#define bxh_last (*(void**)((char*)R4_CLONE_DATA + 0xF40))                 // only compared
+#define bxh_retry (*(long long*)((char*)R4_CLONE_DATA + 0xF48))
+
+static void* bxh_img(void)
+{
+	void** slot = BXH_SLOT;
+	if (*slot && *slot == bxh_last)
+		return *slot;
+	long long now = r4_millis();
+	if (now < bxh_retry)
+		return 0;
+	void* t = bxh_load(r4_str("/body/24483.png"));
+	if (!t)
+	{
+		bxh_retry = now + 5000;
+		return 0;
+	}
+	r4_wbarrier(R4_SF(fu), slot, t);
+	bxh_last = t;
+	return t;
+}
+
+static int bxh_gift_on(void)
+{
+	return *(void**)(R4_SF(fu) + 0x2d8) && *(void**)(R4_SF(dn) + 0x2c8);
+}
+
+static int bxh_x(void)
+{
+	return bxh_cvn() + bxh_cvp() + BXH_GAP;
+}
+
+// right edge of the trophy (gift box if there is no trophy)
+R4_FN int bxh_right(void)
+{
+	void* t = bxh_img();
+	return bxh_cvn() + bxh_cvp() + (t ? BXH_GAP + bxh_width(t) : 0);
+}
+
+R4_FN int bxh_cvr(const void* m)
+{
+	void* t = bxh_img();
+	return bxh_cvn() + bxh_cvp() + bxh_dai(22) + (t ? BXH_GAP + bxh_width(t) : 0);
+}
+
+static int bxh_hit(void)
+{
+	void* t = bxh_gift_on() ? bxh_img() : 0;
+	return t && bxh_inside(bxh_x(), bxh_cvo(), bxh_width(t), bxh_height(t));
+}
+
+// replaces the calls to fu.cwa (pointer on the gift box)
+R4_FN unsigned char bxh_cwa(const void* m)
+{
+	return bxh_orig_cwa() || bxh_hit();
+}
+
+// replaces the call to fu.cxh in fu.dka (open the gift box)
+R4_FN void bxh_cxh(void* fu, const void* m)
+{
+	if (bxh_hit())
+		r4_pet(106);
+	else
+		bxh_orig_cxh(fu);
+}
+
+// replaces the drawing of the gift box in fu.dkd
+R4_FN void bxh_paint(void* g, void* gift, int x, int y, int a, const void* m)
+{
+	r4_image(g, gift, x, y, a);
+	void* t = bxh_img();
+	if (t)
+		r4_image(g, t, bxh_x(), y, 0);
 }
 
 
