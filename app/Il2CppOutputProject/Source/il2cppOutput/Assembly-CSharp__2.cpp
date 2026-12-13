@@ -25277,7 +25277,7 @@ IL_7f06_2:
 					L_5159 = fh_reader_mF63ABD78D21D0F869EF8530622D28052D5D469F5_inline(L_5158, NULL);
 					NullCheck(L_5159);
 					int8_t L_5160;
-					L_5160 = gn_dpu_m259DF0829B2DA75D8E3B8443791AB80B12C65A23(L_5159, NULL);
+					L_5160 = mtv_read(L_5159, NULL);
 					V_635 = (bool)((((int32_t)L_5160) == ((int32_t)1))? 1 : 0);
 					il2cpp_codegen_runtime_class_init_inline(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var);
 					ha_t123F82CE697135A54BDC07003C039B6D00A26877* L_5161 = ((dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_StaticFields*)il2cpp_codegen_static_fields_for(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var))->___nmt;

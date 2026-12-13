@@ -49955,7 +49955,7 @@ IL_03f4:
 		int32_t L_141 = __this->___rvf;
 		int32_t L_142 = ((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_StaticFields*)il2cpp_codegen_static_fields_for(fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_il2cpp_TypeInfo_var))->___pgx;
 		NullCheck(L_137);
-		fi_cpv_m7BB69D007C84E47121109A5770ED0D7763722629(L_137, L_138, L_139, ((int32_t)il2cpp_codegen_add(L_140, ((int32_t)(L_141/2)))), ((int32_t)59), L_142, NULL);
+		mtv_title(L_137, L_138, L_139, ((int32_t)il2cpp_codegen_add(L_140, ((int32_t)(L_141/2)))), ((int32_t)59), L_142, NULL);
 		return;
 	}
 
@@ -52787,7 +52787,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_eee_m5BFC745A4C96D1DF4C0400697502EAF7
 		fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* L_17 = ___0_a;
 		String_t* L_18 = ((gf_t78001BD8B33B1A32786535A65C8306F7841497AF_StaticFields*)il2cpp_codegen_static_fields_for(gf_t78001BD8B33B1A32786535A65C8306F7841497AF_il2cpp_TypeInfo_var))->___qyc;
 		NullCheck(L_16);
-		fi_cpv_m7BB69D007C84E47121109A5770ED0D7763722629(L_16, L_17, L_18, ((int32_t)60), 4, 0, NULL);
+		mtv_title(L_16, L_17, L_18, ((int32_t)60), 4, 0, NULL);
 		fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* L_19 = ((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_StaticFields*)il2cpp_codegen_static_fields_for(fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_il2cpp_TypeInfo_var))->___pie;
 		fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* L_20 = ___0_a;
 		String_t* L_21 = V_0;

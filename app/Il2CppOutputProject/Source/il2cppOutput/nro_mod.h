@@ -116,6 +116,8 @@ IL2CPP_EXTERN_C void nro_skf(void* g, void* img, int32_t x, int32_t y, int32_t a
 IL2CPP_EXTERN_C void sk80_frame(void* g, void* img, int x, int y, int anchor, const void* m);
 IL2CPP_EXTERN_C void sk80_mark(void* g, void* img, int x, int y, int anchor, const void* m);
 IL2CPP_EXTERN_C void sk80_arrow(void* g, void* img, int a, int b, int c, int d, int e, int x, int y, int anchor, const void* m);
+IL2CPP_EXTERN_C signed char mtv_read(void* reader, const void* m);
+IL2CPP_EXTERN_C void mtv_title(void* f, void* g, void* s, int x, int y, int anchor, const void* m);
 IL2CPP_EXTERN_C void sk80_icon(void* skill, int x, int y, void* g, const void* m);
 IL2CPP_EXTERN_C void nro_stat(int32_t* hp, int32_t* ki, int32_t* sd);
 IL2CPP_EXTERN_C bool nro_msg(void* msg);

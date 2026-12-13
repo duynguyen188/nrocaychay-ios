@@ -124,6 +124,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gg_bnu_mAD86A92B057694E74ABD3332E5A575AF
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gi_dol_mF1DF599BDD85E18EF7C2124D893894ED70215CAD (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t gi_doo_m5999BDD80B137136FC45D00042F54B325C1C47E6 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t gn_dps_m6265D25325F622CAF54E274137328528C93505AB (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t gn_dpu_m259DF0829B2DA75D8E3B8443791AB80B12C65A23 (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t gn_dpy_m580762A9925B996B8AC1A10BCF9C30620542EEBE (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t gn_dqa_m4792FD73BDF0EF200B42D947FB0526C741F3CBA2 (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t gn_dqb_m7EC0CBC091F21FD781342A9AFD037C996CAC4DFC (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
@@ -1779,6 +1780,28 @@ R4_FN void sk80_icon(void* skill, int x, int y, void* g, const void* m)
 	SK_END
 }
 
+#define R4_K_gf gf_t78001BD8B33B1A32786535A65C8306F7841497AF_il2cpp_TypeInfo_var
+#define r4_readbyte(r) gn_dpu_m259DF0829B2DA75D8E3B8443791AB80B12C65A23((gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315*)(r), NULL)
+#define r4_label(f, g, s, x, y, a) fi_cpv_m7BB69D007C84E47121109A5770ED0D7763722629((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)(f), NRO_G, (String_t*)(s), x, y, a, NULL)
+
+// title of the look-only chest: the server opens it with 2 instead of 0 in message -35/1 (flag kept in an unused byte of the panel)
+#define MTV_HA (*(char**)(R4_SF(dk) + 0xd8))
+R4_FN signed char mtv_read(void* reader, const void* m)
+{
+	signed char v = (signed char)r4_readbyte(reader);
+	char* h = MTV_HA;
+	if (h)
+		h[0x225] = v == 2;
+	return v;
+}
+
+R4_FN void mtv_title(void* f, void* g, void* s, int x, int y, int anchor, const void* m)
+{
+	char* h = MTV_HA;
+	if (h && h[0x225] && s == *(void**)(R4_SF(gf) + 0x650))
+		s = r4_str("REVIEW QU\xc3\x80 MTV");
+	r4_label(f, g, s, x, y, anchor);
+}
 
 // ---------------- text dialogs on a phone ----------------
 // OK of the keyboard sends the text and closes the dialog, leaving the keyboard cancels it. The game only hid the
