@@ -11153,6 +11153,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iq_exh_m0B11E96B1AE22213BD0A207F4C48BE7F
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iq_exi_m6E4510A3A2CB1BA2C7D17FAC52A88C961819888A (iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* __this, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		clone_exi((char*)__this);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{

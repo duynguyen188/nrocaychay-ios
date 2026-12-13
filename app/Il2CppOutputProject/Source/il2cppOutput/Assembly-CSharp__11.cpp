@@ -63137,6 +63137,11 @@ IL_0030:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_efu_m07CCE24DD3F36B8A30B20BC6039BBEDFDCAAC2FF (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		clone_efu((char*)__this);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{

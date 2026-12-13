@@ -159,6 +159,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_eey_m2485442DBC60018D4EB92FDB38B8467B
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_eez_m09BE80A212DAA29631006357BB4F393F4363A58D (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_efe_m82CD1545845673567F9F2D08F0A21ABFF855B550 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_efr_m3CA957230E8193EA5CE8EFF4FE691BFA12465AB8 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_efu_m07CCE24DD3F36B8A30B20BC6039BBEDFDCAAC2FF (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_setTabInventory_mD70B0CC23B9BA0EE6B449E81164BBE7F43BE9B30 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, bool ___0_resetSelect, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hk_ejt_mCA6CB3100C26D4B8C6B982D334B5CBF5CBCC5AE7 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, int32_t ___5_f, bool ___6_g, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317 (const RuntimeMethod* method);
@@ -168,6 +169,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_etz_mBFA8F24A209A3A19CB99D1A3EE8A3EBE
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ig_ewm_m357F8D9186A836FF48A531E00D74F8F2911764D3 (ig_tFD610F0CCC5FBDF0BCA35F299D8C51F24B173F54* __this, int32_t ___0_a, int32_t ___1_b, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___2_c, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void io_exc_m1CF034AFB74AA2D639BFB8F5F38593BF2ECF0A49 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, int32_t ___5_f, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* iq_exg_m1CD416CEF8F6FEFFECA1FC75ED8AFF1483C02C9C (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iq_exi_m6E4510A3A2CB1BA2C7D17FAC52A88C961819888A (iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iq_eyq_m5F1222259B806C9F18E855386CB8AC4686259F86 (iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void jb__ctor_m4AB17D9D192B5AC85AE2C87D1513D727F2B23882 (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool jb_fan_mEB8F7F5427D788E3297F3D2CE86BEF24CDD11D0D (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* __this, int32_t ___0_a, const RuntimeMethod* method);
@@ -1870,6 +1872,9 @@ static int64_t nro_cldata[512];
 #define ORIG_edr(h, g) (nro_skip_next = 1, ha_edr_m83E5E012F47F448DC97DC074722B8CBE131E4266((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NRO_G, NULL))
 #define ORIG_edq(h, g) (nro_skip_next = 1, ha_edq_mA9DE4F07E243CC87D89F9C951414262F87AFD851((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NRO_G, NULL))
 #define ORIG_efe(h) (nro_skip_next = 1, ha_efe_m82CD1545845673567F9F2D08F0A21ABFF855B550((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
+#define ORIG_efu(h) (nro_skip_next = 1, ha_efu_m07CCE24DD3F36B8A30B20BC6039BBEDFDCAAC2FF((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
+#define ORIG_exi(q) (nro_skip_next = 1, iq_exi_m6E4510A3A2CB1BA2C7D17FAC52A88C961819888A((iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5*)(q), NULL))
+#define r4_pet(n) nro_send(n)
 #define r4_newlike(a, n) ((void*)SZArrayNew(((RuntimeObject*)(a))->klass, (uint32_t)(n)))
 #define r4_cliprect(g, x, y, w, h) fj_cqt_mE46E68401D45A4640F021B427441FF80A4F7D6D9(NRO_G, x, y, w, h, NULL)
 #define r4_move(g, x, y) fj_translate_m8881E0C3831C7E3BD2ECA7AC63B641D387C462E3(NRO_G, x, y, NULL)
@@ -2198,6 +2203,86 @@ R4_FN void clone_bagtab(char* ha, void* g)	// ha.edq: the player's bag, on a wid
 {
 	if (!cl_usedtab(ha))
 		ORIG_edq(ha, g);
+}
+
+// ---- tab "Chuc Nang": one more row "Xem boss" right below "Cai dat VIP" (gf+0x5b8). The list is the static string[] ha.rso
+// (static field 0x188), built by iq.exi; the game acts on the row NUMBER, so while its own code handles a tap the row is taken out.
+#define CL_BOSS_ROW "Xem boss"
+static void** cl_rso(void)
+{
+	char* h = MTV_HA;
+	return h && *(char**)h ? (void**)(*(char**)(*(char**)h + 0xb8) + 0x188) : 0;
+}
+static int cl_isboss(char* s)
+{
+	const char* t = CL_BOSS_ROW;
+	int n = 0, k;
+	while (t[n])
+		n++;
+	if (!s || CL_HA(s, 0x10) != n)
+		return 0;
+	for (k = 0; k < n; k++)
+		if (CL_AT(unsigned short, s, 0x14 + 2 * k) != (unsigned char)t[k])
+			return 0;
+	return 1;
+}
+static int cl_bossrow(char* a)
+{
+	int k;
+	for (k = 0; a && k < CL_HA(a, 0x18); k++)
+		if (cl_isboss(CL_AT(char*, a, 0x20 + 8 * k)))
+			return k;
+	return -1;
+}
+R4_FN void clone_exi(char* iq)		// iq.exi: builds the list
+{
+	void** slot;
+	char *a, *n, *vip;
+	int len, k, at = -1;
+	ORIG_exi(iq);
+	if (!(slot = cl_rso()) || !(a = (char*)*slot) || cl_bossrow(a) >= 0)
+		return;
+	vip = CL_AT(char*, R4_SF(gf), 0x5b8);
+	len = CL_HA(a, 0x18);
+	for (k = 0; k < len; k++)
+		if (CL_AT(char*, a, 0x20 + 8 * k) == vip)
+			at = k;
+	if (at < 0)
+		return;
+	n = (char*)r4_newlike(a, len + 1);
+	for (k = 0; k < len; k++)
+		r4_wbarrier(n, (void**)(n + 0x20 + 8 * (k > at ? k + 1 : k)), CL_AT(void*, a, 0x20 + 8 * k));
+	r4_wbarrier(n, (void**)(n + 0x20 + 8 * (at + 1)), r4_str(CL_BOSS_ROW));
+	r4_wbarrier(0, slot, n);
+}
+R4_FN void clone_efu(char* ha)		// ha.efu: a row of the list was tapped
+{
+	void** slot = cl_rso();
+	char *a = slot ? (char*)*slot : 0, *o;
+	int sel = CL_HA(ha, 0x230), at = cl_bossrow(a), len, k;
+	if (at < 0 || sel < 0)
+	{
+		ORIG_efu(ha);
+		return;
+	}
+	if (sel == at)
+	{
+		r4_pet(102);		// server: menu of the boss lists
+		return;
+	}
+	len = CL_HA(a, 0x18);
+	o = (char*)r4_newlike(a, len - 1);
+	for (k = 0; k < len; k++)
+		if (k != at)
+			r4_wbarrier(o, (void**)(o + 0x20 + 8 * (k > at ? k - 1 : k)), CL_AT(void*, a, 0x20 + 8 * k));
+	r4_wbarrier(0, slot, o);
+	if (sel > at)
+		CL_HA(ha, 0x230) = sel - 1;
+	ORIG_efu(ha);
+	if (*slot == o)
+		r4_wbarrier(0, slot, a);	// the game did not build a new list meanwhile
+	if (sel > at && CL_HA(ha, 0x230) == sel - 1)
+		CL_HA(ha, 0x230) = sel;
 }
 
 // tab "Thong tin" cua bang ban sao: 6 dong chi so, tu dong 7 la cac chieu. Bam (2 lan) vao 1 chieu -> -40 loai 17 (so thu tu chieu):
