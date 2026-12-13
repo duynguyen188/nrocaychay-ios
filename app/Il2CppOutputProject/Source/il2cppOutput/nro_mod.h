@@ -122,6 +122,15 @@ IL2CPP_EXTERN_C void clone_bag_menu(void* menu, void* vec, int x, int y, char* h
 IL2CPP_EXTERN_C void clone_box_menu(void* menu, void* vec, int x, int y, char* ha);
 IL2CPP_EXTERN_C void clone_action(char* ha, int id, char* item);
 IL2CPP_EXTERN_C void clone_input();
+IL2CPP_EXTERN_C bool nro_skip();
+IL2CPP_EXTERN_C void clone_keys(char* ha);
+IL2CPP_EXTERN_C void clone_tabs(char* ha);
+IL2CPP_EXTERN_C void clone_scroll(char* ha);
+IL2CPP_EXTERN_C void clone_tick(char* ha);
+IL2CPP_EXTERN_C void clone_select(char* ha);
+IL2CPP_EXTERN_C void clone_paint(char* ha, void* g, unsigned char second);
+IL2CPP_EXTERN_C void clone_hide(char* ha);
+IL2CPP_EXTERN_C void clone_msg(void* cb, char* msg);
 IL2CPP_EXTERN_C void sk80_icon(void* skill, int x, int y, void* g, const void* m);
 IL2CPP_EXTERN_C void nro_stat(int32_t* hp, int32_t* ki, int32_t* sd);
 IL2CPP_EXTERN_C bool nro_msg(void* msg);

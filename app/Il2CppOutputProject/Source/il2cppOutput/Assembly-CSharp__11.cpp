@@ -13495,6 +13495,11 @@ IL_012b:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dxr_m75ED2C5261C5F5118EC7EEF42E9D8C332245E900 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		clone_keys((char*)__this);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
@@ -17708,6 +17713,11 @@ IL_009c:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dyl_m949CAE4D5CECACAD8B5D6B411EF5D08CC9534684 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		clone_scroll((char*)__this);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
@@ -19824,6 +19834,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dyr_m3F0E713E5FC262FBCA362CFD02D892F1
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dys_m7CABBBF82EAD928D4B1019D94AD881E0522669D7 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		clone_tabs((char*)__this);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
@@ -28756,6 +28771,11 @@ IL_0535:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dzy_mEB4AB2F32CD40EDBC2BA4B85438C86A7721AACBE (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, bool ___1_b, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		clone_paint((char*)__this, ___0_a, ___1_b);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
@@ -58329,6 +58349,7 @@ IL_0147:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_hide_m056F5FE22486BC50D893CC68BD70F69EFBA116BE (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method) 
 {
+	clone_hide((char*)__this);
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
@@ -58748,6 +58769,11 @@ IL_0277:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_eez_m09BE80A212DAA29631006357BB4F393F4363A58D (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		clone_tick((char*)__this);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
@@ -62112,6 +62138,11 @@ IL_0078:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_efr_m3CA957230E8193EA5CE8EFF4FE691BFA12465AB8 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		clone_select((char*)__this);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{

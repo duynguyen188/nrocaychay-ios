@@ -5,6 +5,7 @@
 
 struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F;
 struct DirectoryInfo_tEAEEC018EB49B4A71907FFEAFE935FAA8F9C1FE2;
+struct Item_tFAF77888D49883A321EB596A7D93CB5615D37E95;
 struct Main_t6125012C4D88701077DD3C4660130C5535730E1E;
 struct Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6;
 struct Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05;
@@ -137,10 +138,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t gn_dqa_m4792FD73BDF0EF200B42D947FB052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t gn_dqb_m7EC0CBC091F21FD781342A9AFD037C996CAC4DFC (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gp__ctor_m808AC72D0DBBD0675FDDB77A2B699C465C5A71DF (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gp_dqr_m5271BF138B9AC8AA5AC9AF22713502D4E5BA5477 (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, RuntimeObject* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dxi_m9960E91B25A1EEFE1F682F240CC28DC0A823BDBE (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, Item_tFAF77888D49883A321EB596A7D93CB5615D37E95* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dxr_m75ED2C5261C5F5118EC7EEF42E9D8C332245E900 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dyl_m949CAE4D5CECACAD8B5D6B411EF5D08CC9534684 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dys_m7CABBBF82EAD928D4B1019D94AD881E0522669D7 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dyt_m12E4F6B6BDF51CCDB00B0349F5D8CD260F61F37D (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dyu_m39365B21B66204C1F93F3F1BC232E22FA2D5291E (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, bool ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dze_m253EB0F50CEAD26B6F1E94BAEA6886A3DEE8174D (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dzy_mEB4AB2F32CD40EDBC2BA4B85438C86A7721AACBE (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, bool ___1_b, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ha_ebd_m342FF15A8D899EE50D15EFA0C681B1D5E6E0FED7 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* ha_ebl_mE4F7BB03BF47F98A7ECD354B6782091AA0B3112E (int32_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_ecz_m498986941B8E386F064D59704C97DF67ABCA87F2 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edm_m5679745F4F639667732FEC23BEA576D101A44288 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_hide_m056F5FE22486BC50D893CC68BD70F69EFBA116BE (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edp_m0ADBB2FA8F49FF562D490235F4B7ACE462AA8BAD (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_eey_m2485442DBC60018D4EB92FDB38B8467BCB805920 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_eez_m09BE80A212DAA29631006357BB4F393F4363A58D (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_efr_m3CA957230E8193EA5CE8EFF4FE691BFA12465AB8 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_setTabInventory_mD70B0CC23B9BA0EE6B449E81164BBE7F43BE9B30 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, bool ___0_resetSelect, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hk_ejt_mCA6CB3100C26D4B8C6B982D334B5CBF5CBCC5AE7 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, int32_t ___5_f, bool ___6_g, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_epz_mA91C3DD8B04575C9BB37DA847F3879D7686104AA (hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* __this, int8_t ___0_a, int32_t ___1_b, const RuntimeMethod* method);
@@ -1046,6 +1060,7 @@ bool nro_msg(void* msg)
 	if (!msg)
 		return false;
 	int16_t cmd = NRO_AT(int16_t, msg, 0x10);
+	clone_msg(NULL, (char*)msg);
 	if (cmd != 109 && cmd != 110)
 		return false;
 	gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* r = NRO_AT(gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315*, msg, 0x18);
@@ -1175,7 +1190,7 @@ void* nro_lbl(void* arr)
 		return arr;
 	if (!nro_refs->labels)
 	{
-		static const char* const T[6] = { "Đi theo", "Săn boss", "Up quái", "Thu hồi", "Hành trang", "Lấy hết đồ" };
+		static const char* const T[6] = { "Đi theo", "Săn boss", "Up quái", "Thu hồi", "Rương đồ", "Lấy hết rương" };
 		void* a = SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, 6);
 		nro_setref(&nro_refs->labels, a);
 		for (int32_t i = 0; i < 6; i++)
@@ -1812,7 +1827,7 @@ R4_FN void mtv_title(void* f, void* g, void* s, int x, int y, int anchor, const 
 {
 	char* h = MTV_HA;
 	if (h && h[0x225] && s == *(void**)(R4_SF(gf) + 0x650))
-		s = r4_str(h[0x225] == 3 ? "H\xc3\xa0nh trang b\xe1\xba\xa3n sao" : "REVIEW QU\xc3\x80 MTV");
+		s = r4_str(h[0x225] == 3 ? "R\xc6\xb0\xc6\xa1ng \xc4\x91\xe1\xbb\x93 b\xe1\xba\xa3n sao" : "REVIEW QU\xc3\x80 MTV");
 	r4_label(f, g, s, x, y, anchor);
 }
 #define r4_me() nro_me()
@@ -1822,11 +1837,35 @@ static void* r4_newcmd(String_t* s, void* ha, int id, void* item) { ca_t305E1BE8
 #define r4_vecadd(v, c) gp_dqr_m5271BF138B9AC8AA5AC9AF22713502D4E5BA5477((gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B*)(v), (RuntimeObject*)(c), NULL)
 #define r4_menu(m, v, x, y) Menu_cpa_m063D0999FD5204E7206A90B94C3356E0FE8DC804((Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05*)(m), (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B*)(v), x, y, NULL)
 #define r4_getitem(t, i) hy_epz_mA91C3DD8B04575C9BB37DA847F3879D7686104AA(hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317(NULL), (int8_t)(t), i, NULL)
-#define r4_hidepanel(h) ha_hide_m056F5FE22486BC50D893CC68BD70F69EFBA116BE((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL)
+// hooked functions: each starts with "if (!nro_skip()) { clone_xxx(...); return; }"; the original is called with the skip mark set
+static int32_t nro_skip_next = 0;
+bool nro_skip() { bool s = nro_skip_next != 0; nro_skip_next = 0; return s; }
+#define ORIG_dxr(h) (nro_skip_next = 1, ha_dxr_m75ED2C5261C5F5118EC7EEF42E9D8C332245E900((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
+#define ORIG_dys(h) (nro_skip_next = 1, ha_dys_m7CABBBF82EAD928D4B1019D94AD881E0522669D7((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
+#define ORIG_dyl(h) (nro_skip_next = 1, ha_dyl_m949CAE4D5CECACAD8B5D6B411EF5D08CC9534684((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
+#define ORIG_eez(h) (nro_skip_next = 1, ha_eez_m09BE80A212DAA29631006357BB4F393F4363A58D((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
+#define ORIG_efr(h) (nro_skip_next = 1, ha_efr_m3CA957230E8193EA5CE8EFF4FE691BFA12465AB8((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
+#define ORIG_dzy(h, g, b) (nro_skip_next = 1, ha_dzy_mEB4AB2F32CD40EDBC2BA4B85438C86A7721AACBE((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NRO_G, (b) != 0, NULL))
+#define R4_K_bo bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD_il2cpp_TypeInfo_var
+#define R4_CLONE_ON (NRO_D.flag != 0)
+#define R4_CLONE_ASKED (NRO_D.flag & 2)
+#define R4_CLONE_ASK() (NRO_D.flag = 3)
+#define r4_invtab(h, r) ha_setTabInventory_mD70B0CC23B9BA0EE6B449E81164BBE7F43BE9B30((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), (bool)(r), NULL)
+#define r4_tab1(h) ha_dyu_m39365B21B66204C1F93F3F1BC232E22FA2D5291E((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), (bool)0, NULL)
+#define r4_tab2(h) ha_dyt_m12E4F6B6BDF51CCDB00B0349F5D8CD260F61F37D((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL)
+#define r4_bagtop(h) ha_ebd_m342FF15A8D899EE50D15EFA0C681B1D5E6E0FED7((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL)
+#define r4_bagpaint(h, g) ha_edp_m0ADBB2FA8F49FF562D490235F4B7ACE462AA8BAD((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NRO_G, NULL)
+#define r4_iteminfo(h, i) ha_dxi_m9960E91B25A1EEFE1F682F240CC28DC0A823BDBE((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), (Item_tFAF77888D49883A321EB596A7D93CB5615D37E95*)(i), NULL)
+#define r4_boxtab(h) ha_dze_m253EB0F50CEAD26B6F1E94BAEA6886A3DEE8174D((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL)
+#define r4_closepanel(h) ha_eey_m2485442DBC60018D4EB92FDB38B8467BCB805920((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL)
 
-// ---- the clone's own bag: server opens the chest view with 3 (kept in ha+0x225). Requests -40: 10 put in, 11 use, 12 take out, 13 auto use
+// ---- the clone's own bag (bo.lta of the pet object) is drawn below its equipment in the first tab of its panel, with the player's own bag screen.
+// Its chest is a separate store: the server opens the chest view with 3 (kept in ha+0x225).
+// Requests -40: 10 put in the bag, 11 use, 12 take out, 13 auto use, 14 chest -> player, 15 chest -> bag, 16 send me the bag
+// Message 111: 0 = the next box list is the clone's bag, 1 = end of it, 2 = the panel closed by the number box may open again
 #define CL_AT(t, p, o) (*(t*)((char*)(p) + (o)))
-enum { CL_PUT = 2091, CL_USE, CL_TAKE, CL_AUTO };
+enum { CL_PUT = 2091, CL_USE, CL_TAKE, CL_AUTO, CL_CTAKE, CL_CBAG };
+#define CL_PET (*(char**)(R4_SF(bo) + 0xb0))
 
 static int cl_index(char* arr, char* item)
 {
@@ -1856,7 +1895,7 @@ R4_FN void clone_bag_menu(void* menu, void* vec, int x, int y, char* ha)
 	r4_menu(menu, vec, x, y);
 }
 
-// menu of an item in the opened chest: when it is the clone's bag, its own three choices
+// menu of an item in the opened chest: when it is the clone's chest, its own two choices
 R4_FN void clone_box_menu(void* menu, void* vec, int x, int y, char* ha)
 {
 	char* me = (char*)r4_me();
@@ -1864,20 +1903,256 @@ R4_FN void clone_box_menu(void* menu, void* vec, int x, int y, char* ha)
 	if (me && item && CL_AT(signed char, ha, 0x225) == 3 && cl_index(CL_AT(char*, me, 0x260), item) >= 0)
 	{
 		vec = r4_newvec();
+		cl_add(vec, ha, "L\xe1\xba\xa5y ra", CL_CTAKE, item);
+		cl_add(vec, ha, "Cho v\xc3\xa0o\nh.trang\nb\xe1\xba\xa3n sao", CL_CBAG, item);
+	}
+	r4_menu(menu, vec, x, y);
+}
+
+// ---- first tab of the clone's panel = the player's bag screen showing the clone.
+// The panel pretends to be the bag panel (type 7, grid style) and "my character" is the clone only while the game's own code runs.
+#define CL_HA(p, o) CL_AT(int, p, o)
+static int cl_tab(char* ha)
+{
+	char* pet;
+	return ha && ha == MTV_HA && CL_HA(ha, 0xc0) == 21 && CL_HA(ha, 0xc4) == 0 && R4_CLONE_ON && (pet = CL_PET) && CL_AT(void*, pet, 0x258) && CL_AT(void*, pet, 0x268);
+}
+static void cl_swap(void)
+{
+	char* s = R4_SF(bo);
+	void *a = CL_AT(void*, s, 0xa8), *b = CL_AT(void*, s, 0xb0);
+	r4_wbarrier(s, (void**)(s + 0xa8), b);
+	r4_wbarrier(s, (void**)(s + 0xb0), a);
+}
+static void cl_begin(char* ha)
+{
+	if (ha[0x226])
+		return;
+	ha[0x226] = (char)(1 | (ha[0x481] ? 2 : 0));
+	ha[0x481] = 1;
+	CL_HA(ha, 0xc0) = 7;
+}
+static void cl_end(char* ha)
+{
+	if (!ha || !ha[0x226])
+		return;
+	ha[0x481] = (ha[0x226] & 2) != 0;
+	ha[0x226] = 0;
+	if (CL_HA(ha, 0xc0) == 7)
+		CL_HA(ha, 0xc0) = 21;
+}
+// an error thrown inside the game's code skips our clean-up: done here, at the start of every tick / picture / message
+static void cl_heal(void)
+{
+	char *h = MTV_HA, *s, *a, *b;
+	if (!h || !h[0x226])
+		return;
+	s = R4_SF(bo); a = CL_AT(char*, s, 0xa8); b = CL_AT(char*, s, 0xb0);
+	if (a && b && !a[0x1ca] && b[0x1ca])
+		cl_swap();
+	cl_end(h);
+}
+static void cl_prepare(char* ha)	// the grid has rows of 28, every other tab another height
+{
+	if (CL_HA(ha, 0x24) == 28)
+		return;
+	cl_begin(ha);
+	cl_swap();
+	r4_invtab(ha, 1);
+	cl_swap();
+	cl_end(ha);
+}
+
+R4_FN void clone_keys(char* ha)		// ha.dxr
+{
+	cl_heal();
+	if (!cl_tab(ha))
+	{
+		ORIG_dxr(ha);
+		return;
+	}
+	cl_prepare(ha);
+	cl_begin(ha);
+	ORIG_dxr(ha);
+	cl_end(ha);
+}
+
+R4_FN void clone_tabs(char* ha)		// ha.dys: a tab was tapped?
+{
+	int *last, old, tab;
+	if (!ha[0x226])
+	{
+		ORIG_dys(ha);
+		return;
+	}
+	last = (int*)(CL_AT(char*, ha, 0xd0) + 0x20);
+	old = last[7];
+	cl_swap();
+	ORIG_dys(ha);
+	cl_swap();
+	last[7] = old;
+	tab = CL_HA(ha, 0xc4);
+	if (!tab)
+		return;
+	cl_end(ha);
+	last[21] = tab;
+	if (tab == 1)
+		r4_tab1(ha);
+	else if (tab == 2)
+		r4_tab2(ha);
+	else
+		r4_invtab(ha, 1);
+	CL_HA(ha, 0x230) = CL_AT(int, CL_AT(char*, ha, 0x140), 0x20 + 4 * tab);
+}
+
+R4_FN void clone_scroll(char* ha)	// ha.dyl
+{
+	int on = ha[0x226];
+	if (on)
+		cl_swap();
+	ORIG_dyl(ha);
+	if (on)
+		cl_swap();
+}
+
+static void cl_caption(char* ha)	// first tab: "De Tu" <-> "Ban sao"
+{
+	int type = CL_HA(ha, 0xc0), on = type == 21 && R4_CLONE_ON;
+	char *tabs = CL_AT(char*, ha, 0xd8), *t, *s;
+	if ((type != 21 && type != 28) || !tabs || CL_HA(tabs, 0x18) < 1 || !(t = CL_AT(char*, tabs, 0x20)) || CL_HA(t, 0x18) < 2 || !(s = CL_AT(char*, t, 0x20)))
+		return;
+	if (CL_HA(s, 0x10) < 1 || (CL_AT(unsigned short, s, 0x14) == 'B') == on)
+		return;
+	r4_wbarrier(t, (void**)(t + 0x20), on ? r4_str("B\xe1\xba\xa3n") : r4_str("\xc4\x90\xe1\xbb\x87"));
+	r4_wbarrier(t, (void**)(t + 0x28), on ? r4_str("sao") : r4_str("T\xe1\xbb\xad"));
+}
+
+R4_FN void clone_tick(char* ha)		// ha.eez
+{
+	cl_heal();
+	if (ha && ha == MTV_HA)
+	{
+		cl_caption(ha);
+		if (CL_HA(ha, 0xc0) == 21 && R4_CLONE_ON && !R4_CLONE_ASKED)
+		{
+			R4_CLONE_ASK();
+			r4_getitem(16, 0);
+		}
+	}
+	if (!cl_tab(ha))
+	{
+		ORIG_eez(ha);
+		return;
+	}
+	cl_begin(ha);
+	ORIG_eez(ha);
+	cl_end(ha);
+}
+
+R4_FN void clone_select(char* ha)	// ha.efr: menu of the tapped cell
+{
+	char *pet, *arr, *item, *menu, *me; void* vec; int sel, body, n, y;
+	if (!ha[0x226])
+	{
+		ORIG_efr(ha);
+		return;
+	}
+	sel = CL_HA(ha, 0x230); pet = CL_PET;
+	if (!pet || sel == -1)
+		return;
+	body = sel <= -100; n = body ? -100 - sel : sel;
+	arr = CL_AT(char*, pet, body ? 0x268 : 0x258);
+	item = arr && n >= 0 && n < CL_HA(arr, 0x18) ? CL_AT(char*, arr, 0x20 + 8 * n) : 0;
+	r4_wbarrier(ha, (void**)(ha + 0x148), item);
+	if (!item)
+		return;
+	vec = r4_newvec();
+	if (body)
+		cl_add(vec, ha, "Th\xc3\xa1o ra", 2006, item);
+	else
+	{
 		cl_add(vec, ha, "S\xe1\xbb\xad d\xe1\xbb\xa5ng", CL_USE, item);
 		cl_add(vec, ha, "L\xe1\xba\xa5y ra", CL_TAKE, item);
 		cl_add(vec, ha, "Auto\ns\xe1\xbb\xad d\xe1\xbb\xa5ng", CL_AUTO, item);
 	}
-	r4_menu(menu, vec, x, y);
+	if ((me = (char*)r4_me()))
+		CL_HA(pet, 0x94) = CL_HA(me, 0x94);		// same race: no "other race" note in the item text
+	cl_swap();
+	y = CL_HA(ha, 0x1fc) + (body ? 10 : (sel / 5 + 1) * CL_HA(ha, 0x24) - CL_HA(ha, 0x34) + r4_bagtop(ha));
+	menu = *(char**)(R4_SF(dk) + 0xd0);
+	if (menu)
+	{
+		menu[0x10] = 0;
+		r4_menu(menu, vec, CL_HA(ha, 0x14), y);
+	}
+	r4_iteminfo(ha, item);
+	cl_swap();
+}
+
+R4_FN void clone_paint(char* ha, void* g, unsigned char second)	// ha.dzy
+{
+	cl_heal();
+	if (second || !cl_tab(ha))
+	{
+		ORIG_dzy(ha, g, second);
+		return;
+	}
+	cl_prepare(ha);
+	cl_begin(ha);
+	cl_swap();
+	r4_bagpaint(ha, g);
+	cl_swap();
+	cl_end(ha);
+}
+
+R4_FN void clone_hide(char* ha)		// entry of ha.hide
+{
+	cl_end(ha);
+}
+
+R4_FN void clone_msg(void* cb, char* msg)	// entry of the message handler
+{
+	char *me, *pet, *ha = MTV_HA, *arr; int n, k;
+	cl_heal();
+	if (!msg || CL_AT(short, msg, 0x10) != 111 || !CL_AT(void*, msg, 0x18) || !(me = (char*)r4_me()) || !(pet = CL_PET))
+		return;
+	k = (signed char)r4_readbyte(CL_AT(void*, msg, 0x18));
+	if (k == 0)
+		r4_wbarrier(pet, (void**)(pet + 0x260), CL_AT(void*, me, 0x260));
+	else if (k == 1)
+	{
+		r4_wbarrier(pet, (void**)(pet + 0x258), CL_AT(void*, me, 0x260));
+		arr = CL_AT(char*, pet, 0x260);
+		r4_wbarrier(me, (void**)(me + 0x260), arr);
+		if (ha && arr)
+		{
+			for (k = n = 0; k < CL_HA(arr, 0x18); k++)
+				n += CL_AT(void*, arr, 0x20 + 8 * k) != 0;
+			CL_HA(ha, 0x130) = n;
+			r4_boxtab(ha);
+		}
+	}
+	else if (k == 2 && ha && ha[0x227])
+	{
+		ha[0x227] = 0;
+		*(R4_SF(fu) + 0x248) = 1;
+		R4_CLONE_ASK();
+	}
 }
 
 // entry of the panel's action handler (other ids: nothing to do here)
 R4_FN void clone_action(char* ha, int id, char* item)
 {
 	char* me; int k;
-	if (id < CL_PUT || id > CL_AUTO || !item || !(me = (char*)r4_me()))
+	if (ha)
+		cl_end(ha);
+	if (ha && id == 2006 && CL_HA(ha, 0x230) <= -100)	// take off: the game sends the number of the selected cell
+		CL_HA(ha, 0x230) = -100 - CL_HA(ha, 0x230);
+	if (id < CL_PUT || id > CL_CBAG || !item || !(me = (char*)r4_me()))
 		return;
-	k = cl_index(CL_AT(char*, me, id == CL_PUT ? 0x258 : 0x260), item);
+	if (id >= CL_USE && id <= CL_AUTO && !(me = CL_PET))
+		return;
+	k = cl_index(CL_AT(char*, me, id <= CL_AUTO ? 0x258 : 0x260), item);
 	if (k >= 0)
 		r4_getitem(10 + id - CL_PUT, k);
 }
@@ -1886,10 +2161,14 @@ R4_FN void clone_action(char* ha, int id, char* item)
 R4_FN void clone_input(void)
 {
 	char* h = MTV_HA;
-	if (h && CL_AT(unsigned char, h, 0x10))
+	if (!h)
+		return;
+	h[0x227] = 0;
+	if (h[0x10])
 	{
-		CL_AT(int, h, 0x220) = 0;
-		r4_hidepanel(h);
+		h[0x227] = CL_HA(h, 0xc0) == 21 && R4_CLONE_ON;
+		CL_HA(h, 0x220) = 0;
+		r4_closepanel(h);
 	}
 }
 
