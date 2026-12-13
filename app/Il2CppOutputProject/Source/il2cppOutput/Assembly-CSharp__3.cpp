@@ -7990,7 +7990,7 @@ IL_03b9:
 		int32_t L_172 = __this->___mhf;
 		int32_t L_173 = V_10;
 		NullCheck(L_164);
-		nro_name_popup(__this, L_164, L_165, L_166, ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_167, L_168)), 5)), ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_169, L_170)), ((int32_t)il2cpp_codegen_multiply(L_171, ((int32_t)12))))), L_172)), ((int32_t)12))), L_173, NULL);
+		nro_name_popup(__this, V_8, L_164, L_165, L_166, ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_167, L_168)), 5)), ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_169, L_170)), ((int32_t)il2cpp_codegen_multiply(L_171, ((int32_t)12))))), L_172)), ((int32_t)12))), L_173, NULL);
 	}
 
 IL_03f6:

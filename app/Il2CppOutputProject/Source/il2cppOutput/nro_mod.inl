@@ -1097,7 +1097,7 @@ void nro_paint(void* bq, void* g, int32_t x, int32_t y, int32_t w, int32_t h, in
 	hk_ejt_mCA6CB3100C26D4B8C6B982D334B5CBF5CBCC5AE7(NRO_G, x, y, w, h, color, b, NULL);
 }
 
-void nro_name_popup(void* bq, void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m)
+void nro_name_popup(void* bq, int32_t line, void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m)
 {
 	if (NRO_AT(uint8_t, bq, 0x73) == 0)
 	{
@@ -1108,7 +1108,7 @@ void nro_name_popup(void* bq, void* f, void* g, void* s, int32_t x, int32_t y, i
 	y += 8;
 	fi_cpv_m7BB69D007C84E47121109A5770ED0D7763722629((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)f, NRO_G, (String_t*)s, x, y, 0, NULL);
 	int32_t b = NRO_AT(uint8_t, bq, 0x49);
-	if (b >= 1 && b <= 7)
+	if (line == 0 && b >= 1 && b <= 7)       // only after the name
 		nro_badge(f, g, s, x, y, 3, b - 1);
 }
 

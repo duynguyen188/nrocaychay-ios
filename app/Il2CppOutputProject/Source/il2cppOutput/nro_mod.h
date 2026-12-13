@@ -108,7 +108,7 @@ IL2CPP_EXTERN_C bool nro_framed(void* ed);
 IL2CPP_EXTERN_C void nro_bs(void* ed, void* c);
 IL2CPP_EXTERN_C void nro_name_chat(void* c, void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m);
 IL2CPP_EXTERN_C void nro_name_panel(void* c, void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, void* f2, const RuntimeMethod* m);
-IL2CPP_EXTERN_C void nro_name_popup(void* bq, void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m);
+IL2CPP_EXTERN_C void nro_name_popup(void* bq, int32_t line, void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m);
 IL2CPP_EXTERN_C void nro_red(void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m);
 IL2CPP_EXTERN_C void nro_black(void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m);
 IL2CPP_EXTERN_C void nro_auto(void* f, void* g, void* s, int32_t x, int32_t y, int32_t align, const RuntimeMethod* m);
