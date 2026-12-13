@@ -123,6 +123,7 @@ IL2CPP_EXTERN_C void clone_box_menu(void* menu, void* vec, int x, int y, char* h
 IL2CPP_EXTERN_C void clone_action(char* ha, int id, char* item);
 IL2CPP_EXTERN_C void clone_input();
 IL2CPP_EXTERN_C bool nro_skip();
+IL2CPP_EXTERN_C void menu_open(char* menu, void* vec, int x, int y);
 IL2CPP_EXTERN_C void clone_keys(char* ha);
 IL2CPP_EXTERN_C void clone_tabs(char* ha);
 IL2CPP_EXTERN_C void clone_scroll(char* ha);

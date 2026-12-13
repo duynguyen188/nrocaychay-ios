@@ -1840,6 +1840,7 @@ static void* r4_newcmd(String_t* s, void* ha, int id, void* item) { ca_t305E1BE8
 // hooked functions: each starts with "if (!nro_skip()) { clone_xxx(...); return; }"; the original is called with the skip mark set
 static int32_t nro_skip_next = 0;
 bool nro_skip() { bool s = nro_skip_next != 0; nro_skip_next = 0; return s; }
+#define ORIG_cpa(m, v, x, y) (nro_skip_next = 1, Menu_cpa_m063D0999FD5204E7206A90B94C3356E0FE8DC804((Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05*)(m), (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B*)(v), x, y, NULL))
 #define ORIG_dxr(h) (nro_skip_next = 1, ha_dxr_m75ED2C5261C5F5118EC7EEF42E9D8C332245E900((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
 #define ORIG_dys(h) (nro_skip_next = 1, ha_dys_m7CABBBF82EAD928D4B1019D94AD881E0522669D7((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
 #define ORIG_dyl(h) (nro_skip_next = 1, ha_dyl_m949CAE4D5CECACAD8B5D6B411EF5D08CC9534684((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
@@ -1880,6 +1881,21 @@ static int cl_index(char* arr, char* item)
 	if (k >= 0 && k < n && CL_AT(char*, arr, 0x20 + 8 * k) && CL_AT(void*, CL_AT(char*, arr, 0x20 + 8 * k), 0x80) == CL_AT(void*, item, 0x80))
 		return k;
 	return -1;
+}
+
+// every menu opened at the side of a panel (Menu.cpa): the game puts it at the panel's x, but counts the sideways scroll as if it
+// started at the screen's edge, so the buttons past the right edge could not be reached. Moved left until all of it is on the screen.
+R4_FN void menu_open(char* menu, void* vec, int x, int y)
+{
+	int left;
+	ORIG_cpa(menu, vec, x, y);
+	if (!menu || !menu[0x10])
+		return;
+	left = CL_AT(int, R4_SF(dk), 0x98) - CL_AT(int, menu, 0x58) - 1;
+	if (left < 1)
+		left = 1;
+	if (CL_AT(int, menu, 0x24) > left)
+		CL_AT(int, menu, 0x24) = left;
 }
 
 static void cl_add(void* vec, char* ha, const char* text, int id, char* item) { r4_vecadd(vec, r4_newcmd(r4_str(text), ha, id, item)); }

@@ -8566,6 +8566,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_coz_m83288B4F9E5ECE5AE9EE914145DFE1
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_cpa_m063D0999FD5204E7206A90B94C3356E0FE8DC804 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* ___0_a, int32_t ___1_b, int32_t ___2_c, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		menu_open((char*)__this, ___0_a, ___1_b, ___2_c);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
