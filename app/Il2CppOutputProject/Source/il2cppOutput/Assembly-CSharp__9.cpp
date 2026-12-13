@@ -9529,7 +9529,7 @@ IL_0080:
 	{
 		il2cpp_codegen_runtime_class_init_inline(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var);
 		bool L_8;
-		L_8 = fu_cwc_m67E6239D58C67F0735D8AAF5CD20403386AE98DD(NULL);
+		L_8 = bxh_cwc(NULL);
 		return L_8;
 	}
 }

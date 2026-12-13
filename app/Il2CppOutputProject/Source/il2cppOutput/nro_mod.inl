@@ -133,6 +133,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvp_mA039D69840E4A7A61D4EA8D840DEA
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvr_mF88194A0295EFFC41B98A67D4E67B05CD3F2F7FF (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvs_m6CFD8B616E4D63277E36D0C42F0F6B3EAE24BBFD (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool fu_cwa_m13B09C079F70BD2EBC6DEA2B834FCEF2018E54C1 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool fu_cwc_m67E6239D58C67F0735D8AAF5CD20403386AE98DD (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool fu_cwj_m1B99529778402416E10F5977BEAC60B56F10FA62 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fu_cxh_mD31465E38FBEA686B665377325FA8072D39BD1C9 (fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_dai_mC24572D4213E2436D35F9AA9B81726D6BCB70CA0 (int32_t ___0_a, const RuntimeMethod* method);
@@ -2600,6 +2601,8 @@ R4_FN void clone_input(void)
 #define bxh_orig_cwa() fu_cwa_m13B09C079F70BD2EBC6DEA2B834FCEF2018E54C1(NULL)
 #define bxh_orig_cxh(f) fu_cxh_mD31465E38FBEA686B665377325FA8072D39BD1C9((fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F*)(f), NULL)
 #define bxh_stretch(g, i, x, y, w, h) fj_crx_mE00CA3D9595508351195196BB841E6EB76BA566B(NRO_G, (dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8*)(i), x, y, w, h, NULL)
+#define bxh_orig_cwc() fu_cwc_m67E6239D58C67F0735D8AAF5CD20403386AE98DD(NULL)
+#define bxh_clearkeys() dk_byz_m7E8C461FF2576604A904CEFF3DAE82D282DE40E5(NULL)
 // v43: "Xep hang" trophy to the right of the gift box (Tan Thu). Shared by PC, Android and iOS.
 // Picture /body/24483 (new resource), kept in fu.pxr (static +0x358, never read by the game) so it stays alive.
 // Tap -> message -108 byte 106, the server opens the ranking menu (dragon.t.RankBoard).
@@ -2704,6 +2707,23 @@ R4_FN unsigned char bxh_logohit(int x, int y, int w, int h, const void* m)
 {
 	bxh_logorect(&x, &w, &h);
 	return bxh_inside(x, y, w, h);
+}
+
+// v46: fu.cwd (run first on every tap) ends with "return fu.cwc()", and fu.cwc opens the gift box itself.
+// The trophy is handled here, before fu.cwc: click (dk.nln) -> ranking, press (dk.nlo) -> eaten.
+R4_FN unsigned char bxh_cwc(const void* m)
+{
+	if (!bxh_hit())
+		return bxh_orig_cwc();
+	char* dk = R4_SF(dk);
+	if (dk[0x49])
+	{
+		bxh_clearkeys();
+		r4_pet(106);
+	}
+	else if (dk[0x4a])
+		bxh_clearkeys();
+	return 1;
 }
 
 
