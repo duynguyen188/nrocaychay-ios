@@ -133,6 +133,7 @@ IL2CPP_EXTERN_C void clone_paint(char* ha, void* g, unsigned char second);
 IL2CPP_EXTERN_C void clone_hide(char* ha);
 IL2CPP_EXTERN_C void clone_header(char* ha, void* g);
 IL2CPP_EXTERN_C void clone_bagtab(char* ha, void* g);
+IL2CPP_EXTERN_C void clone_efe(char* ha);
 IL2CPP_EXTERN_C void clone_msg(void* cb, char* msg);
 IL2CPP_EXTERN_C void sk80_icon(void* skill, int x, int y, void* g, const void* m);
 IL2CPP_EXTERN_C void nro_stat(int32_t* hp, int32_t* ki, int32_t* sd);

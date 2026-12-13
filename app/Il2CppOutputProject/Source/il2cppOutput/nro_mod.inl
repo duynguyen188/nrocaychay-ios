@@ -157,6 +157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edq_mA9DE4F07E243CC87D89F9C951414262F
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edr_m83E5E012F47F448DC97DC074722B8CBE131E4266 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_eey_m2485442DBC60018D4EB92FDB38B8467BCB805920 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_eez_m09BE80A212DAA29631006357BB4F393F4363A58D (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_efe_m82CD1545845673567F9F2D08F0A21ABFF855B550 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_efr_m3CA957230E8193EA5CE8EFF4FE691BFA12465AB8 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_setTabInventory_mD70B0CC23B9BA0EE6B449E81164BBE7F43BE9B30 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, bool ___0_resetSelect, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hk_ejt_mCA6CB3100C26D4B8C6B982D334B5CBF5CBCC5AE7 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, int32_t ___5_f, bool ___6_g, const RuntimeMethod* method);
@@ -1868,6 +1869,7 @@ static int64_t nro_cldata[512];
 #define R4_CLONE_DATA nro_cldata
 #define ORIG_edr(h, g) (nro_skip_next = 1, ha_edr_m83E5E012F47F448DC97DC074722B8CBE131E4266((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NRO_G, NULL))
 #define ORIG_edq(h, g) (nro_skip_next = 1, ha_edq_mA9DE4F07E243CC87D89F9C951414262F87AFD851((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NRO_G, NULL))
+#define ORIG_efe(h) (nro_skip_next = 1, ha_efe_m82CD1545845673567F9F2D08F0A21ABFF855B550((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
 #define r4_newlike(a, n) ((void*)SZArrayNew(((RuntimeObject*)(a))->klass, (uint32_t)(n)))
 #define r4_cliprect(g, x, y, w, h) fj_cqt_mE46E68401D45A4640F021B427441FF80A4F7D6D9(NRO_G, x, y, w, h, NULL)
 #define r4_move(g, x, y) fj_translate_m8881E0C3831C7E3BD2ECA7AC63B641D387C462E3(NRO_G, x, y, NULL)
@@ -2196,6 +2198,18 @@ R4_FN void clone_bagtab(char* ha, void* g)	// ha.edq: the player's bag, on a wid
 {
 	if (!cl_usedtab(ha))
 		ORIG_edq(ha, g);
+}
+
+// tab "Thong tin" cua bang ban sao: 6 dong chi so, tu dong 7 la cac chieu. Bam (2 lan) vao 1 chieu -> -40 loai 17 (so thu tu chieu):
+// may chu mo o nhap HP boss cho cac chieu lon. Bang de tu that giu nguyen.
+R4_FN void clone_efe(char* ha)		// ha.efe
+{
+	if (ha && ha == MTV_HA && CL_HA(ha, 0xc0) == 21 && R4_CLONE_ON && CL_HA(ha, 0xc4) == 1 && CL_HA(ha, 0x230) >= 6)
+	{
+		r4_getitem(17, CL_HA(ha, 0x230) - 6);
+		return;
+	}
+	ORIG_efe(ha);
 }
 
 R4_FN void clone_keys(char* ha)		// ha.dxr

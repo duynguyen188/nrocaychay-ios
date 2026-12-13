@@ -59820,6 +59820,11 @@ IL_00e5:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_efe_m82CD1545845673567F9F2D08F0A21ABFF855B550 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		clone_efe((char*)__this);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
