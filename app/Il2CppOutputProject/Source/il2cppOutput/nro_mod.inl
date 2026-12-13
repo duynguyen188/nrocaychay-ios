@@ -120,6 +120,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_crc_m4E15D805ABE4DA8D3FAEC0CF74A3B1DC
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_crd_m1BAF2D47500228DB31697154E9B8EA974BC7E6D8 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, int32_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_cri_m4B6DE88E526FFFCC66BEA600C0B994E8622F645B (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, int32_t ___5_f, int32_t ___6_g, int32_t ___7_h, int32_t ___8_i, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_cro_mD7F476E16C25D9AD37E42F85A5E85ACCF14EFF95 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_translate_m8881E0C3831C7E3BD2ECA7AC63B641D387C462E3 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, int32_t ___0_tx, int32_t ___1_ty, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* fu_cvm_m1DE158988424F9E1BCE8B72BD5A03B2AA15F4BB0 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvn_mB40DAA182441AA8CBAC3C929AF2E4F5408526079 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvp_mA039D69840E4A7A61D4EA8D840DEAE73021FC148 (const RuntimeMethod* method);
@@ -146,11 +147,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dyt_m12E4F6B6BDF51CCDB00B0349F5D8CD26
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dyu_m39365B21B66204C1F93F3F1BC232E22FA2D5291E (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, bool ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dze_m253EB0F50CEAD26B6F1E94BAEA6886A3DEE8174D (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dzy_mEB4AB2F32CD40EDBC2BA4B85438C86A7721AACBE (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, bool ___1_b, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_eag_m1519FB26EBF824F188BAA1027C2DD6C0BFC37ECB (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ha_ebd_m342FF15A8D899EE50D15EFA0C681B1D5E6E0FED7 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* ha_ebl_mE4F7BB03BF47F98A7ECD354B6782091AA0B3112E (int32_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_ecz_m498986941B8E386F064D59704C97DF67ABCA87F2 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edm_m5679745F4F639667732FEC23BEA576D101A44288 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edp_m0ADBB2FA8F49FF562D490235F4B7ACE462AA8BAD (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edq_mA9DE4F07E243CC87D89F9C951414262F87AFD851 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edr_m83E5E012F47F448DC97DC074722B8CBE131E4266 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_eey_m2485442DBC60018D4EB92FDB38B8467BCB805920 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_eez_m09BE80A212DAA29631006357BB4F393F4363A58D (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_efr_m3CA957230E8193EA5CE8EFF4FE691BFA12465AB8 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
@@ -161,6 +165,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_epz_mA91C3DD8B04575C9BB37DA847F3879D7
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_eqj_m7D0294857E8CFD36DBDFB5C88672958AFC0A1774 (hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* __this, String_t* ___0_a, String_t* ___1_b, String_t* ___2_c, String_t* ___3_d, String_t* ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_etz_mBFA8F24A209A3A19CB99D1A3EE8A3EBE34A6B280 (hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* __this, int8_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ig_ewm_m357F8D9186A836FF48A531E00D74F8F2911764D3 (ig_tFD610F0CCC5FBDF0BCA35F299D8C51F24B173F54* __this, int32_t ___0_a, int32_t ___1_b, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___2_c, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void io_exc_m1CF034AFB74AA2D639BFB8F5F38593BF2ECF0A49 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, int32_t ___5_f, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* iq_exg_m1CD416CEF8F6FEFFECA1FC75ED8AFF1483C02C9C (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iq_eyq_m5F1222259B806C9F18E855386CB8AC4686259F86 (iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void jb__ctor_m4AB17D9D192B5AC85AE2C87D1513D727F2B23882 (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* __this, const RuntimeMethod* method);
@@ -1859,6 +1864,17 @@ bool nro_skip() { bool s = nro_skip_next != 0; nro_skip_next = 0; return s; }
 #define r4_iteminfo(h, i) ha_dxi_m9960E91B25A1EEFE1F682F240CC28DC0A823BDBE((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), (Item_tFAF77888D49883A321EB596A7D93CB5615D37E95*)(i), NULL)
 #define r4_boxtab(h) ha_dze_m253EB0F50CEAD26B6F1E94BAEA6886A3DEE8174D((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL)
 #define r4_closepanel(h) ha_eey_m2485442DBC60018D4EB92FDB38B8467BCB805920((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL)
+static int64_t nro_cldata[512];
+#define R4_CLONE_DATA nro_cldata
+#define ORIG_edr(h, g) (nro_skip_next = 1, ha_edr_m83E5E012F47F448DC97DC074722B8CBE131E4266((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NRO_G, NULL))
+#define ORIG_edq(h, g) (nro_skip_next = 1, ha_edq_mA9DE4F07E243CC87D89F9C951414262F87AFD851((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NRO_G, NULL))
+#define r4_newlike(a, n) ((void*)SZArrayNew(((RuntimeObject*)(a))->klass, (uint32_t)(n)))
+#define r4_cliprect(g, x, y, w, h) fj_cqt_mE46E68401D45A4640F021B427441FF80A4F7D6D9(NRO_G, x, y, w, h, NULL)
+#define r4_move(g, x, y) fj_translate_m8881E0C3831C7E3BD2ECA7AC63B641D387C462E3(NRO_G, x, y, NULL)
+#define r4_color(g, c) fj_crd_m1BAF2D47500228DB31697154E9B8EA974BC7E6D8(NRO_G, c, NULL)
+#define r4_fill(g, x, y, w, h) fj_crc_m4E15D805ABE4DA8D3FAEC0CF74A3B1DC0935A814(NRO_G, x, y, w, h, NULL)
+#define r4_icon(g, i, x, y) io_exc_m1CF034AFB74AA2D639BFB8F5F38593BF2ECF0A49(NRO_G, i, x, y, 0, 3, NULL)
+#define r4_listend(h, g) ha_eag_m1519FB26EBF824F188BAA1027C2DD6C0BFC37ECB((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NRO_G, NULL)
 
 // ---- the clone's own bag (bo.lta of the pet object) is drawn below its equipment in the first tab of its panel, with the player's own bag screen.
 // Its chest is a separate store: the server opens the chest view with 3 (kept in ha+0x225).
@@ -1979,6 +1995,209 @@ static void cl_prepare(char* ha)	// the grid has rows of 28, every other tab ano
 	cl_end(ha);
 }
 
+// ---- one more tab at the end of the clone's panel: the items it is using, counted down here.
+// Message 111/3: count, then for each: icon (2 bytes), seconds left (4 bytes), length of the name, name (utf-8)
+#define CL_MAX 20
+#define CL_NAME 48
+typedef struct { char* ha; long long at; int n; int icon[CL_MAX]; long long end[CL_MAX]; char name[CL_MAX][CL_NAME]; } cl_used;	// one for each of the two game tabs
+static cl_used* cl_usedof(char* ha)
+{
+	cl_used* u = (cl_used*)R4_CLONE_DATA;
+	return u[0].ha == ha ? u : u[1].ha == ha ? u + 1 : 0;
+}
+static char* cl_tabbase(char* ha)	// the panel's own list of tabs (3, or 4 on a narrow screen)
+{
+	char* all = CL_AT(char*, ha, 0x128);
+	char* base = all && CL_HA(all, 0x18) > 21 ? CL_AT(char*, all, 0x20 + 8 * 21) : 0;
+	return base && CL_HA(base, 0x18) > 0 ? base : 0;
+}
+static int cl_usedtab(char* ha)
+{
+	char *tabs, *base;
+	return ha && ha == MTV_HA && CL_HA(ha, 0xc0) == 21 && R4_CLONE_ON && (tabs = CL_AT(char*, ha, 0xd8)) && (base = cl_tabbase(ha))
+		&& CL_HA(tabs, 0x18) == CL_HA(base, 0x18) + 1 && CL_HA(ha, 0xc4) == CL_HA(base, 0x18);
+}
+static void cl_grow(char* ha, int field, int n, int value)	// int array, one for each tab
+{
+	char *old = CL_AT(char*, ha, field), *a;
+	int k;
+	if (!old || CL_HA(old, 0x18) >= n)
+		return;
+	a = (char*)r4_newlike(old, n);
+	for (k = 0; k < n; k++)
+		CL_HA(a, 0x20 + 4 * k) = k < CL_HA(old, 0x18) ? CL_HA(old, 0x20 + 4 * k) : value;
+	r4_wbarrier(ha, (void**)(ha + field), a);
+}
+static void cl_tabplace(char* ha, int n)	// same sums as in the game (ha.setType)
+{
+	int w = CL_HA(ha, 0x1c) / 5 - 1 + (n < 5 ? 5 : 0);
+	CL_HA(ha, 0x28) = w;
+	CL_HA(ha, 0xc8) = CL_HA(ha, 0x1f8) + CL_HA(ha, 0x200) / 2 - n * w / 2;
+}
+static void cl_tablist(char* ha)	// the tab is there only while the panel shows the clone
+{
+	char *tabs = CL_AT(char*, ha, 0xd8), *base, *a, *s;
+	int n, k, on = R4_CLONE_ON;
+	if (CL_HA(ha, 0xc0) != 21 || !tabs || !(base = cl_tabbase(ha)) || !(s = CL_AT(char*, base, 0x20)))
+		return;
+	n = CL_HA(base, 0x18);
+	if (on && CL_HA(tabs, 0x18) == n)
+	{
+		a = (char*)r4_newlike(base, n + 1);
+		for (k = 0; k < n; k++)
+			r4_wbarrier(a, (void**)(a + 0x20 + 8 * k), CL_AT(void*, tabs, 0x20 + 8 * k));
+		s = (char*)r4_newlike(s, 2);
+		r4_wbarrier(a, (void**)(a + 0x20 + 8 * n), s);
+		r4_wbarrier(s, (void**)(s + 0x20), r4_str("\xc4\x90" "ang"));
+		r4_wbarrier(s, (void**)(s + 0x28), r4_str("d\xc3\xb9ng"));
+		cl_grow(ha, 0x140, n + 1, -1);
+		cl_grow(ha, 0x48, n + 1, 0);
+		r4_wbarrier(ha, (void**)(ha + 0xd8), a);
+		cl_tabplace(ha, n + 1);
+	}
+	else if (!on && CL_HA(tabs, 0x18) == n + 1)
+	{
+		r4_wbarrier(ha, (void**)(ha + 0xd8), base);
+		cl_tabplace(ha, n);
+		if (CL_HA(ha, 0xc4) >= n)
+		{
+			CL_HA(ha, 0xc4) = 2;
+			r4_tab2(ha);
+		}
+	}
+}
+static void cl_usedlist(char* ha)	// drop what has run out, then the sizes the game needs to scroll
+{
+	cl_used* u = cl_usedof(ha);
+	long long now = r4_millis();
+	int k, m, j, max;
+	if (u)
+	{
+		for (k = m = 0; k < u->n; k++)
+			if (u->end[k] > now)
+			{
+				if (m != k)
+				{
+					u->icon[m] = u->icon[k];
+					u->end[m] = u->end[k];
+					for (j = 0; j < CL_NAME; j++)
+						u->name[m][j] = u->name[k][j];
+				}
+				m++;
+			}
+		u->n = m;
+	}
+	CL_HA(ha, 0x138) = u ? u->n : 0;
+	CL_HA(ha, 0x24) = 24;
+	max = CL_HA(ha, 0x138) * 24 - CL_HA(ha, 0x204);
+	if (max < 0)
+		max = 0;
+	CL_HA(ha, 0x40) = max;
+	if (CL_HA(ha, 0x30) > max)
+		CL_HA(ha, 0x30) = max;
+	if (CL_HA(ha, 0x34) > max && !max)
+		CL_HA(ha, 0x34) = 0;
+}
+static void cl_usedstep(char* ha)	// after the game looked at the tabs: our tab scrolls like the other lists
+{
+	int* last;
+	if (!cl_usedtab(ha))
+	{
+		ha[0x2a1] = 0;
+		return;
+	}
+	last = (int*)(CL_AT(char*, ha, 0xd0) + 0x20);
+	last[21] = 0;			// the panel opens with the bag next time
+	if (!ha[0x2a1])
+	{
+		ha[0x2a1] = 1;
+		CL_HA(ha, 0x30) = CL_HA(ha, 0x34) = CL_HA(ha, 0x38) = CL_HA(ha, 0x3c) = 0;
+	}
+	CL_HA(ha, 0x230) = -1;
+	cl_usedlist(ha);
+	ORIG_dyl(ha);
+}
+static void cl_usedread(char* ha, void* r)
+{
+	cl_used *all = (cl_used*)R4_CLONE_DATA, *u = cl_usedof(ha);
+	long long now = r4_millis();
+	int n, k, j, m, v;
+	if (!ha)
+		return;
+	if (!u)
+		u = all[0].ha && (!all[1].ha || all[1].at < all[0].at) ? all + 1 : all;
+	u->ha = ha;
+	u->at = now;
+	u->n = 0;
+	n = (signed char)r4_readbyte(r);
+	for (k = 0; k < n && k < CL_MAX; k++)
+	{
+		v = (signed char)r4_readbyte(r);
+		u->icon[k] = v * 256 + ((int)r4_readbyte(r) & 255);
+		for (v = j = 0; j < 4; j++)
+			v = (int)((unsigned)v << 8 | ((unsigned)r4_readbyte(r) & 255));
+		u->end[k] = now + v * 1000LL;
+		m = (signed char)r4_readbyte(r);
+		for (j = 0; j < m; j++)
+		{
+			v = (signed char)r4_readbyte(r);
+			if (j < CL_NAME - 1)
+				u->name[k][j] = (char)v;
+		}
+		u->name[k][m < 0 ? 0 : m < CL_NAME ? m : CL_NAME - 1] = 0;
+		u->n = k + 1;
+	}
+}
+static char* cl_two(char* p, int v) { *p++ = (char)('0' + v / 10 % 10); *p++ = (char)('0' + v % 10); return p; }
+static void cl_usedpaint(char* ha, void* g)
+{
+	int x = CL_HA(ha, 0x1f8), top = CL_HA(ha, 0x1fc), w = CL_HA(ha, 0x200), h = CL_HA(ha, 0x204), scroll = CL_HA(ha, 0x34), k, y, left;
+	cl_used* u = cl_usedof(ha);
+	char *fi = R4_SF(fi), text[24], *p;
+	long long now = r4_millis();
+	r4_cliprect(g, x, top, w, h);
+	r4_move(g, 0, -scroll);
+	if (!u || !u->n)
+		r4_label(*(void**)(fi + 0xb8), g, r4_str("Ch\xc6\xb0" "a d\xc3\xb9ng v\xe1\xba\xadt ph\xe1\xba\xa9m n\xc3\xa0o"), x + w / 2, top + 10, 2);
+	for (k = 0; u && k < u->n; k++)
+	{
+		y = top + k * 24;
+		if (y - scroll > top + h || y - scroll < top - 24)
+			continue;
+		r4_color(g, 0xe7dfd2);
+		r4_fill(g, x + 26, y, w - 26, 23);
+		r4_color(g, 0x987b55);
+		r4_fill(g, x, y, 24, 23);
+		r4_icon(g, u->icon[k], x + 12, y + 11);
+		r4_label(*(void**)(fi + 0xb8), g, r4_str(u->name[k]), x + 31, y + 1, 0);
+		left = u->end[k] > now ? (int)((u->end[k] - now + 999) / 1000) : 0;
+		p = text;
+		*p++ = 'C'; *p++ = '\xc3'; *p++ = '\xb2'; *p++ = 'n'; *p++ = ' ';
+		if (left >= 3600)
+		{
+			p = cl_two(p, left / 3600 > 99 ? 99 : left / 3600);
+			*p++ = ':';
+		}
+		p = cl_two(p, left / 60 % 60);
+		*p++ = ':';
+		p = cl_two(p, left % 60);
+		*p = 0;
+		r4_label(*(void**)(fi + 0xe0), g, r4_str(text), x + 31, y + 12, 0);
+	}
+	r4_listend(ha, g);
+}
+R4_FN void clone_header(char* ha, void* g)	// ha.edr: the tabs; our list is drawn right after them
+{
+	ORIG_edr(ha, g);
+	if (cl_usedtab(ha))
+		cl_usedpaint(ha, g);
+}
+R4_FN void clone_bagtab(char* ha, void* g)	// ha.edq: the player's bag, on a wide screen the game wants it in the place of our tab
+{
+	if (!cl_usedtab(ha))
+		ORIG_edq(ha, g);
+}
+
 R4_FN void clone_keys(char* ha)		// ha.dxr
 {
 	cl_heal();
@@ -1996,9 +2215,12 @@ R4_FN void clone_keys(char* ha)		// ha.dxr
 R4_FN void clone_tabs(char* ha)		// ha.dys: a tab was tapped?
 {
 	int *last, old, tab;
+	if (!cl_usedtab(ha))
+		ha[0x2a1] = 0;	// scrolls from the top when the tab is opened again
 	if (!ha[0x226])
 	{
 		ORIG_dys(ha);
+		cl_usedstep(ha);
 		return;
 	}
 	last = (int*)(CL_AT(char*, ha, 0xd0) + 0x20);
@@ -2016,6 +2238,11 @@ R4_FN void clone_tabs(char* ha)		// ha.dys: a tab was tapped?
 		r4_tab1(ha);
 	else if (tab == 2)
 		r4_tab2(ha);
+	else if (cl_usedtab(ha))
+	{
+		cl_usedstep(ha);
+		return;
+	}
 	else
 		r4_invtab(ha, 1);
 	CL_HA(ha, 0x230) = CL_AT(int, CL_AT(char*, ha, 0x140), 0x20 + 4 * tab);
@@ -2049,6 +2276,7 @@ R4_FN void clone_tick(char* ha)		// ha.eez
 	if (ha && ha == MTV_HA)
 	{
 		cl_caption(ha);
+		cl_tablist(ha);
 		if (CL_HA(ha, 0xc0) == 21 && R4_CLONE_ON && !R4_CLONE_ASKED)
 		{
 			R4_CLONE_ASK();
@@ -2068,6 +2296,8 @@ R4_FN void clone_tick(char* ha)		// ha.eez
 R4_FN void clone_select(char* ha)	// ha.efr: menu of the tapped cell
 {
 	char *pet, *arr, *item, *menu, *me; void* vec; int sel, body, n, y;
+	if (cl_usedtab(ha))
+		return;
 	if (!ha[0x226])
 	{
 		ORIG_efr(ha);
@@ -2148,6 +2378,8 @@ R4_FN void clone_msg(void* cb, char* msg)	// entry of the message handler
 			r4_boxtab(ha);
 		}
 	}
+	else if (k == 3)
+		cl_usedread(ha, CL_AT(void*, msg, 0x18));
 	else if (k == 2 && ha && ha[0x227])
 	{
 		ha[0x227] = 0;

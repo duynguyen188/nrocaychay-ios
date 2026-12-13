@@ -46873,6 +46873,11 @@ IL_001c:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edq_mA9DE4F07E243CC87D89F9C951414262F87AFD851 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		clone_bagtab((char*)__this, ___0_a);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
@@ -49501,6 +49506,11 @@ IL_0f6d:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edr_m83E5E012F47F448DC97DC074722B8CBE131E4266 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		clone_header((char*)__this, ___0_a);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
