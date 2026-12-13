@@ -9345,7 +9345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool fu_cwc_m67E6239D58C67F0735D8AAF5CD204033
 	{
 		il2cpp_codegen_runtime_class_init_inline(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var);
 		bool L_0;
-		L_0 = bxh_cwa(NULL);
+		L_0 = fu_cwa_m13B09C079F70BD2EBC6DEA2B834FCEF2018E54C1(NULL);
 		V_0 = L_0;
 		bool L_1 = V_0;
 		if (L_1)
