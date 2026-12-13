@@ -7,6 +7,7 @@ struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F;
 struct DirectoryInfo_tEAEEC018EB49B4A71907FFEAFE935FAA8F9C1FE2;
 struct Main_t6125012C4D88701077DD3C4660130C5535730E1E;
 struct Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6;
+struct Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05;
 struct Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D;
 struct SpineGiftPopupGuiOverlay_tA9362CB8150BA72D7655B1379A02B0DCE78F80C4;
 struct SpineGiftPopupSequence_tF8A2B22FC798B2137674074350E5DA9DF27874CE;
@@ -17,6 +18,7 @@ struct TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A;
 struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7;
 struct bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD;
 struct br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF;
+struct ca_t305E1BE84AA6F010B1134179942C8566882291FD;
 struct dl_t0E1D0A1C79E829D5BF678F79F3355B9C1498CEB1;
 struct dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8;
 struct eg_t03C8D25E3CBB4588EFFC4E752D3A8082772A6C76;
@@ -26,6 +28,7 @@ struct fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC;
 struct fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F;
 struct gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957;
 struct gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315;
+struct gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B;
 struct ha_t123F82CE697135A54BDC07003C039B6D00A26877;
 struct hy_t4B2D3EB819928FBEFABF671C46351057121CEE34;
 struct if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A;
@@ -40,6 +43,7 @@ IL2CPP_EXTERN_C RuntimeClass* ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE9945
 IL2CPP_EXTERN_C RuntimeClass* StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* bq_tC67AEE0FA9659A891749AF5599E9E2613F8302D1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ca_t305E1BE84AA6F010B1134179942C8566882291FD_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* eb_t0D511E492A3A1150C37E5DEFDF419235734DEA82_il2cpp_TypeInfo_var;
@@ -50,6 +54,7 @@ IL2CPP_EXTERN_C RuntimeClass* fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC_il2cp
 IL2CPP_EXTERN_C RuntimeClass* fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* gf_t78001BD8B33B1A32786535A65C8306F7841497AF_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ha_t123F82CE697135A54BDC07003C039B6D00A26877_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ib_t74282B44F582BEE7E1BCC02D0599A153800DEDA2_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A_il2cpp_TypeInfo_var;
@@ -79,6 +84,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GUI_set_matrix_m7759FEC96FBCB97E02B1BA44D2EC1B3FEEFA257F (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_value, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Graphics_DrawTexture_m3A59D4F8533A5C833090389AF5CDF3A7BDE31F2C (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___0_screenRect, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___1_texture, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___2_sourceRect, int32_t ___3_leftBorder, int32_t ___4_rightBorder, int32_t ___5_topBorder, int32_t ___6_bottomBorder, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_cpa_m063D0999FD5204E7206A90B94C3356E0FE8DC804 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* ___0_a, int32_t ___1_b, int32_t ___2_c, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_Equals_m3354EFE6393BED8DD6E18F69BEA131AAADCC622D (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method);
@@ -90,6 +96,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD*
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD* bo_bgm_m09009F4832FD5961A8484190EAC420FC77073CE2 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void br_bng_m7E702BCE082B2ED4C34C4A1E08A24F73778CB97A (br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* __this, int32_t ___0_a, RuntimeObject* ___1_b, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* br_bnk_m6CC49E7F057C5FCF90A321DCE1BEA6D37511364D (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ca__ctor_m644BA713892F26A975D65E90F5B47BD7BB9A5351 (ca_t305E1BE84AA6F010B1134179942C8566882291FD* __this, String_t* ___0_a, RuntimeObject* ___1_b, int32_t ___2_c, RuntimeObject* ___3_d, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bwj_mA82021C8B7F287E85564F0C2F5AE04A2C5749C19 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bxp_mAB81801E7CD901D44327F0A13A5466A19A06ABA5 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bxv_mF1AE5EF0FD6FFD499899599E00C2CE4390094177 (String_t* ___0_a, const RuntimeMethod* method);
@@ -128,11 +135,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t gn_dpu_m259DF0829B2DA75D8E3B8443791AB8
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t gn_dpy_m580762A9925B996B8AC1A10BCF9C30620542EEBE (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t gn_dqa_m4792FD73BDF0EF200B42D947FB0526C741F3CBA2 (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t gn_dqb_m7EC0CBC091F21FD781342A9AFD037C996CAC4DFC (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gp__ctor_m808AC72D0DBBD0675FDDB77A2B699C465C5A71DF (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gp_dqr_m5271BF138B9AC8AA5AC9AF22713502D4E5BA5477 (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, RuntimeObject* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* ha_ebl_mE4F7BB03BF47F98A7ECD354B6782091AA0B3112E (int32_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_ecz_m498986941B8E386F064D59704C97DF67ABCA87F2 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edm_m5679745F4F639667732FEC23BEA576D101A44288 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_hide_m056F5FE22486BC50D893CC68BD70F69EFBA116BE (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hk_ejt_mCA6CB3100C26D4B8C6B982D334B5CBF5CBCC5AE7 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, int32_t ___5_f, bool ___6_g, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_epz_mA91C3DD8B04575C9BB37DA847F3879D7686104AA (hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* __this, int8_t ___0_a, int32_t ___1_b, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_eqj_m7D0294857E8CFD36DBDFB5C88672958AFC0A1774 (hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* __this, String_t* ___0_a, String_t* ___1_b, String_t* ___2_c, String_t* ___3_d, String_t* ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_etz_mBFA8F24A209A3A19CB99D1A3EE8A3EBE34A6B280 (hy_t4B2D3EB819928FBEFABF671C46351057121CEE34* __this, int8_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ig_ewm_m357F8D9186A836FF48A531E00D74F8F2911764D3 (ig_tFD610F0CCC5FBDF0BCA35F299D8C51F24B173F54* __this, int32_t ___0_a, int32_t ___1_b, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___2_c, const RuntimeMethod* method);
@@ -498,6 +509,7 @@ void nro_init()
 	NRO_META(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
 	NRO_META(bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD_il2cpp_TypeInfo_var);
 	NRO_META(bq_tC67AEE0FA9659A891749AF5599E9E2613F8302D1_il2cpp_TypeInfo_var);
+	NRO_META(ca_t305E1BE84AA6F010B1134179942C8566882291FD_il2cpp_TypeInfo_var);
 	NRO_META(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var);
 	NRO_META(dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var);
 	NRO_META(eb_t0D511E492A3A1150C37E5DEFDF419235734DEA82_il2cpp_TypeInfo_var);
@@ -508,6 +520,7 @@ void nro_init()
 	NRO_META(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var);
 	NRO_META(gf_t78001BD8B33B1A32786535A65C8306F7841497AF_il2cpp_TypeInfo_var);
 	NRO_META(gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957_il2cpp_TypeInfo_var);
+	NRO_META(gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B_il2cpp_TypeInfo_var);
 	NRO_META(ha_t123F82CE697135A54BDC07003C039B6D00A26877_il2cpp_TypeInfo_var);
 	NRO_META(ib_t74282B44F582BEE7E1BCC02D0599A153800DEDA2_il2cpp_TypeInfo_var);
 	NRO_META(if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A_il2cpp_TypeInfo_var);
@@ -1162,7 +1175,7 @@ void* nro_lbl(void* arr)
 		return arr;
 	if (!nro_refs->labels)
 	{
-		static const char* const T[6] = { "Đi theo", "Săn boss", "Up quái", "Thu hồi", "Rương đồ", "Lấy hết rương" };
+		static const char* const T[6] = { "Đi theo", "Săn boss", "Up quái", "Thu hồi", "Hành trang", "Lấy hết đồ" };
 		void* a = SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, 6);
 		nro_setref(&nro_refs->labels, a);
 		for (int32_t i = 0; i < 6; i++)
@@ -1791,7 +1804,7 @@ R4_FN signed char mtv_read(void* reader, const void* m)
 	signed char v = (signed char)r4_readbyte(reader);
 	char* h = MTV_HA;
 	if (h)
-		h[0x225] = v == 2;
+		h[0x225] = v == 2 || v == 3 ? v : 0;
 	return v;
 }
 
@@ -1799,9 +1812,87 @@ R4_FN void mtv_title(void* f, void* g, void* s, int x, int y, int anchor, const 
 {
 	char* h = MTV_HA;
 	if (h && h[0x225] && s == *(void**)(R4_SF(gf) + 0x650))
-		s = r4_str("REVIEW QU\xc3\x80 MTV");
+		s = r4_str(h[0x225] == 3 ? "H\xc3\xa0nh trang b\xe1\xba\xa3n sao" : "REVIEW QU\xc3\x80 MTV");
 	r4_label(f, g, s, x, y, anchor);
 }
+#define r4_me() nro_me()
+static void* nro_me() { il2cpp_codegen_runtime_class_init_inline(bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD_il2cpp_TypeInfo_var); return bo_bgl_m8DBDBA08C92C16CEEA2AF2F030445EA418EDEB50(NULL); }
+static void* r4_newvec() { gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* v = (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B*)il2cpp_codegen_object_new(gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B_il2cpp_TypeInfo_var); gp__ctor_m808AC72D0DBBD0675FDDB77A2B699C465C5A71DF(v, NULL); return v; }
+static void* r4_newcmd(String_t* s, void* ha, int id, void* item) { ca_t305E1BE84AA6F010B1134179942C8566882291FD* c = (ca_t305E1BE84AA6F010B1134179942C8566882291FD*)il2cpp_codegen_object_new(ca_t305E1BE84AA6F010B1134179942C8566882291FD_il2cpp_TypeInfo_var); ca__ctor_m644BA713892F26A975D65E90F5B47BD7BB9A5351(c, s, (RuntimeObject*)ha, id, (RuntimeObject*)item, NULL); return c; }
+#define r4_vecadd(v, c) gp_dqr_m5271BF138B9AC8AA5AC9AF22713502D4E5BA5477((gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B*)(v), (RuntimeObject*)(c), NULL)
+#define r4_menu(m, v, x, y) Menu_cpa_m063D0999FD5204E7206A90B94C3356E0FE8DC804((Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05*)(m), (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B*)(v), x, y, NULL)
+#define r4_getitem(t, i) hy_epz_mA91C3DD8B04575C9BB37DA847F3879D7686104AA(hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317(NULL), (int8_t)(t), i, NULL)
+#define r4_hidepanel(h) ha_hide_m056F5FE22486BC50D893CC68BD70F69EFBA116BE((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL)
+
+// ---- the clone's own bag: server opens the chest view with 3 (kept in ha+0x225). Requests -40: 10 put in, 11 use, 12 take out, 13 auto use
+#define CL_AT(t, p, o) (*(t*)((char*)(p) + (o)))
+enum { CL_PUT = 2091, CL_USE, CL_TAKE, CL_AUTO };
+
+static int cl_index(char* arr, char* item)
+{
+	int n, k;
+	if (!arr || !item)
+		return -1;
+	n = CL_AT(int, arr, 0x18);
+	for (k = 0; k < n; k++)
+		if (CL_AT(char*, arr, 0x20 + 8 * k) == item)
+			return k;
+	k = CL_AT(int, item, 0xb8);		// list sent again while the menu was open: same slot, same kind of item
+	if (k >= 0 && k < n && CL_AT(char*, arr, 0x20 + 8 * k) && CL_AT(void*, CL_AT(char*, arr, 0x20 + 8 * k), 0x80) == CL_AT(void*, item, 0x80))
+		return k;
+	return -1;
+}
+
+static void cl_add(void* vec, char* ha, const char* text, int id, char* item) { r4_vecadd(vec, r4_newcmd(r4_str(text), ha, id, item)); }
+
+// menu of an item in the player's bag: one more choice
+R4_FN void clone_bag_menu(void* menu, void* vec, int x, int y, char* ha)
+{
+	char* me = (char*)r4_me();
+	char* item = ha ? CL_AT(char*, ha, 0x148) : 0;
+	int mode = MTV_HA ? CL_AT(int, MTV_HA, 0xc0) : 0;
+	if (me && vec && item && mode != 12 && mode != 13 && cl_index(CL_AT(char*, me, 0x258), item) >= 0)
+		cl_add(vec, ha, "Cho v\xc3\xa0o\nh.trang\nb\xe1\xba\xa3n sao", CL_PUT, item);
+	r4_menu(menu, vec, x, y);
+}
+
+// menu of an item in the opened chest: when it is the clone's bag, its own three choices
+R4_FN void clone_box_menu(void* menu, void* vec, int x, int y, char* ha)
+{
+	char* me = (char*)r4_me();
+	char* item = ha ? CL_AT(char*, ha, 0x148) : 0;
+	if (me && item && CL_AT(signed char, ha, 0x225) == 3 && cl_index(CL_AT(char*, me, 0x260), item) >= 0)
+	{
+		vec = r4_newvec();
+		cl_add(vec, ha, "S\xe1\xbb\xad d\xe1\xbb\xa5ng", CL_USE, item);
+		cl_add(vec, ha, "L\xe1\xba\xa5y ra", CL_TAKE, item);
+		cl_add(vec, ha, "Auto\ns\xe1\xbb\xad d\xe1\xbb\xa5ng", CL_AUTO, item);
+	}
+	r4_menu(menu, vec, x, y);
+}
+
+// entry of the panel's action handler (other ids: nothing to do here)
+R4_FN void clone_action(char* ha, int id, char* item)
+{
+	char* me; int k;
+	if (id < CL_PUT || id > CL_AUTO || !item || !(me = (char*)r4_me()))
+		return;
+	k = cl_index(CL_AT(char*, me, id == CL_PUT ? 0x258 : 0x260), item);
+	if (k >= 0)
+		r4_getitem(10 + id - CL_PUT, k);
+}
+
+// entry of the number / text box screen: it is drawn below the panels, so close them first
+R4_FN void clone_input(void)
+{
+	char* h = MTV_HA;
+	if (h && CL_AT(unsigned char, h, 0x10))
+	{
+		CL_AT(int, h, 0x220) = 0;
+		r4_hidepanel(h);
+	}
+}
+
 
 // ---------------- text dialogs on a phone ----------------
 // OK of the keyboard sends the text and closes the dialog, leaving the keyboard cancels it. The game only hid the

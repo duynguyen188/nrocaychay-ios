@@ -63023,7 +63023,7 @@ IL_0621:
 		int32_t L_225 = __this->___rok;
 		int32_t L_226 = V_4;
 		NullCheck(L_223);
-		Menu_cpa_m063D0999FD5204E7206A90B94C3356E0FE8DC804(L_223, L_224, L_225, L_226, NULL);
+		clone_bag_menu(L_223, L_224, L_225, L_226, (char*)__this);
 		Item_tFAF77888D49883A321EB596A7D93CB5615D37E95* L_227 = __this->___rud;
 		ha_dxi_m9960E91B25A1EEFE1F682F240CC28DC0A823BDBE(__this, L_227, NULL);
 		return;
@@ -71314,7 +71314,7 @@ IL_039c:
 		int32_t L_153 = __this->___ros;
 		int32_t L_154 = __this->___rve;
 		NullCheck(L_148);
-		Menu_cpa_m063D0999FD5204E7206A90B94C3356E0FE8DC804(L_148, L_149, L_150, ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_add(L_151, 1)), L_152)), L_153)), L_154)), NULL);
+		clone_box_menu(L_148, L_149, L_150, ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_add(L_151, 1)), L_152)), L_153)), L_154)), (char*)__this);
 		Item_tFAF77888D49883A321EB596A7D93CB5615D37E95* L_155 = __this->___rud;
 		ha_dxi_m9960E91B25A1EEFE1F682F240CC28DC0A823BDBE(__this, L_155, NULL);
 		goto IL_03df;
@@ -71418,6 +71418,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_egy_m9532F18CE7DA67EF953DF4A7E31FFA06
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_bng_m46C2898116C164B5B16BE4FB6513E576559ED42E (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, int32_t ___0_a, RuntimeObject* ___1_b, const RuntimeMethod* method) 
 {
+	clone_action((char*)__this, ___0_a, (char*)___1_b);
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{

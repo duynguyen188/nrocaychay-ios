@@ -8,6 +8,7 @@
 
 
 #include <limits>
+#include "nro_mod.h"
 
 
 struct VirtualActionInvoker0
@@ -8271,6 +8272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void sa_bns_mAE977563AC79653C09CA7C95EC93E369
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void sa_ixu_mF13B2615AC01226EF6EC524B624681F0344F498B (sa_tCD3F245DEFFC8425B438F399E6096CB95A7582EA* __this, int32_t ___0_a, String_t* ___1_b, const RuntimeMethod* method) 
 {
+	clone_input();
 	{
 		int32_t L_0 = ___0_a;
 		__this->___bbjz = L_0;

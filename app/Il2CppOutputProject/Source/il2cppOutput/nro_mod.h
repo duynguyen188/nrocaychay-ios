@@ -118,6 +118,10 @@ IL2CPP_EXTERN_C void sk80_mark(void* g, void* img, int x, int y, int anchor, con
 IL2CPP_EXTERN_C void sk80_arrow(void* g, void* img, int a, int b, int c, int d, int e, int x, int y, int anchor, const void* m);
 IL2CPP_EXTERN_C signed char mtv_read(void* reader, const void* m);
 IL2CPP_EXTERN_C void mtv_title(void* f, void* g, void* s, int x, int y, int anchor, const void* m);
+IL2CPP_EXTERN_C void clone_bag_menu(void* menu, void* vec, int x, int y, char* ha);
+IL2CPP_EXTERN_C void clone_box_menu(void* menu, void* vec, int x, int y, char* ha);
+IL2CPP_EXTERN_C void clone_action(char* ha, int id, char* item);
+IL2CPP_EXTERN_C void clone_input();
 IL2CPP_EXTERN_C void sk80_icon(void* skill, int x, int y, void* g, const void* m);
 IL2CPP_EXTERN_C void nro_stat(int32_t* hp, int32_t* ki, int32_t* sd);
 IL2CPP_EXTERN_C bool nro_msg(void* msg);
