@@ -86,6 +86,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GUI_set_matrix_m7759FEC96FBCB97E02B1BA44
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Graphics_DrawTexture_m3A59D4F8533A5C833090389AF5CDF3A7BDE31F2C (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___0_screenRect, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___1_texture, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___2_sourceRect, int32_t ___3_leftBorder, int32_t ___4_rightBorder, int32_t ___5_topBorder, int32_t ___6_bottomBorder, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_cpa_m063D0999FD5204E7206A90B94C3356E0FE8DC804 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* ___0_a, int32_t ___1_b, int32_t ___2_c, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_cpb_m3CDD30E069AAA1BA18DEA24C2381D3D9375EAC17 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* ___0_a, int32_t ___1_b, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_Equals_m3354EFE6393BED8DD6E18F69BEA131AAADCC622D (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method);
@@ -1852,6 +1853,7 @@ static void* r4_newcmd(String_t* s, void* ha, int id, void* item) { ca_t305E1BE8
 static int32_t nro_skip_next = 0;
 bool nro_skip() { bool s = nro_skip_next != 0; nro_skip_next = 0; return s; }
 #define ORIG_cpa(m, v, x, y) (nro_skip_next = 1, Menu_cpa_m063D0999FD5204E7206A90B94C3356E0FE8DC804((Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05*)(m), (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B*)(v), x, y, NULL))
+#define ORIG_cpb(m, v, b) (nro_skip_next = 1, Menu_cpb_m3CDD30E069AAA1BA18DEA24C2381D3D9375EAC17((Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05*)(m), (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B*)(v), b, NULL))
 #define ORIG_dxr(h) (nro_skip_next = 1, ha_dxr_m75ED2C5261C5F5118EC7EEF42E9D8C332245E900((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
 #define ORIG_dys(h) (nro_skip_next = 1, ha_dys_m7CABBBF82EAD928D4B1019D94AD881E0522669D7((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
 #define ORIG_dyl(h) (nro_skip_next = 1, ha_dyl_m949CAE4D5CECACAD8B5D6B411EF5D08CC9534684((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
@@ -1934,9 +1936,9 @@ static int cl_farmmenu(void* vec)
 	}
 	return a && b;
 }
-R4_FN void menu_open(char* menu, void* vec, int x, int y)
+static void cl_junkinsert(void* vec)
 {
-	int left, st;
+	int st;
 	if (vec && MTV_HA && cl_farmmenu(vec))
 	{
 		st = CL_JUNKSTATE;
@@ -1945,6 +1947,17 @@ R4_FN void menu_open(char* menu, void* vec, int x, int y)
 		r4_vecinsert(vec, r4_newcmd(r4_str(st == 2 ? "D\xe1\xbb\x8dn r\xc3\xa1" "c [B\xe1\xba\xadt]" : st == 1 ? "D\xe1\xbb\x8dn r\xc3\xa1" "c [T\xe1\xba\xaft]" : "D\xe1\xbb\x8dn r\xc3\xa1" "c"),
 			MTV_HA, CL_JUNK, 0), 0);
 	}
+}
+// menu luyen tap duoc mo bang Menu.cpb (menu duoi man hinh), cac menu canh bang thi bang Menu.cpa
+R4_FN void menu_cpb(char* menu, void* vec, int b)
+{
+	cl_junkinsert(vec);
+	ORIG_cpb(menu, vec, b);
+}
+R4_FN void menu_open(char* menu, void* vec, int x, int y)
+{
+	int left;
+	cl_junkinsert(vec);
 	ORIG_cpa(menu, vec, x, y);
 	if (!menu || !menu[0x10])
 		return;

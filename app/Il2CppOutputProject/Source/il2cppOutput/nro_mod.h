@@ -134,6 +134,7 @@ IL2CPP_EXTERN_C void clone_hide(char* ha);
 IL2CPP_EXTERN_C void clone_header(char* ha, void* g);
 IL2CPP_EXTERN_C void clone_bagtab(char* ha, void* g);
 IL2CPP_EXTERN_C void clone_efe(char* ha);
+IL2CPP_EXTERN_C void menu_cpb(char* menu, void* vec, int b);
 IL2CPP_EXTERN_C void clone_efu(char* ha);
 IL2CPP_EXTERN_C void clone_exi(char* iq);
 IL2CPP_EXTERN_C void clone_msg(void* cb, char* msg);

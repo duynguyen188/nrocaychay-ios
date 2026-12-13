@@ -8610,6 +8610,11 @@ IL_0026:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_cpb_m3CDD30E069AAA1BA18DEA24C2381D3D9375EAC17 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
+	if (!nro_skip())
+	{
+		menu_cpb((char*)__this, ___0_a, ___1_b);
+		return;
+	}
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
