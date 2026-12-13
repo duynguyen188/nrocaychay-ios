@@ -59914,7 +59914,7 @@ IL_00ae:
 
 IL_00b6:
 	{
-		if (__this->___rsd == 1 && !nro_clone_on())
+		if (__this->___rsd == 1)
 		{
 			ha_egp_m274C93EC56EACD756A11BF33562C46F5A4122E0B(__this, NULL);
 			return;
