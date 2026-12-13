@@ -139,6 +139,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t gn_dqa_m4792FD73BDF0EF200B42D947FB052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t gn_dqb_m7EC0CBC091F21FD781342A9AFD037C996CAC4DFC (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gp__ctor_m808AC72D0DBBD0675FDDB77A2B699C465C5A71DF (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gp_dqr_m5271BF138B9AC8AA5AC9AF22713502D4E5BA5477 (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, RuntimeObject* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* gp_dqt_m872EEC1270743621BF91D8FAA9E6A830D6644C67 (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, int32_t ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gp_dra_m01FB5C1610A096B201ECD5AFF64DAF1B2C816AB4 (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, RuntimeObject* ___0_a, int32_t ___1_b, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t gp_size_mAB685ABE1CFBDFB722C6B2F7971FC2671DA3D9E9 (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dxi_m9960E91B25A1EEFE1F682F240CC28DC0A823BDBE (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, Item_tFAF77888D49883A321EB596A7D93CB5615D37E95* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dxr_m75ED2C5261C5F5118EC7EEF42E9D8C332245E900 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dyl_m949CAE4D5CECACAD8B5D6B411EF5D08CC9534684 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
@@ -1875,6 +1878,9 @@ static int64_t nro_cldata[512];
 #define ORIG_efu(h) (nro_skip_next = 1, ha_efu_m07CCE24DD3F36B8A30B20BC6039BBEDFDCAAC2FF((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL))
 #define ORIG_exi(q) (nro_skip_next = 1, iq_exi_m6E4510A3A2CB1BA2C7D17FAC52A88C961819888A((iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5*)(q), NULL))
 #define r4_pet(n) nro_send(n)
+#define r4_vecsize(v) gp_size_mAB685ABE1CFBDFB722C6B2F7971FC2671DA3D9E9((gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B*)(v), NULL)
+#define r4_vecat(v, i) ((void*)gp_dqt_m872EEC1270743621BF91D8FAA9E6A830D6644C67((gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B*)(v), i, NULL))
+#define r4_vecinsert(v, o, i) gp_dra_m01FB5C1610A096B201ECD5AFF64DAF1B2C816AB4((gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B*)(v), (RuntimeObject*)(o), i, NULL)
 #define r4_newlike(a, n) ((void*)SZArrayNew(((RuntimeObject*)(a))->klass, (uint32_t)(n)))
 #define r4_cliprect(g, x, y, w, h) fj_cqt_mE46E68401D45A4640F021B427441FF80A4F7D6D9(NRO_G, x, y, w, h, NULL)
 #define r4_move(g, x, y) fj_translate_m8881E0C3831C7E3BD2ECA7AC63B641D387C462E3(NRO_G, x, y, NULL)
@@ -1908,9 +1914,37 @@ static int cl_index(char* arr, char* item)
 
 // every menu opened at the side of a panel (Menu.cpa): the game puts it at the panel's x, but counts the sideways scroll as if it
 // started at the screen's edge, so the buttons past the right edge could not be reached. Moved left until all of it is on the screen.
+// menu luyen tap (fu.bng): co nut "Tan sat [Bat/Tat]" (ma 44) va "Tan sat nguoi" (48). Them nut "Don rac" len dau; trang thai
+// lay tu may chu (111/4), luu o CL_JUNKSTATE: 0 chua biet, 1 tat, 2 bat.
+#define CL_JUNK 2097
+#define CL_JUNKSTATE (((unsigned char*)R4_CLONE_DATA)[0xF00])
+static int cl_farmmenu(void* vec)
+{
+	int n = r4_vecsize(vec), k, a = 0, b = 0, id;
+	char* c;
+	for (k = 0; k < n; k++)
+	{
+		if (!(c = (char*)r4_vecat(vec, k)))
+			continue;
+		id = CL_AT(int, c, 0x38);
+		if (id == CL_JUNK)
+			return 0;
+		a |= id == 44;
+		b |= id == 48;
+	}
+	return a && b;
+}
 R4_FN void menu_open(char* menu, void* vec, int x, int y)
 {
-	int left;
+	int left, st;
+	if (vec && MTV_HA && cl_farmmenu(vec))
+	{
+		st = CL_JUNKSTATE;
+		if (!st)
+			r4_pet(105);		// hoi trang thai
+		r4_vecinsert(vec, r4_newcmd(r4_str(st == 2 ? "D\xe1\xbb\x8dn r\xc3\xa1" "c [B\xe1\xba\xadt]" : st == 1 ? "D\xe1\xbb\x8dn r\xc3\xa1" "c [T\xe1\xba\xaft]" : "D\xe1\xbb\x8dn r\xc3\xa1" "c"),
+			MTV_HA, CL_JUNK, 0), 0);
+	}
 	ORIG_cpa(menu, vec, x, y);
 	if (!menu || !menu[0x10])
 		return;
@@ -2459,9 +2493,16 @@ R4_FN void clone_msg(void* cb, char* msg)	// entry of the message handler
 {
 	char *me, *pet, *ha = MTV_HA, *arr; int n, k;
 	cl_heal();
-	if (!msg || CL_AT(short, msg, 0x10) != 111 || !CL_AT(void*, msg, 0x18) || !(me = (char*)r4_me()) || !(pet = CL_PET))
+	if (!msg || CL_AT(short, msg, 0x10) != 111 || !CL_AT(void*, msg, 0x18) || !(me = (char*)r4_me()))
 		return;
 	k = (signed char)r4_readbyte(CL_AT(void*, msg, 0x18));
+	if (k == 4)
+	{
+		CL_JUNKSTATE = r4_readbyte(CL_AT(void*, msg, 0x18)) ? 2 : 1;
+		return;
+	}
+	if (!(pet = CL_PET))
+		return;
 	if (k == 0)
 		r4_wbarrier(pet, (void**)(pet + 0x260), CL_AT(void*, me, 0x260));
 	else if (k == 1)
@@ -2491,6 +2532,11 @@ R4_FN void clone_msg(void* cb, char* msg)	// entry of the message handler
 R4_FN void clone_action(char* ha, int id, char* item)
 {
 	char* me; int k;
+	if (id == CL_JUNK)
+	{
+		r4_pet(103);		// bat / tat don rac
+		return;
+	}
 	if (ha)
 		cl_end(ha);
 	if (ha && id == 2006 && CL_HA(ha, 0x230) <= -100)	// take off: the game sends the number of the selected cell
