@@ -8,6 +8,7 @@
 
 
 #include <limits>
+#include "nro_mod.h"
 
 
 template <typename R>
@@ -10405,7 +10406,7 @@ IL_0a10:
 	}
 	{
 		int32_t L_269 = __this->___mag;
-		if ((!(((uint32_t)L_269) == ((uint32_t)((int32_t)500)))))
+		if (true)
 		{
 			goto IL_0a3f;
 		}
@@ -10608,7 +10609,7 @@ IL_0b89:
 	}
 	{
 		int32_t L_307 = __this->___mag;
-		if ((!(((uint32_t)L_307) == ((uint32_t)((int32_t)500)))))
+		if (true)
 		{
 			goto IL_0bec;
 		}
