@@ -124,6 +124,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_crc_m4E15D805ABE4DA8D3FAEC0CF74A3B1DC
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_crd_m1BAF2D47500228DB31697154E9B8EA974BC7E6D8 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, int32_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_cri_m4B6DE88E526FFFCC66BEA600C0B994E8622F645B (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, int32_t ___5_f, int32_t ___6_g, int32_t ___7_h, int32_t ___8_i, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_cro_mD7F476E16C25D9AD37E42F85A5E85ACCF14EFF95 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_crx_mE00CA3D9595508351195196BB841E6EB76BA566B (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fj_translate_m8881E0C3831C7E3BD2ECA7AC63B641D387C462E3 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* __this, int32_t ___0_tx, int32_t ___1_ty, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F* fu_cvm_m1DE158988424F9E1BCE8B72BD5A03B2AA15F4BB0 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t fu_cvn_mB40DAA182441AA8CBAC3C929AF2E4F5408526079 (const RuntimeMethod* method);
@@ -2598,6 +2599,7 @@ R4_FN void clone_input(void)
 #define bxh_inside(x, y, w, h) dk_bxn_mB3CBFCF21BFEE030CB3DDB7948F5BE08BF8C0E0C(x, y, w, h, NULL)
 #define bxh_orig_cwa() fu_cwa_m13B09C079F70BD2EBC6DEA2B834FCEF2018E54C1(NULL)
 #define bxh_orig_cxh(f) fu_cxh_mD31465E38FBEA686B665377325FA8072D39BD1C9((fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F*)(f), NULL)
+#define bxh_stretch(g, i, x, y, w, h) fj_crx_mE00CA3D9595508351195196BB841E6EB76BA566B(NRO_G, (dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8*)(i), x, y, w, h, NULL)
 // v43: "Xep hang" trophy to the right of the gift box (Tan Thu). Shared by PC, Android and iOS.
 // Picture /body/24483 (new resource), kept in fu.pxr (static +0x358, never read by the game) so it stays alive.
 // Tap -> message -108 byte 106, the server opens the ranking menu (dragon.t.RankBoard).
@@ -2677,6 +2679,31 @@ R4_FN void bxh_paint(void* g, void* gift, int x, int y, int a, const void* m)
 	void* t = bxh_img();
 	if (t)
 		r4_image(g, t, bxh_x(), y, 0);
+}
+
+// v44: the game logo (fu.pwl, drawn centred at the top, its tap area is checked before the gift box) is made
+// smaller and kept to the right of the trophy, so the trophy can be tapped. Drawing and tap area use the same rect.
+#define BXH_LOGO_PCT 72
+static void bxh_logorect(int* x, int* w, int* h)
+{
+	int w2 = *w * BXH_LOGO_PCT / 100, nx = *x + (*w - w2) / 2, min = bxh_right() + 6;
+	*x = nx < min ? min : nx;
+	*w = w2;
+	*h = *h * BXH_LOGO_PCT / 100;
+}
+
+// replaces fj.crx(g, logo, x, 5, w, h) in fu.dkd
+R4_FN void bxh_logo(void* g, void* img, int x, int y, int w, int h, const void* m)
+{
+	bxh_logorect(&x, &w, &h);
+	bxh_stretch(g, img, x, y, w, h);
+}
+
+// replaces dk.bxn(x, 5, w, h) for the logo in fu.dka
+R4_FN unsigned char bxh_logohit(int x, int y, int w, int h, const void* m)
+{
+	bxh_logorect(&x, &w, &h);
+	return bxh_inside(x, y, w, h);
 }
 
 

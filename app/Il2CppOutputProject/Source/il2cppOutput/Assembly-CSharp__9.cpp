@@ -63741,7 +63741,7 @@ IL_0014:
 		int32_t L_6 = ((fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_StaticFields*)il2cpp_codegen_static_fields_for(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var))->___qmg;
 		int32_t L_7 = ((fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_StaticFields*)il2cpp_codegen_static_fields_for(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var))->___qmh;
 		bool L_8;
-		L_8 = dk_bxn_mB3CBFCF21BFEE030CB3DDB7948F5BE08BF8C0E0C(((int32_t)(((int32_t)il2cpp_codegen_subtract(L_4, L_5))/2)), 5, L_6, L_7, NULL);
+		L_8 = bxh_logohit(((int32_t)(((int32_t)il2cpp_codegen_subtract(L_4, L_5))/2)), 5, L_6, L_7, NULL);
 		if (!L_8)
 		{
 			goto IL_006a;
@@ -67392,7 +67392,7 @@ IL_0ce5:
 		int32_t L_585 = V_28;
 		int32_t L_586 = V_29;
 		NullCheck(L_578);
-		fj_crx_mE00CA3D9595508351195196BB841E6EB76BA566B(L_578, L_582, ((int32_t)(((int32_t)il2cpp_codegen_subtract(L_583, L_584))/2)), 5, L_585, L_586, NULL);
+		bxh_logo(L_578, L_582, ((int32_t)(((int32_t)il2cpp_codegen_subtract(L_583, L_584))/2)), 5, L_585, L_586, NULL);
 	}
 
 IL_0d3a:
