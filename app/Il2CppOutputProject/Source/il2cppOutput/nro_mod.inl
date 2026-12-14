@@ -2603,6 +2603,7 @@ R4_FN void clone_input(void)
 #define bxh_stretch(g, i, x, y, w, h) fj_crx_mE00CA3D9595508351195196BB841E6EB76BA566B(NRO_G, (dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8*)(i), x, y, w, h, NULL)
 #define bxh_orig_cwc() fu_cwc_m67E6239D58C67F0735D8AAF5CD20403386AE98DD(NULL)
 #define bxh_clearkeys() dk_byz_m7E8C461FF2576604A904CEFF3DAE82D282DE40E5(NULL)
+#define BXH_GEAR_W() (NRO_AT(void*, nro_sf(dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var), 0x2d0) ? dw_cic_m019258412DA20E0F0B607F5544A9FD1A6BDC6E7D((dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8*)NRO_AT(void*, nro_sf(dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var), 0x2d0), NULL) + 4 : 0)
 // v43: "Xep hang" trophy to the right of the gift box (Tan Thu). Shared by PC, Android and iOS.
 // Picture /body/24483 (new resource), kept in fu.pxr (static +0x358, never read by the game) so it stays alive.
 // Tap -> message -108 byte 106, the server opens the ranking menu (dragon.t.RankBoard).
@@ -2612,24 +2613,36 @@ R4_FN void clone_input(void)
 #define bxh_last (*(void**)((char*)R4_CLONE_DATA + 0xF40))                 // only compared
 #define bxh_retry (*(long long*)((char*)R4_CLONE_DATA + 0xF48))
 
-static void* bxh_img(void)
+// picture kept in an unused static of fu (so it stays alive); last/retry live in the clone data page
+static void* bxh_pic(int slotOff, const char* path, int stateOff)
 {
-	void** slot = BXH_SLOT;
-	if (*slot && *slot == bxh_last)
+	void** slot = (void**)(R4_SF(fu) + slotOff);
+	void** last = (void**)((char*)R4_CLONE_DATA + stateOff);
+	long long* retry = (long long*)((char*)R4_CLONE_DATA + stateOff + 8);
+	if (*slot && *slot == *last)
 		return *slot;
 	long long now = r4_millis();
-	if (now < bxh_retry)
+	if (now < *retry)
 		return 0;
-	void* t = bxh_load(r4_str("/body/24483.png"));
+	void* t = bxh_load(r4_str(path));
 	if (!t)
 	{
-		bxh_retry = now + 5000;
+		*retry = now + 5000;
 		return 0;
 	}
 	r4_wbarrier(R4_SF(fu), slot, t);
-	bxh_last = t;
+	*last = t;
 	return t;
 }
+static void* bxh_img(void) { return bxh_pic(0x358, "/body/24483.png", 0xF40); }        // fu.pxr: trophy
+#ifdef VO_ENABLED
+static void* bxh_spk(void) { return bxh_pic(0x360, "/body/24484.png", 0xF50); }        // fu.pxs: speaker (voice messages)
+#else
+static void* bxh_spk(void) { return 0; }
+#define vo_tick()
+#define vo_list()
+#endif
+static int bxh_spkx(void) { void* t = bxh_img(); return bxh_cvn() + bxh_cvp() + BXH_GAP + (t ? bxh_width(t) + BXH_GAP : 0); }
 
 static int bxh_gift_on(void)
 {
@@ -2645,13 +2658,13 @@ static int bxh_x(void)
 R4_FN int bxh_right(void)
 {
 	void* t = bxh_img();
-	return bxh_cvn() + bxh_cvp() + (t ? BXH_GAP + bxh_width(t) : 0);
+	void* s = bxh_spk();
+	return bxh_cvn() + bxh_cvp() + (t ? BXH_GAP + bxh_width(t) : 0) + (s ? BXH_GAP + bxh_width(s) : 0);
 }
 
 R4_FN int bxh_cvr(const void* m)
 {
-	void* t = bxh_img();
-	return bxh_cvn() + bxh_cvp() + bxh_dai(22) + (t ? BXH_GAP + bxh_width(t) : 0);
+	return bxh_right() + bxh_dai(22);
 }
 
 static int bxh_hit(void)
@@ -2680,8 +2693,23 @@ R4_FN void bxh_paint(void* g, void* gift, int x, int y, int a, const void* m)
 {
 	r4_image(g, gift, x, y, a);
 	void* t = bxh_img();
+	void* s = bxh_spk();
+	vo_tick();
 	if (t)
 		r4_image(g, t, bxh_x(), y, 0);
+	if (s)
+	{
+		int sx = bxh_spkx();
+		r4_image(g, s, sx, y, 0);
+#ifdef VO_ENABLED
+		if (VO->unheard > 0)
+		{
+			char n[4]; int u = VO->unheard > 9 ? 9 : VO->unheard;
+			n[0] = (char)('0' + u); n[1] = VO->unheard > 9 ? '+' : 0; n[2] = 0;
+			r4_text(*(void**)(R4_SF(fi) + 0x60), g, r4_str(n), sx + bxh_width(s) - 2, y, 1, *(void**)(R4_SF(fi) + 0x48));
+		}
+#endif
+	}
 }
 
 // v44: the game logo (fu.pwl, drawn centred at the top, its tap area is checked before the gift box) is made
@@ -2690,6 +2718,12 @@ R4_FN void bxh_paint(void* g, void* gift, int x, int y, int a, const void* m)
 static void bxh_logorect(int* x, int* w, int* h)
 {
 	int w2 = *w * BXH_LOGO_PCT / 100, nx = *x + (*w - w2) / 2, min = bxh_right() + 6;
+#ifdef BXH_GEAR_W
+	{
+		int g = bxh_cvr(0) + BXH_GEAR_W();      // phones: right edge of the gear drawn at fu.cvr
+		if (min < g) min = g;
+	}
+#endif
 	*x = nx < min ? min : nx;
 	*w = w2;
 	*h = *h * BXH_LOGO_PCT / 100;
@@ -2713,6 +2747,19 @@ R4_FN unsigned char bxh_logohit(int x, int y, int w, int h, const void* m)
 // The trophy is handled here, before fu.cwc: click (dk.nln) -> ranking, press (dk.nlo) -> eaten.
 R4_FN unsigned char bxh_cwc(const void* m)
 {
+	void* s = bxh_gift_on() ? bxh_spk() : 0;
+	if (s && bxh_inside(bxh_spkx(), bxh_cvo(), bxh_width(s), bxh_height(s)))
+	{
+		char* dk = R4_SF(dk);
+		if (dk[0x49])
+		{
+			bxh_clearkeys();
+			vo_list();
+		}
+		else if (dk[0x4a])
+			bxh_clearkeys();
+		return 1;
+	}
 	if (!bxh_hit())
 		return bxh_orig_cwc();
 	char* dk = R4_SF(dk);
