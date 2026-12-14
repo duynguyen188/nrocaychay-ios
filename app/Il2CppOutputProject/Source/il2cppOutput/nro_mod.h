@@ -109,6 +109,10 @@ IL2CPP_EXTERN_C int voice_msg(char* msg);       // v48 voice messages
 IL2CPP_EXTERN_C int voice_action(int id);
 IL2CPP_EXTERN_C void voice_brpaint(void* br, void* g, const void* m);
 IL2CPP_EXTERN_C void voice_bqpaint(void* bq, void* g, const void* m);
+IL2CPP_EXTERN_C int rank_msg(char* msg);        // v57 graphic ranking panel
+IL2CPP_EXTERN_C void rank_open(void);
+IL2CPP_EXTERN_C void rank_pre(void);
+IL2CPP_EXTERN_C void rank_after_bxt(void* g);
 IL2CPP_EXTERN_C void* nro_ebl(int32_t i);
 IL2CPP_EXTERN_C void nro_eczbg(void* ha, void* g, int32_t x, int32_t y, int32_t w, int32_t h, const RuntimeMethod* m);
 IL2CPP_EXTERN_C void nro_box(void* g, int32_t x, int32_t y, int32_t w, int32_t h, const RuntimeMethod* m);

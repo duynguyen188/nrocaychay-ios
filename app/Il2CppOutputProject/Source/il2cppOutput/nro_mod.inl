@@ -117,6 +117,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Queue_1_Enqueue_m14504EB7E4AE1EA85E3D4D8
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_Equals_m3354EFE6393BED8DD6E18F69BEA131AAADCC622D (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Texture_set_filterMode_mE423E58C0C16D059EA62BA87AD70F44AEA50CCC9 (Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* __this, int32_t ___0_value, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Thread_Sleep_m71DE163765BF465EC4A0163F2ED4D43143094549 (int32_t ___0_millisecondsTimeout, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void Thread_Start_m2230799AA331CA9ACEF49D5500281D0C1A9F72FA (Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_realtimeSinceStartup_m73B3CB73175D79A44333D59BB70F9EDE55EC9510 (const RuntimeMethod* method);
@@ -815,13 +816,13 @@ static const float NRO_UV_VIP[5][4] = {
 	{ 0.000714285707f, 0.628922403f, 0.998571455f, 0.0353014022f },
 };
 static const float NRO_UV_BADGE[7][4] = {
-	{ 0.00642857142f, 0.605800986f, 0.141428575f, 0.020437656f },
-	{ 0.160714284f, 0.605800986f, 0.141428575f, 0.020437656f },
-	{ 0.314999998f, 0.605800986f, 0.141428575f, 0.020437656f },
-	{ 0.469285727f, 0.605800986f, 0.141428575f, 0.020437656f },
-	{ 0.623571455f, 0.605800986f, 0.141428575f, 0.020437656f },
-	{ 0.777857125f, 0.605800986f, 0.141428575f, 0.020437656f },
-	{ 0.00642857142f, 0.583505332f, 0.141428575f, 0.020437656f },
+	{ 0.0235714286f, 0.60559082f, 0.112857143f, 0.0192871094f },
+	{ 0.160714286f, 0.60559082f, 0.112857143f, 0.0192871094f },
+	{ 0.297857143f, 0.60559082f, 0.112857143f, 0.0192871094f },
+	{ 0.435f, 0.60559082f, 0.112857143f, 0.0192871094f },
+	{ 0.572142857f, 0.60559082f, 0.112857143f, 0.0192871094f },
+	{ 0.709285714f, 0.60559082f, 0.112857143f, 0.0192871094f },
+	{ 0.846428571f, 0.60559082f, 0.112857143f, 0.0192871094f },
 };
 static const float NRO_UV_MF[7][4] = {
 	{ 0.000714285707f, 0.530243576f, 0.998571455f, 0.0514037982f },
@@ -1127,7 +1128,7 @@ bool nro_msg(void* msg)
 	if (!msg)
 		return false;
 	int16_t cmd = NRO_AT(int16_t, msg, 0x10);
-	if (voice_msg((char*)msg))          // v48: voice messages 121 / 122
+	if (voice_msg((char*)msg) || rank_msg((char*)msg))  // v48 voice 121 / 122, v57 ranking 114
 		return true;
 	clone_msg(NULL, (char*)msg);
 	if (cmd != 109 && cmd != 110)
@@ -3411,11 +3412,513 @@ static int vo_play(const short* pcm, int n)
 	if (!AudioSource_get_isPlaying_mC203303F2F7146B2C056CB47B9391463FDF408FC(src, NULL)) AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(src, NULL);
 	return 0;
 }
+
+// ---------------- v57: graphic ranking panel (reg4\rank.inc), same as the APK ----------------
+// paint: rank_after_bxt at the end of dk.bxt; input: rank_pre at the start of dk.bwd; message 114 in nro_msg
+static inline Color_tD001788D726C3A7F1379BEED0260B9591F440C1F rk_col_(const void* p) { Color_tD001788D726C3A7F1379BEED0260B9591F440C1F c; memcpy(&c, p, sizeof(c)); return c; }
+#define rk_draw(f, g, s, x, y, a, c1, c2) fi_cpy_m957AB7A9CAE1AA9B2762E23A9A634CF88A3F9A21((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)(f), NRO_G, (String_t*)(s), x, y, a, rk_col_(&(c1)), rk_col_(&(c2)), NULL)
+#define rk_fonth(f) fi_cql_mDE5E9E4F25622340D90429AAC56E23E587E1F9E8((fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669*)(f), NULL)
+#define rk_utf16(p, n) ((void*)il2cpp_string_new_utf16((const Il2CppChar*)(p), (int32_t)(n)))
+#define rk_filter(t) do { void* tx_ = NRO_AT(void*, t, 0x10); if (tx_) Texture_set_filterMode_mE423E58C0C16D059EA62BA87AD70F44AEA50CCC9((Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700*)tx_, 1, NULL); } while (0)
+#define il2cpp_gchandle_new(o, p) il2cpp_gchandle_new((Il2CppObject*)(o), (bool)(p))
+#define RK_NO_BWD 1
+#define RK_NO_BXT 1
+#define BXH_OPEN() rank_open()
+// v57: graphic ranking panel (Bang xep hang), opened by the trophy. Pictures /body/24485..24502 (user art, see
+// scratchpad rank\mkimg.py). Tap a tab -> message -108 byte 110+tab; the server answers message 114:
+//   byte tab, utf column title, byte n, n x { int rank, utf name, utf value, short head icon (small image id, -1 none),
+//   utf detail (lines split by \n, shown in a box when the row is tapped; empty = none) }
+// Drawn last in dk.bxt; while open dk.bwd sees no pointer input (the panel eats it). Positions are in pixels of the
+// 1672x941 art and scaled to the screen.
+#ifndef RK_ID0
+#define RK_ID0 24485
+#endif
+#define RK_CMD 114
+#define RK_ASK 110
+#define RK_TABS 5
+#define RK_MAX 20
+#define RK_PICS 18
+#define RK_ART_W 1672
+#define RK_ART_H 941
+#define RK_LINES 8
+typedef struct { int rank; short icon; short pad; unsigned int name, value, detail; } rk_row;
+typedef struct {
+	int open, tab, n, got;          // got: tab of the rows (-1 none)
+	int scroll, down, downx, downy, downscroll, moved;
+	long long asked;
+	unsigned int title;
+	rk_row row[RK_MAX];
+	unsigned int pic[RK_PICS];
+	long long retry[RK_PICS];
+	int init;
+	int pop, nlines;                // pop: row + 1 whose detail box is shown
+	unsigned int line[RK_LINES];
+} rk_state;
+#define RK ((rk_state*)((char*)R4_CLONE_DATA + 0xC00))
+typedef char rk_size_check[sizeof(rk_state) <= 0x300 ? 1 : -1];   // 0xC00..0xEFF (0xF00 is used)
+#define RK_AT(t, p, o) (*(t*)((char*)(p) + (o)))
+#define RK_SW (*(int*)(R4_SF(dk) + 0x98))
+#define RK_SH (*(int*)(R4_SF(dk) + 0x9c))
+
+// no tables of pointers (the linker of the build script has no 64-bit absolute relocations)
+static const char* rk_label(int i, int line)
+{
+	switch (i * 2 + line)
+	{
+	case 0: return "TOP S\xe1\xbb\xa8" "C M\xe1\xba\xa0NH";
+	case 2: return "TOP NHI\xe1\xbb\x86M V\xe1\xbb\xa4";
+	case 4: return "TOP S\xc4\x82N BOSS";
+	case 6: return "TOP TI\xc3\x8aU";
+	case 7: return "TH\xe1\xbb\x8eI V\xc3\x80NG";
+	case 8: return "TOP NG\xe1\xbb\x8c" "C R\xe1\xbb\x92NG";
+	case 9: return "SAO \xc4\x90" "EN";
+	}
+	return 0;
+}
+
+// pictures are kept alive by GC handles (the state page is not seen by the garbage collector)
+static void* rk_pic(int k)
+{
+	rk_state* s = RK;
+	void* t = s->pic[k] ? il2cpp_gchandle_get_target(s->pic[k]) : 0;
+	if (!t)
+	{
+		char p[24] = "/body/", * q = p + 6;
+		int id = RK_ID0 + k, d;         // 24485 + k
+		long long now = r4_millis();
+		if (now < s->retry[k])
+			return 0;
+		for (d = 10000; d; d /= 10)
+			*q++ = (char)('0' + id / d % 10);
+		q[0] = '.'; q[1] = 'p'; q[2] = 'n'; q[3] = 'g'; q[4] = 0;
+		t = bxh_load(r4_str(p));
+		if (t)
+			rk_filter(t);               // smooth scaling (the pictures are drawn smaller or larger than they are)
+		if (s->pic[k])
+			il2cpp_gchandle_free(s->pic[k]);
+		s->pic[k] = t ? il2cpp_gchandle_new(t, 0) : 0;
+		if (!t)
+			s->retry[k] = now + 3000;   // one picture at a time: a missing one does not stop the others
+	}
+	return t;
+}
+#define RK_FRAME 0
+#define RK_CLOSE 1
+#define RK_BTN 2
+#define RK_BTN_ON 3
+#define RK_ICON 4
+#define RK_ROW1 9
+#define RK_ROW 12
+#define RK_MEDAL 13
+#define RK_HEAD 16
+#define RK_DIM 17
+
+// panel rect on the screen; v -> screen units
+static int rk_w(void)
+{
+	int sw = RK_SW, sh = RK_SH, w = sw * 94 / 100, h = w * RK_ART_H / RK_ART_W;
+	if (h > sh * 94 / 100)
+		w = sh * 94 / 100 * RK_ART_W / RK_ART_H;
+	return w;
+}
+#define RK_P(v) ((v) * w / RK_ART_W)
+#define RK_X(v) (x0 + RK_P(v))
+#define RK_Y(v) (y0 + RK_P(v))
+#define RK_GEOM int w = rk_w(), x0 = (RK_SW - w) / 2, y0 = (RK_SH - w * RK_ART_H / RK_ART_W) / 2
+#define RK_TAB_Y(i) (250 + 124 * (i))
+#define RK_ROW_Y0 304
+#define RK_ROW_H 112
+#define RK_LIST_TOP 300
+#define RK_LIST_BOT 884
+
+static void rk_str_free(unsigned int* h)
+{
+	if (*h)
+		il2cpp_gchandle_free(*h);
+	*h = 0;
+}
+static void* rk_str(unsigned int h) { return h ? il2cpp_gchandle_get_target(h) : 0; }
+
+static void rk_popclose(void)
+{
+	rk_state* s = RK;
+	int i;
+	for (i = 0; i < RK_LINES; i++)
+		rk_str_free(&s->line[i]);
+	s->pop = 0;
+	s->nlines = 0;
+}
+
+// opens the detail box of row i: its text is cut at each newline into separate strings
+static void rk_popopen(int i)
+{
+	rk_state* s = RK;
+	unsigned short* c;
+	int len, a = 0, b;
+	void* d = rk_str(s->row[i].detail);
+	rk_popclose();
+	if (!d || (len = RK_AT(int, d, 0x10)) <= 0)
+		return;
+	c = (unsigned short*)((char*)d + 0x14);
+	for (b = 0; b <= len && s->nlines < RK_LINES; b++)
+		if (b == len || c[b] == '\n')
+		{
+			s->line[s->nlines++] = il2cpp_gchandle_new(rk_utf16(c + a, b - a), 0);
+			a = b + 1;
+		}
+	s->pop = i + 1;
+}
+
+static void rk_clear(void)
+{
+	rk_state* s = RK;
+	int i;
+	for (i = 0; i < RK_MAX; i++)
+	{
+		rk_str_free(&s->row[i].name);
+		rk_str_free(&s->row[i].value);
+		rk_str_free(&s->row[i].detail);
+	}
+	rk_str_free(&s->title);
+	rk_popclose();
+	s->n = 0;
+	s->got = -1;
+}
+
+static void rk_ask(int tab)
+{
+	rk_state* s = RK;
+	if (tab != s->tab || s->got != tab)
+		s->scroll = 0;
+	s->tab = tab;
+	s->asked = r4_millis();
+	rk_popclose();
+#ifndef RK_FAKE
+	r4_pet(RK_ASK + tab);
+#endif
+}
+
+R4_FN void rank_open(void)
+{
+	rk_state* s = RK;
+	if (!s->init)               // the page starts as zeros: got 0 would look like an empty tab 0
+	{
+		s->init = 1;
+		s->got = -1;
+		s->tab = 0;
+	}
+	s->open = 1;
+	s->down = 0;
+	rk_ask(s->tab >= 0 && s->tab < RK_TABS ? s->tab : 0);
+}
+
+// message 114 (see top). Returns 1 when used.
+R4_FN int rank_msg(char* msg)
+{
+	rk_state* s = RK;
+	void* r;
+	int tab, n, i;
+	if (!msg || RK_AT(short, msg, 0x10) != RK_CMD || !(r = RK_AT(void*, msg, 0x18)))
+		return 0;
+	tab = vo_rbyte(r);
+	rk_clear();
+	s->title = il2cpp_gchandle_new(vo_rutf(r), 0);
+	n = vo_rbyte(r) & 0xff;
+	if (n > RK_MAX) n = RK_MAX;
+	for (i = 0; i < n; i++)
+	{
+		rk_row* w = &s->row[i];
+		w->rank = vo_rint(r);
+		w->name = il2cpp_gchandle_new(vo_rutf(r), 0);
+		w->value = il2cpp_gchandle_new(vo_rutf(r), 0);
+		w->icon = vo_rshort(r);
+		w->detail = il2cpp_gchandle_new(vo_rutf(r), 0);
+	}
+	s->n = n;
+	s->got = tab;
+	return 1;
+}
+
+#define RK_FONT (*(void**)(R4_SF(fi) + 0x60))
+typedef struct { float r, g, b, a; } rk_color;
+static const rk_color rk_gold = { 1.0f, 0.85f, 0.35f, 1.0f }, rk_white = { 1.0f, 1.0f, 1.0f, 1.0f }, rk_dark = { 0.12f, 0.06f, 0.0f, 1.0f };
+static void rk_text(void* g, void* str, int x, int cy, int align, const rk_color* c)
+{
+	void* f = RK_FONT;
+	if (f && str)
+		rk_draw(f, g, str, x, cy - rk_fonth(f) / 2, align, *c, rk_dark);
+}
+static void rk_ctext(void* g, const char* s, int x, int cy, int align, const rk_color* c) { rk_text(g, r4_str(s), x, cy, align, c); }
+
+static int rk_maxscroll(void)
+{
+	int m = RK_ROW_Y0 + RK->n * RK_ROW_H - RK_LIST_BOT + 6;
+	return m > 0 ? m : 0;
+}
+
+static void rk_pic_at(void* g, int k, int x, int y, int w, int h)
+{
+	void* p = rk_pic(k);
+	if (p)
+		bxh_stretch(g, p, x, y, w, h);
+}
+
+static void rk_paint(void* g)
+{
+	rk_state* s = RK;
+	int i, sw = RK_SW, sh = RK_SH, lt, lb;
+	void* f = RK_FONT;
+	RK_GEOM;
+	if (!s->open)
+		return;
+#ifndef RK_FAKE
+	if (!r4_me())
+	{
+		s->open = 0;
+		return;
+	}
+#endif
+	r4_move(g, -R4_TX(g), -R4_TY(g));
+	r4_clip(g, sw, sh);
+	rk_pic_at(g, RK_DIM, 0, 0, sw, sh);
+	rk_pic_at(g, RK_FRAME, x0, y0, w, w * RK_ART_H / RK_ART_W);
+	rk_pic_at(g, RK_CLOSE, RK_X(1500), RK_Y(94), RK_P(96), RK_P(96));
+	for (i = 0; i < RK_TABS; i++)
+	{
+		int y = RK_TAB_Y(i), cy = RK_Y(y + 56), fh = f ? rk_fonth(f) : 10;
+		const rk_color* c = i == s->tab ? &rk_white : &rk_gold;
+		rk_pic_at(g, i == s->tab ? RK_BTN_ON : RK_BTN, RK_X(97), RK_Y(y), RK_P(464), RK_P(112));
+		rk_pic_at(g, RK_ICON + i, RK_X(112), RK_Y(y + 8), RK_P(96), RK_P(96));
+		if (rk_label(i, 1))
+		{
+			rk_ctext(g, rk_label(i, 0), RK_X(380), cy - fh / 2, 2, c);
+			rk_ctext(g, rk_label(i, 1), RK_X(380), cy + fh / 2, 2, c);
+		}
+		else
+			rk_ctext(g, rk_label(i, 0), RK_X(380), cy, 2, c);
+	}
+	rk_pic_at(g, RK_HEAD, RK_X(597), RK_Y(232), RK_P(980), RK_P(60));
+	rk_ctext(g, "H\xe1\xba\xa0NG", RK_X(662), RK_Y(262), 2, &rk_gold);
+	rk_ctext(g, "CHI\xe1\xba\xbEN BINH", RK_X(985), RK_Y(262), 2, &rk_gold);
+	if (s->got == s->tab && s->title)
+		rk_text(g, rk_str(s->title), RK_X(1390), RK_Y(262), 2, &rk_gold);
+	lt = RK_Y(RK_LIST_TOP); lb = RK_Y(RK_LIST_BOT);
+	if (s->got != s->tab || s->n == 0)
+	{
+		const char* m = s->got != s->tab ? "\xc4\x90" "ang t\xe1\xba\xa3i..." : "Ch\xc6\xb0" "a c\xc3\xb3 ai tr\xc3\xaan b\xe1\xba\xa3ng n\xc3\xa0y.";
+		if (s->got != s->tab && r4_millis() - s->asked > 4000)
+			m = "M\xc3\xa1y ch\xe1\xbb\xa7 ch\xc6\xb0" "a tr\xe1\xba\xa3 l\xe1\xbb\x9di. B\xe1\xba\xa5m l\xe1\xba\xa1i v\xc3\xa0o m\xe1\xbb\xa5" "c b\xc3\xaan tr\xc3\xa1i.";
+		rk_ctext(g, m, RK_X(1087), (lt + lb) / 2, 2, &rk_white);
+		return;
+	}
+	r4_cliprect(g, RK_X(590), lt, RK_P(995), lb - lt);
+	for (i = 0; i < s->n; i++)
+	{
+		rk_row* r = &s->row[i];
+		int y = RK_ROW_Y0 + i * RK_ROW_H - s->scroll, ry = RK_Y(y), cy = RK_Y(y + 52), top3 = r->rank >= 1 && r->rank <= 3;
+		void* name;
+		if (ry < lt - 1 || RK_Y(y + 104) > lb + 1)      // pictures are not clipped by the game: only whole rows
+			continue;
+		rk_pic_at(g, top3 ? RK_ROW1 + r->rank - 1 : RK_ROW, RK_X(597), ry, RK_P(980), RK_P(104));
+		if (top3)
+			rk_pic_at(g, RK_MEDAL + r->rank - 1, RK_X(614), RK_Y(y + 4), RK_P(96), RK_P(96));
+		else
+		{
+			char n[8]; int v = r->rank, k = 0, j;
+			char t[8];
+			if (v < 0) v = 0;
+			do { t[k++] = (char)('0' + v % 10); v /= 10; } while (v && k < 7);
+			for (j = 0; j < k; j++) n[j] = t[k - 1 - j];
+			n[k] = 0;
+			rk_ctext(g, n, RK_X(662), cy, 2, &rk_white);
+		}
+		if (r->icon >= 0)
+			r4_icon(g, r->icon, RK_X(790), cy);
+		name = rk_str(r->name);
+		rk_text(g, name, RK_X(860), cy, 0, top3 ? &rk_gold : &rk_white);
+		rk_text(g, rk_str(r->value), RK_X(1548), cy, 1, top3 ? &rk_gold : &rk_white);
+	}
+	r4_clip(g, sw, sh);
+	if (rk_maxscroll() > 0)        // scroll bar at the right edge of the list
+	{
+		int hh = lb - lt, bh = hh * (RK_LIST_BOT - RK_LIST_TOP) / (RK_LIST_BOT - RK_LIST_TOP + rk_maxscroll());
+		int by = lt + (hh - bh) * s->scroll / rk_maxscroll();
+		r4_color(g, 0x6a5020);
+		r4_fill(g, RK_X(1574), lt, RK_P(6) > 1 ? RK_P(6) : 2, hh);
+		r4_color(g, 0xffd860);
+		r4_fill(g, RK_X(1574), by, RK_P(6) > 1 ? RK_P(6) : 2, bh);
+	}
+	if (s->pop && s->nlines)       // detail box of a tapped row, over the list
+	{
+		int fh = f ? rk_fonth(f) : 10, lh = fh + fh / 3, bw = RK_P(820), bh = lh * s->nlines + fh * 2;
+		int bx = RK_X(1087) - bw / 2, by = (lt + lb) / 2 - bh / 2, y;
+		r4_color(g, 0xd8a840);
+		r4_fill(g, bx - 2, by - 2, bw + 4, bh + 4);
+		r4_color(g, 0x0e1c38);
+		r4_fill(g, bx, by, bw, bh);
+		y = by + fh + lh / 2;
+		for (i = 0; i < s->nlines; i++, y += lh)
+		{
+			if (i < 2)
+				rk_text(g, rk_str(s->line[i]), bx + bw / 2, y - fh / 2, 2, &rk_gold);
+			else
+				rk_text(g, rk_str(s->line[i]), bx + fh, y - fh / 2, 0, &rk_white);
+		}
+	}
+}
+
+static int rk_in(int px, int py, int x, int y, int w, int h) { return px >= x && px < x + w && py >= y && py < y + h; }
+
+// a short tap at (px, py)
+static void rk_tap(int px, int py)
+{
+	rk_state* s = RK;
+	int i;
+	RK_GEOM;
+	if (s->pop)                  // any tap closes the detail box
+	{
+		rk_popclose();
+		return;
+	}
+	if (rk_in(px, py, RK_X(1490), RK_Y(84), RK_P(116), RK_P(116)))
+	{
+		s->open = 0;
+		return;
+	}
+	if (s->got == s->tab && w > 0 && rk_in(px, py, RK_X(597), RK_Y(RK_LIST_TOP), RK_P(980), RK_P(RK_LIST_BOT - RK_LIST_TOP)))
+	{
+		int sy = (py - y0) * RK_ART_W / w + s->scroll - RK_ROW_Y0, y;
+		i = sy >= 0 ? sy / RK_ROW_H : -1;
+		y = RK_ROW_Y0 + i * RK_ROW_H - s->scroll;
+		if (i >= 0 && i < s->n && sy % RK_ROW_H < 104 && y >= RK_LIST_TOP - 1 && y + 104 <= RK_LIST_BOT + 1 && s->row[i].detail)
+			rk_popopen(i);
+		return;
+	}
+	for (i = 0; i < RK_TABS; i++)
+		if (rk_in(px, py, RK_X(97), RK_Y(RK_TAB_Y(i)), RK_P(464), RK_P(112)))
+		{
+			rk_ask(i);
+			return;
+		}
+	if (!rk_in(px, py, x0, y0, w, w * RK_ART_H / RK_ART_W))
+		s->open = 0;             // tap outside the panel closes it
+}
+
+// runs before the game's own update while the panel is open: the panel takes the pointer, the game gets nothing
+static void rk_input(void)
+{
+	rk_state* s = RK;
+	char* dk = R4_SF(dk);
+	int px = RK_AT(int, dk, 0x4c), py = RK_AT(int, dk, 0x50);
+	RK_GEOM;
+	if (dk[0x49])                // pressed
+	{
+		s->down = 1; s->downx = px; s->downy = py; s->downscroll = s->scroll; s->moved = 0;
+	}
+	else if (s->down && dk[0x48] && w > 0)    // held / dragged: scroll the list
+	{
+		int dy = py - s->downy, dx = px - s->downx, m = rk_maxscroll();
+		if (dy > 4 || dy < -4 || dx > 4 || dx < -4)
+			s->moved = 1;
+		if (s->moved && rk_in(s->downx, s->downy, RK_X(590), RK_Y(RK_LIST_TOP), RK_P(995), RK_P(RK_LIST_BOT - RK_LIST_TOP)))
+		{
+			s->scroll = s->downscroll - dy * RK_ART_W / w;
+			if (s->scroll > m) s->scroll = m;
+			if (s->scroll < 0) s->scroll = 0;
+		}
+	}
+	if (dk[0x4a])                // released
+	{
+		if (s->down && !s->moved)
+			rk_tap(px, py);
+		s->down = 0;
+	}
+	bxh_clearkeys();
+}
+
+#ifdef RK_FAKE
+// test build: the panel opens by itself on any screen with made-up rows (no server needed)
+static void rk_fakefill(int tab)
+{
+	rk_state* s = RK;
+	int i;
+	rk_clear();
+	s->title = il2cpp_gchandle_new(r4_str(tab == 0 ? "S\xe1\xbb\xa8" "C M\xe1\xba\xa0NH" : tab == 1 ? "NHI\xe1\xbb\x86M V\xe1\xbb\xa4" : tab == 2 ? "BOSS \xc4\x90\xc3\x83 H\xe1\xba\xa0" : tab == 3 ? "TH\xe1\xbb\x8eI V\xc3\x80NG" : "\xc4\x90I\xe1\xbb\x82M"), 0);
+	s->n = tab == 4 ? 0 : 12 + tab;
+	for (i = 0; i < s->n; i++)
+	{
+		char v[24] = "98.500.000.000";
+		v[1] = (char)('9' - i % 10);
+		s->row[i].rank = i + 1;
+		if (tab < 2)
+			s->row[i].detail = il2cpp_gchandle_new(r4_str(tab == 0
+				? "Top 1\nT\xc3\xaan: SONGOKU\nS\xe1\xbb\xa9" "c m\xe1\xba\xa1nh s\xc6\xb0 ph\xe1\xbb\xa5: 60.000.000.000\nS\xe1\xbb\xa9" "c m\xe1\xba\xa1nh \xc4\x91\xe1\xbb\x87 t\xe1\xbb\xad: 38.500.000.000\nLo\xe1\xba\xa1i \xc4\x91\xe1\xbb\x87 t\xe1\xbb\xad: Mab\xc6\xb0\n\xc4\x90\xe1\xba\xa1t m\xe1\xbb\x91" "c l\xc3\xba" "c: 15/12/2026 01:23:45"
+				: "Top 2\nT\xc3\xaan: VEGETA\nNhi\xe1\xbb\x87m v\xe1\xbb\xa5: 25 - 3 - 120\nT\xc3\xacm \xc4\x91\xe1\xba\xadu th\xe1\xba\xa7n\n\xc4\x90\xe1\xba\xa1t m\xe1\xbb\x91" "c l\xc3\xba" "c: 14/12/2026 22:10:05"), 0);
+		s->row[i].icon = -1;
+		s->row[i].name = il2cpp_gchandle_new(r4_str(i % 3 == 0 ? "SONGOKU" : i % 3 == 1 ? "VEGETA" : "Thi\xc3\xaan C\xe1\xbb\x95 Nh\xe1\xba\xa5t \xc4\x90\xe1\xbb\x83"), 0);
+		s->row[i].value = il2cpp_gchandle_new(r4_str(v), 0);
+	}
+	s->got = tab;
+}
+static void rk_fake(void)
+{
+	rk_state* s = RK;
+	if (!s->init)
+	{
+		s->init = 1;
+		s->tab = 0;
+		s->got = -1;
+		s->open = 1;
+		s->asked = r4_millis();
+	}
+	else if (s->got != s->tab && r4_millis() - s->asked > 700)
+		rk_fakefill(s->tab);
+	if (!s->open && r4_millis() - s->asked > 5000)
+		rank_open();
+}
+#endif
+
+// iOS: called at the end of dk.bxt (the C++ of the game is edited, no trampoline)
+R4_FN void rank_after_bxt(void* g)
+{
+	if (RK->open)
+		rk_paint(g);
+}
+#ifndef RK_NO_BXT
+extern void T_bxt(V, V, V);
+R4_FN void rank_bxt(V dk, V g, V m)
+{
+	T_bxt(dk, g, m);
+	rank_after_bxt(g);
+}
+#endif
+// before the game's input update (phones: called by the gear hook of dk.bwd)
+R4_FN void rank_pre(void)
+{
+#ifdef RK_FAKE
+	rk_fake();
+#endif
+	if (RK->open)
+		rk_input();
+}
+#ifndef RK_NO_BWD
+extern void T_bwd(V, V);
+R4_FN void rank_bwd(V dk, V m)
+{
+	rank_pre();
+	T_bwd(dk, m);
+}
+#endif
+
+#undef il2cpp_gchandle_new
 // v43: "Xep hang" trophy to the right of the gift box (Tan Thu). Shared by PC, Android and iOS.
 // Picture /body/24483 (new resource), kept in fu.pxr (static +0x358, never read by the game) so it stays alive.
 // Tap -> message -108 byte 106, the server opens the ranking menu (dragon.t.RankBoard).
 // The game logo / gear (fu.cvr) moves right by the trophy width + gap.
 #define BXH_GAP 4
+#ifndef BXH_OPEN
+#define BXH_OPEN() r4_pet(106)       // phones: the server's text menu (PC: graphic panel, rank.inc)
+#endif
 #define BXH_SLOT ((void**)(R4_SF(fu) + 0x358))
 #define bxh_last (*(void**)((char*)R4_CLONE_DATA + 0xF40))                 // only compared
 #define bxh_retry (*(long long*)((char*)R4_CLONE_DATA + 0xF48))
@@ -3490,7 +3993,7 @@ R4_FN unsigned char bxh_cwa(const void* m)
 R4_FN void bxh_cxh(void* fu, const void* m)
 {
 	if (bxh_hit())
-		r4_pet(106);
+		BXH_OPEN();
 	else
 		bxh_orig_cxh(fu);
 }
@@ -3573,7 +4076,7 @@ R4_FN unsigned char bxh_cwc(const void* m)
 	if (dk[0x49])
 	{
 		bxh_clearkeys();
-		r4_pet(106);
+		BXH_OPEN();
 	}
 	else if (dk[0x4a])
 		bxh_clearkeys();
