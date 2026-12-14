@@ -3,13 +3,19 @@
 #include "il2cpp-api.h"
 #include <string.h>
 
+struct AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C;
+struct AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20;
+struct AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299;
 struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F;
 struct DirectoryInfo_tEAEEC018EB49B4A71907FFEAFE935FAA8F9C1FE2;
 struct Item_tFAF77888D49883A321EB596A7D93CB5615D37E95;
 struct Main_t6125012C4D88701077DD3C4660130C5535730E1E;
 struct Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6;
 struct Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05;
+struct Queue_1_tBB15A96A0BD226BCEDC19339C7F969E4B3A42153;
 struct Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D;
+struct SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
 struct SpineGiftPopupGuiOverlay_tA9362CB8150BA72D7655B1379A02B0DCE78F80C4;
 struct SpineGiftPopupSequence_tF8A2B22FC798B2137674074350E5DA9DF27874CE;
 struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572;
@@ -17,6 +23,7 @@ struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700;
 struct Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F;
 struct TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A;
 struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7;
+struct VoiceChat_t95455FAF7A6EFF846589AE89D53CD0B5FD86A08F;
 struct bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD;
 struct br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF;
 struct ca_t305E1BE84AA6F010B1134179942C8566882291FD;
@@ -24,12 +31,15 @@ struct dl_t0E1D0A1C79E829D5BF678F79F3355B9C1498CEB1;
 struct dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8;
 struct eg_t03C8D25E3CBB4588EFFC4E752D3A8082772A6C76;
 struct fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E;
+struct fh_tEFCBDE2001D7A4B3E9FF1B86800F9F278E81BE49;
 struct fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669;
 struct fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC;
 struct fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F;
+struct fz_t3B406F3ABAA64C5BFDF4A845A75C9BC88BAE38C3;
 struct gg_t4190AD129AB49AA6FE256CFD7A695E9D51BBD957;
 struct gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315;
 struct gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B;
+struct gq_tF6DFB41F3BFDF7195A3E79C49232184F71AB6DE3;
 struct ha_t123F82CE697135A54BDC07003C039B6D00A26877;
 struct hy_t4B2D3EB819928FBEFABF671C46351057121CEE34;
 struct if_t452E86E0ADB80CDCB7988C05BD818969FD32B72A;
@@ -41,15 +51,19 @@ IL2CPP_EXTERN_C RuntimeClass* Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C
 IL2CPP_EXTERN_C RuntimeClass* Main2_tB9B179DAFACE6D1676908E0B0FF0195406463256_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* VoiceChat_t95455FAF7A6EFF846589AE89D53CD0B5FD86A08F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* bq_tC67AEE0FA9659A891749AF5599E9E2613F8302D1_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ca_t305E1BE84AA6F010B1134179942C8566882291FD_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* du_t97DE396FE896343FDDF5B6BDD8648C8C53F84165_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* eb_t0D511E492A3A1150C37E5DEFDF419235734DEA82_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ee_t8A8549B3F412B7C709E8ED9DB9FA6A78D1CDC2B8_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* eo_tDAD39B150BE7A8666A9546717C995FD64B41B048_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* fh_tEFCBDE2001D7A4B3E9FF1B86800F9F278E81BE49_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var;
@@ -78,7 +92,13 @@ IL2CPP_EXTERN_C String_t* _stringLiteralA15C898F015A9B0BC3268E8883CD03008A56DE26
 IL2CPP_EXTERN_C String_t* _stringLiteralEEEC6BDB9F98FE3A328F6B13E78E1A6F772F88E5;
 IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisSpineGiftPopupSequence2_tA6F12ADE3A76442E04002E2964E73C73367F7BD1_m7C859250BDB5AFB1E3E35E78111A110B00EFF16F_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisSpineGiftPopupGuiOverlay2_t0FEEE89C1DF2CAC0C0DA0B85F00FF1425C148A21_m9275E4773AFFF2C6FF6CB1B6D2BDCE0166002458_RuntimeMethod_var;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Application_HasUserAuthorization_mB418451E98E7C23BA2A31DDF39BFB7253023B4F4 (int32_t ___0_mode, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* Application_RequestUserAuthorization_mADBB6AC1C7EF417C7D11D2D8F1263985547F94AA (int32_t ___0_mode, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Application_get_persistentDataPath_mC58BD3E1A20732E0A536491DBCAE6505B1624399 (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioClip_GetData_m1F6480FFDA2E354A7D8C8DE40F61AAB5AF6B4A1D (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_data, int32_t ___1_offsetSamples, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_isPlaying_mC203303F2F7146B2C056CB47B9391463FDF408FC (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DirectoryInfo_tEAEEC018EB49B4A71907FFEAFE935FAA8F9C1FE2* Directory_CreateDirectory_m16EC5CE8561A997C6635E06DC24C77590F29D94F (String_t* ___0_path, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GUIUtility_ScaleAroundPivot_mDFE2245F1E9F1F5719519D79D2BCF6C12CD052F9 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_scale, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_pivotPoint, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 GUI_get_matrix_m3CA02DED0598EE32BD9E66CA533A78EFB0A246FC (const RuntimeMethod* method);
@@ -87,18 +107,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Graphics_DrawTexture_m3A59D4F8533A5C8330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_cpa_m063D0999FD5204E7206A90B94C3356E0FE8DC804 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* ___0_a, int32_t ___1_b, int32_t ___2_c, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_cpb_m3CDD30E069AAA1BA18DEA24C2381D3D9375EAC17 (Menu_t818E8DA587A0E558DE9BC83947BABC9A6FDD0C05* __this, gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* ___0_a, int32_t ___1_b, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Microphone_End_mB368877FCC9EA1522914006671E637848A0F7CC6 (String_t* ___0_deviceName, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Microphone_GetPosition_m13F4C8EBE8536893D9AD8388B0E5B46D62E6A459 (String_t* ___0_deviceName, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* Microphone_Start_mDA38C5376D122F27D9DEFD2AE811BAE460F2242E (String_t* ___0_deviceName, bool ___1_loop, int32_t ___2_lengthSec, int32_t ___3_frequency, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149 (RuntimeObject* ___0_obj, bool* ___1_lockTaken, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA (RuntimeObject* ___0_obj, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Queue_1_Clear_mA97537FB9EF5D093E8FE7B6F07998561E48A5A0E_gshared (Queue_1_tBB15A96A0BD226BCEDC19339C7F969E4B3A42153* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Queue_1_Enqueue_m14504EB7E4AE1EA85E3D4D88BEBA493C1595B459_gshared (Queue_1_tBB15A96A0BD226BCEDC19339C7F969E4B3A42153* __this, float ___0_item, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_Equals_m3354EFE6393BED8DD6E18F69BEA131AAADCC622D (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Thread_Sleep_m71DE163765BF465EC4A0163F2ED4D43143094549 (int32_t ___0_millisecondsTimeout, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void Thread_Start_m2230799AA331CA9ACEF49D5500281D0C1A9F72FA (Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_realtimeSinceStartup_m73B3CB73175D79A44333D59BB70F9EDE55EC9510 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TouchScreenKeyboard_get_status_mCC466FDEC7E1913D8585ABA7F048FC198CB19504 (TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TouchScreenKeyboard_set_active_m4382D57F87E4C86B59864E86BE93A8A2A474B7C2 (TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* __this, bool ___0_value, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR fz_t3B406F3ABAA64C5BFDF4A845A75C9BC88BAE38C3* VoiceChat_dmr_mFD407A1135CCCBD334C10D0757B852B89AA71AF5 (VoiceChat_t95455FAF7A6EFF846589AE89D53CD0B5FD86A08F* __this, int32_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD* bo_bgl_m8DBDBA08C92C16CEEA2AF2F030445EA418EDEB50 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD* bo_bgm_m09009F4832FD5961A8484190EAC420FC77073CE2 (const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void br_bng_m7E702BCE082B2ED4C34C4A1E08A24F73778CB97A (br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* __this, int32_t ___0_a, RuntimeObject* ___1_b, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* br_bnk_m6CC49E7F057C5FCF90A321DCE1BEA6D37511364D (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void br_bnp_m4EEFD1DC712DD29C0D59F007334CD8B3973FF370 (br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ca__ctor_m644BA713892F26A975D65E90F5B47BD7BB9A5351 (ca_t305E1BE84AA6F010B1134179942C8566882291FD* __this, String_t* ___0_a, RuntimeObject* ___1_b, int32_t ___2_c, RuntimeObject* ___3_d, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ca__ctor_mFD1FDA65270FA309327287C7A04363F4B54BA1B0 (ca_t305E1BE84AA6F010B1134179942C8566882291FD* __this, String_t* ___0_a, RuntimeObject* ___1_b, int32_t ___2_c, RuntimeObject* ___3_d, int32_t ___4_e, int32_t ___5_f, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ca_bof_m14619BC6505F4E59988DA39D0ED44485EAFCD576 (ca_t305E1BE84AA6F010B1134179942C8566882291FD* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ca_boh_m58151D88DE57DCCAB57B27720B48807686BA491D (ca_t305E1BE84AA6F010B1134179942C8566882291FD* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bwj_mA82021C8B7F287E85564F0C2F5AE04A2C5749C19 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool dk_bxn_mB3CBFCF21BFEE030CB3DDB7948F5BE08BF8C0E0C (int32_t ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void dk_bxp_mAB81801E7CD901D44327F0A13A5466A19A06ABA5 (const RuntimeMethod* method);
@@ -111,6 +144,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t dw_cid_m4D0660FF1418AFB737BC8FD655709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void eg_addInfo_m0BE8A8961EE3CE599B32B1289210F66A2A4D84AB (eg_t03C8D25E3CBB4588EFFC4E752D3A8082772A6C76* __this, String_t* ___0_s, int32_t ___1_Type, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fa_cnm_mCAD7A815420A71EB3148A3A20F5116A557ADD717 (fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fa_cny_m039D3E2AF26D461244E3255F9A2A8480246C9AEB (fa_tB70AF1425CDA3D583CB8DA2450C04B6BE6D36B6E* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fh__ctor_mFCAAB6E5C95C71AA9469012D03E952E27866AC74 (fh_tEFCBDE2001D7A4B3E9FF1B86800F9F278E81BE49* __this, int8_t ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR gq_tF6DFB41F3BFDF7195A3E79C49232184F71AB6DE3* fh_cpl_mDABBEC0C1B67702901F81F95C6167E70466D17F1 (fh_tEFCBDE2001D7A4B3E9FF1B86800F9F278E81BE49* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fh_cpo_mEEE300C79F9ECDC0D0AD0B187C75519642B9F7F7 (fh_tEFCBDE2001D7A4B3E9FF1B86800F9F278E81BE49* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fi_cpv_m7BB69D007C84E47121109A5770ED0D7763722629 (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, String_t* ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fi_cpx_m9F8B9DFA2F3537C55424A95C38EF03528F148B12 (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, String_t* ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* ___5_f, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void fi_cpy_m957AB7A9CAE1AA9B2762E23A9A634CF88A3F9A21 (fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, String_t* ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___5_f, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___6_g, const RuntimeMethod* method);
@@ -147,11 +183,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t gn_dpu_m259DF0829B2DA75D8E3B8443791AB8
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t gn_dpy_m580762A9925B996B8AC1A10BCF9C30620542EEBE (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t gn_dqa_m4792FD73BDF0EF200B42D947FB0526C741F3CBA2 (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t gn_dqb_m7EC0CBC091F21FD781342A9AFD037C996CAC4DFC (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* gn_dqf_mB025B720B2604602F9CFA28357A967B0180F7A30 (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gn_dqj_mAA3F40787D4DF91B5079EAF17209BCFFC67253E5 (gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315* __this, SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913** ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gp__ctor_m808AC72D0DBBD0675FDDB77A2B699C465C5A71DF (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gp_dqr_m5271BF138B9AC8AA5AC9AF22713502D4E5BA5477 (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, RuntimeObject* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* gp_dqt_m872EEC1270743621BF91D8FAA9E6A830D6644C67 (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, int32_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gp_dra_m01FB5C1610A096B201ECD5AFF64DAF1B2C816AB4 (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, RuntimeObject* ___0_a, int32_t ___1_b, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t gp_size_mAB685ABE1CFBDFB722C6B2F7971FC2671DA3D9E9 (gp_t8F27DA9904E733D1FA8F662518347461C45E2E4B* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gq_drf_mC4189E75D98BFE6129630E686AA72D97702763FA (gq_tF6DFB41F3BFDF7195A3E79C49232184F71AB6DE3* __this, int8_t ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gq_drk_m6DC4B82F9835C0C7E6C176E760B3BFC89A2421B1 (gq_tF6DFB41F3BFDF7195A3E79C49232184F71AB6DE3* __this, SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gq_drl_m836F8FCD26AB8691212A48C17C8A307016ADB108 (gq_tF6DFB41F3BFDF7195A3E79C49232184F71AB6DE3* __this, int16_t ___0_a, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void gq_dro_mB25DCB5554EEC2837F4A88E418ED96C606865FD5 (gq_tF6DFB41F3BFDF7195A3E79C49232184F71AB6DE3* __this, int32_t ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dxi_m9960E91B25A1EEFE1F682F240CC28DC0A823BDBE (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, Item_tFAF77888D49883A321EB596A7D93CB5615D37E95* ___0_a, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dxr_m75ED2C5261C5F5118EC7EEF42E9D8C332245E900 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dyl_m949CAE4D5CECACAD8B5D6B411EF5D08CC9534684 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
@@ -541,15 +583,19 @@ void nro_init()
 	NRO_META(Main2_tB9B179DAFACE6D1676908E0B0FF0195406463256_il2cpp_TypeInfo_var);
 	NRO_META(Main_t6125012C4D88701077DD3C4660130C5535730E1E_il2cpp_TypeInfo_var);
 	NRO_META(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+	NRO_META(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
 	NRO_META(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
+	NRO_META(VoiceChat_t95455FAF7A6EFF846589AE89D53CD0B5FD86A08F_il2cpp_TypeInfo_var);
 	NRO_META(bo_t99E0CA8DCDDA526C1B491ECC8A6197B5871448AD_il2cpp_TypeInfo_var);
 	NRO_META(bq_tC67AEE0FA9659A891749AF5599E9E2613F8302D1_il2cpp_TypeInfo_var);
 	NRO_META(ca_t305E1BE84AA6F010B1134179942C8566882291FD_il2cpp_TypeInfo_var);
 	NRO_META(dk_tB2F382B03019D166B2ED7813CEF8BAA51A9F1079_il2cpp_TypeInfo_var);
 	NRO_META(dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var);
+	NRO_META(du_t97DE396FE896343FDDF5B6BDD8648C8C53F84165_il2cpp_TypeInfo_var);
 	NRO_META(eb_t0D511E492A3A1150C37E5DEFDF419235734DEA82_il2cpp_TypeInfo_var);
 	NRO_META(ee_t8A8549B3F412B7C709E8ED9DB9FA6A78D1CDC2B8_il2cpp_TypeInfo_var);
 	NRO_META(eo_tDAD39B150BE7A8666A9546717C995FD64B41B048_il2cpp_TypeInfo_var);
+	NRO_META(fh_tEFCBDE2001D7A4B3E9FF1B86800F9F278E81BE49_il2cpp_TypeInfo_var);
 	NRO_META(fi_t381B1A0F2C8B95BA0462BC50C53D23BF2B95E669_il2cpp_TypeInfo_var);
 	NRO_META(fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC_il2cpp_TypeInfo_var);
 	NRO_META(fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_il2cpp_TypeInfo_var);
@@ -1081,6 +1127,8 @@ bool nro_msg(void* msg)
 	if (!msg)
 		return false;
 	int16_t cmd = NRO_AT(int16_t, msg, 0x10);
+	if (voice_msg((char*)msg))          // v48: voice messages 121 / 122
+		return true;
 	clone_msg(NULL, (char*)msg);
 	if (cmd != 109 && cmd != 110)
 		return false;
@@ -2604,6 +2652,765 @@ R4_FN void clone_input(void)
 #define bxh_orig_cwc() fu_cwc_m67E6239D58C67F0735D8AAF5CD20403386AE98DD(NULL)
 #define bxh_clearkeys() dk_byz_m7E8C461FF2576604A904CEFF3DAE82D282DE40E5(NULL)
 #define BXH_GEAR_W() (NRO_AT(void*, nro_sf(dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var), 0x2d0) ? dw_cic_m019258412DA20E0F0B607F5544A9FD1A6BDC6E7D((dw_t3F2BCA1030C6448815B5E655E9D98B2676977EE8*)NRO_AT(void*, nro_sf(dn_t4F49FEC22C7DDB246BC769D9900F2F20945CA63D_il2cpp_TypeInfo_var), 0x2d0), NULL) + 4 : 0)
+
+// ---------------- v48: voice messages (reg4\voice.inc), same as the APK ----------------
+// Recording: Unity Microphone at 8 kHz (clip kept by a GC handle). Playback: the game's own unused VoiceChat player
+// (VoiceChat.dmr(id) -> fz: +0x10 Queue<float> read by a streamed AudioClip at 8 kHz, +0x18 AudioSource, +0x20 last use).
+#define VO_ENABLED 1
+static int bxh_spkx(void);
+static void* vo_msg_new(int cmd) { fh_tEFCBDE2001D7A4B3E9FF1B86800F9F278E81BE49* m = (fh_tEFCBDE2001D7A4B3E9FF1B86800F9F278E81BE49*)il2cpp_codegen_object_new(fh_tEFCBDE2001D7A4B3E9FF1B86800F9F278E81BE49_il2cpp_TypeInfo_var); fh__ctor_mFCAAB6E5C95C71AA9469012D03E952E27866AC74(m, (int8_t)cmd, NULL); return m; }
+#define vo_writer(m) ((void*)fh_cpl_mDABBEC0C1B67702901F81F95C6167E70466D17F1((fh_tEFCBDE2001D7A4B3E9FF1B86800F9F278E81BE49*)(m), NULL))
+#define vo_wbyte(w, b) gq_drf_mC4189E75D98BFE6129630E686AA72D97702763FA((gq_tF6DFB41F3BFDF7195A3E79C49232184F71AB6DE3*)(w), (int8_t)(b), NULL)
+#define vo_wshort(w, s) gq_drl_m836F8FCD26AB8691212A48C17C8A307016ADB108((gq_tF6DFB41F3BFDF7195A3E79C49232184F71AB6DE3*)(w), (int16_t)(s), NULL)
+#define vo_wint(w, i) gq_dro_mB25DCB5554EEC2837F4A88E418ED96C606865FD5((gq_tF6DFB41F3BFDF7195A3E79C49232184F71AB6DE3*)(w), (int32_t)(i), NULL)
+#define vo_warray(w, a) gq_drk_m6DC4B82F9835C0C7E6C176E760B3BFC89A2421B1((gq_tF6DFB41F3BFDF7195A3E79C49232184F71AB6DE3*)(w), (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(a), NULL)
+#define vo_newbytes(tmpl, n) ((tmpl) ? (void*)SZArrayNew(((RuntimeObject*)(tmpl))->klass, (uint32_t)(n)) : (void*)0)
+#define vo_rbyte(r) gn_dpu_m259DF0829B2DA75D8E3B8443791AB80B12C65A23((gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315*)(r), NULL)
+#define vo_rshort(r) gn_dpy_m580762A9925B996B8AC1A10BCF9C30620542EEBE((gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315*)(r), NULL)
+#define vo_rint(r) gn_dqa_m4792FD73BDF0EF200B42D947FB0526C741F3CBA2((gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315*)(r), NULL)
+#define vo_rutf(r) ((void*)gn_dqf_mB025B720B2604602F9CFA28357A967B0180F7A30((gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315*)(r), NULL))
+static void vo_rfully(void* r, void* arr) { SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* a = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)arr; gn_dqj_mAA3F40787D4DF91B5079EAF17209BCFFC67253E5((gn_t5F6BA2F161EA20A56F512A7D6ED8085EDC651315*)r, &a, NULL); }
+// hy.sou.cle(m): interface eo, slot 3 (like the game's own senders)
+static void vo_send(void* m)
+{
+	void* hy = (void*)hy_eoc_m65B3E87AD358F770DB5E144D9DF965C1BA6FF317(NULL);
+	RuntimeObject* s = hy ? NRO_AT(RuntimeObject*, hy, 0x10) : NULL;
+	if (s)
+	{
+		const VirtualInvokeData& d = il2cpp_codegen_get_interface_invoke_data(3, s, eo_tDAD39B150BE7A8666A9546717C995FD64B41B048_il2cpp_TypeInfo_var);
+		((void (*)(void*, void*, const RuntimeMethod*))d.methodPtr)(s, m, d.method);
+	}
+	fh_cpo_mEEE300C79F9ECDC0D0AD0B187C75519642B9F7F7((fh_tEFCBDE2001D7A4B3E9FF1B86800F9F278E81BE49*)m, NULL);
+}
+// br.bnn first copies the keyboard text into the text field (that would replace the voice line), so the line goes
+// straight to the chat box listener br.mho (interface du, slot 0: text, br.mic) like br.bnn does.
+static void vo_brsend(void* br)
+{
+	RuntimeObject* l = NRO_AT(RuntimeObject*, br, 0x20);
+	void* tf = NRO_AT(void*, br, 0x10);
+	if (!l || !tf)
+		return;
+	NRO_AT(uint8_t, tf, 0x25) = 0;
+	const VirtualInvokeData& d = il2cpp_codegen_get_interface_invoke_data(0, l, du_t97DE396FE896343FDDF5B6BDD8648C8C53F84165_il2cpp_TypeInfo_var);
+	((void (*)(void*, String_t*, String_t*, const RuntimeMethod*))d.methodPtr)(l, NRO_AT(String_t*, tf, 0x28), NRO_AT(String_t*, br, 0x78), d.method);
+}
+#define vo_brpaint_orig(br, g) br_bnp_m4EEFD1DC712DD29C0D59F007334CD8B3973FF370((br_tE436A58C9CF8491AB5D3C819276F9BEBFCDA28AF*)(br), NRO_G, NULL)
+static void* vo_newkey(void* text, void* listener, int id, int x, int y) { ca_t305E1BE84AA6F010B1134179942C8566882291FD* c = (ca_t305E1BE84AA6F010B1134179942C8566882291FD*)il2cpp_codegen_object_new(ca_t305E1BE84AA6F010B1134179942C8566882291FD_il2cpp_TypeInfo_var); ca__ctor_mFD1FDA65270FA309327287C7A04363F4B54BA1B0(c, (String_t*)text, (RuntimeObject*)listener, id, NULL, x, y, NULL); return c; }
+#define vo_keypaint(k, g) ca_bof_m14619BC6505F4E59988DA39D0ED44485EAFCD576((ca_t305E1BE84AA6F010B1134179942C8566882291FD*)(k), NRO_G, NULL)
+#define vo_keyhit(k) ca_boh_m58151D88DE57DCCAB57B27720B48807686BA491D((ca_t305E1BE84AA6F010B1134179942C8566882291FD*)(k), NULL)
+// PC-only tap paths (not hooked here); the message popup scan is called at the start of bq.bnb
+#define vo_egl_orig(h) ((void)(h))
+#define vo_dxp_orig(h, i, b, c) ((void)(h), (void)(b), (void)(c))
+#define vo_bzz_orig(d, i) ((void)(d))
+#define vo_caa_orig(d, i) ((void)(d))
+#define vo_bgt_orig(me, i) ((void)(me), (void*)0)
+#define vo_ego_orig(h) ((void)(h))
+#define vo_bnb_orig(b, g) ((void)(b), (void)(g))
+#define vo_menu(vec) r4_menu(NRO_AT(void*, R4_SF(dk), 0xd0), vec, bxh_spkx(), bxh_cvo() + 30)
+#define VO_MIC_ERR "Không mở được micro. Hãy cho phép game dùng micro trong Cài đặt của máy."
+#define VO_KEY_FIRST 1
+// the iPhone keyboard covers the lower half of the screen: the key sits high, right of the middle
+#define VO_KEY_Y(by) 44
+#define VO_BOX(br, bx, by, bw) do { void* tf_ = NRO_AT(void*, br, 0x10); \
+	bx = tf_ ? NRO_AT(int32_t, tf_, 0x14) : 0; by = tf_ ? NRO_AT(int32_t, tf_, 0x18) - 5 : 0; \
+	bw = tf_ ? NRO_AT(int32_t, tf_, 0x1c) : NRO_AT(int32_t, R4_SF(dk), 0x98); } while (0)
+// v47: voice messages (tin nhan thoai). Shared by PC, Android and iOS; the platform gives vo_rec_*, vo_play, vo_mem.
+// Send: centre soft key of the chat box (br.mht) "Ghi am" -> record (max 10 s) -> "Gui" -> IMA ADPCM 8 kHz is uploaded
+//       with message -121 sub 0, then the chat box sends the line "\x01V<n>" through its own listener, so the server knows
+//       the channel (zone 44 / world -71 / clan -51 / private -72) and replaces the line with "Tin nhan thoai N giay, ma ID".
+// Hear: server message 121 (id, channel, ms, name) is kept in a list; the speaker button (right of the trophy) opens a menu;
+//       a choice asks -121 sub 1 id, message 122 (id, ms, len, data) is decoded and played.
+#define VO_CMD 8090
+#define VO_ITEM0 8100
+#define VO_N 8
+#define VO_RATE 8000
+#define VO_MAXMS 10000
+typedef struct { int id; short ms; char ch; char heard; char name[28]; } vo_item;
+typedef struct {
+	int rec;                    // 1 = recording
+	int sec;                    // last second shown on the key
+	long long start;
+	int seq;
+	int unheard;
+	int n;
+	vo_item it[VO_N];
+	void* plat[8];              // platform handles
+	unsigned char* mem;         // platform memory, see VO_* offsets
+	void* br;                   // chat box being recorded for
+} vo_state;
+#define VO ((vo_state*)((char*)R4_CLONE_DATA + 0xA00))
+#define VO_PCM_REC 0            // short[VO_RATE * 11]
+#define VO_PCM_PLAY 0x30000     // short[VO_RATE * 11]
+#define VO_ADPCM 0x60000        // 64 KB
+#define VO_MEMSIZE 0x70000
+#define VO_AT(t, p, o) (*(t*)((char*)(p) + (o)))
+#define VO_KEY (*(void**)(R4_SF(fu) + 0x368))
+#ifndef VO_KEY_Y
+#define VO_KEY_Y(by) ((by) + 4)          // PC: inside the chat box, top right
+#endif
+#ifndef VO_BOX                           // PC: the chat box rectangle of br.bnp
+#define VO_BOX(br, bx, by, bw) (bx = VO_AT(int, br, 0x50), by = VO_AT(int, br, 0x54) - VO_AT(int, br, 0x70), bw = VO_AT(int, br, 0x58))
+#endif
+#ifndef VO_MIC_ERR
+#define VO_MIC_ERR "Kh\xc3\xb4ng m\xe1\xbb\x9f \xc4\x91\xc6\xb0\xe1\xbb\xa3" "c micro. H\xc3\xa3y ki\xe1\xbb\x83m tra micro c\xe1\xbb\xa7" "a m\xc3\xa1y."
+#endif
+// platform (defined after this file)
+static unsigned char* vo_memory(void);
+static int vo_rec_start(void);
+static void vo_rec_poll(void);
+static int vo_rec_stop(short** pcm);
+static int vo_play(const short* pcm, int n);
+
+// ---------------- IMA ADPCM ----------------
+static const short vo_step[89] = { 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 19, 21, 23, 25, 28, 31, 34, 37, 41, 45, 50, 55, 60, 66, 73, 80, 88, 97, 107,
+	118, 130, 143, 157, 173, 190, 209, 230, 253, 279, 307, 337, 371, 408, 449, 494, 544, 598, 658, 724, 796, 876, 963, 1060, 1166, 1282, 1411,
+	1552, 1707, 1878, 2066, 2272, 2499, 2749, 3024, 3327, 3660, 4026, 4428, 4871, 5358, 5894, 6484, 7132, 7845, 8630, 9493, 10442, 11487, 12635,
+	13899, 15289, 16818, 18500, 20350, 22385, 24623, 27086, 29794, 32767 };
+static const signed char vo_idx[16] = { -1, -1, -1, -1, 2, 4, 6, 8, -1, -1, -1, -1, 2, 4, 6, 8 };
+static int vo_nib(int code, int* pred, int* index)
+{
+	int step = vo_step[*index], diff = step >> 3;
+	if (code & 4) diff += step;
+	if (code & 2) diff += step >> 1;
+	if (code & 1) diff += step >> 2;
+	*pred += (code & 8) ? -diff : diff;
+	if (*pred > 32767) *pred = 32767;
+	if (*pred < -32768) *pred = -32768;
+	*index += vo_idx[code];
+	if (*index < 0) *index = 0;
+	if (*index > 88) *index = 88;
+	return *pred;
+}
+// out: 3 byte header (first sample, index) + n/2 bytes; returns the size
+static int vo_encode(const short* in, int n, unsigned char* out)
+{
+	int pred = in[0], index = 0, i, o = 3;
+	out[0] = pred & 255; out[1] = (pred >> 8) & 255; out[2] = 0;
+	for (i = 0; i < n; i++)
+	{
+		int step = vo_step[index], diff = in[i] - pred, code = 0, p;
+		if (diff < 0) { code = 8; diff = -diff; }
+		if (diff >= step) { code |= 4; diff -= step; }
+		if (diff >= step >> 1) { code |= 2; diff -= step >> 1; }
+		if (diff >= step >> 2) code |= 1;
+		p = pred; vo_nib(code, &pred, &index); (void)p;
+		if (i & 1) out[o++] |= (unsigned char)(code << 4);
+		else out[o] = (unsigned char)code;
+	}
+	if (n & 1) o++;
+	return o;
+}
+static int vo_decode(const unsigned char* in, int len, short* out, int max)
+{
+	int pred, index, i, n = 0;
+	if (len < 3) return 0;
+	pred = (short)(in[0] | (in[1] << 8)); index = in[2] > 88 ? 88 : in[2];
+	for (i = 3; i < len && n + 2 <= max; i++)
+	{
+		out[n++] = (short)vo_nib(in[i] & 15, &pred, &index);
+		out[n++] = (short)vo_nib(in[i] >> 4, &pred, &index);
+	}
+	return n;
+}
+
+// ---------------- messages ----------------
+static void vo_upload(const unsigned char* data, int len, int ms)
+{
+	void* m = vo_msg_new(-123);
+	void* w; void* arr; int i;
+	if (!m) return;
+	w = vo_writer(m);
+	arr = vo_newbytes(VO_AT(void*, w, 0x10), len);     // gq.rjo is an sbyte[]: same type
+	if (!arr) return;
+	for (i = 0; i < len; i++) VO_AT(unsigned char, arr, 0x20 + i) = data[i];
+	vo_wbyte(w, 0); vo_wshort(w, ms); vo_wint(w, len); vo_warray(w, arr);
+	vo_send(m);
+}
+static void vo_ask(int id)
+{
+	void* m;
+	void* w;
+	long long now = r4_millis();
+	if (id == (int)(long long)VO->plat[2] && now - (long long)VO->plat[3] < 1000)
+		return;                                   // same voice asked a moment ago
+	VO->plat[2] = (void*)(long long)id;
+	VO->plat[3] = (void*)now;
+	m = vo_msg_new(-123);
+	if (!m) return;
+	w = vo_writer(m);
+	vo_wbyte(w, 1); vo_wint(w, id);
+	vo_send(m);
+}
+
+// managed string -> short UTF-8 (names only)
+static void vo_name(void* s, char* out, int max)
+{
+	int n = s ? VO_AT(int, s, 0x10) : 0, i, o = 0;
+	for (i = 0; i < n; i++)
+	{
+		unsigned c = VO_AT(unsigned short, s, 0x14 + 2 * i);
+		if (c < 0x80) { if (o + 1 >= max) break; out[o++] = (char)c; }
+		else if (c < 0x800) { if (o + 2 >= max) break; out[o++] = (char)(0xC0 | (c >> 6)); out[o++] = (char)(0x80 | (c & 63)); }
+		else { if (o + 3 >= max) break; out[o++] = (char)(0xE0 | (c >> 12)); out[o++] = (char)(0x80 | ((c >> 6) & 63)); out[o++] = (char)(0x80 | (c & 63)); }
+	}
+	out[o] = 0;
+}
+
+// server messages: 1 = handled
+R4_FN int voice_msg(char* msg)
+{
+	short cmd = msg ? VO_AT(short, msg, 0x10) : 0;
+	void* r = msg ? VO_AT(void*, msg, 0x18) : 0;
+	vo_state* v = VO;
+	if (!r || (cmd != 121 && cmd != 122))
+		return 0;
+#ifdef R4_TEST
+	((int*)((char*)R4_CLONE_DATA + 0xF00))[6] += cmd == 121 ? 100 : 10000;
+#endif
+	if (cmd == 121)
+	{
+		int i, id = vo_rint(r), ch = vo_rbyte(r), ms = vo_rshort(r) & 0xFFFF;
+		void* name = vo_rutf(r);
+		if (ch != 0)
+			return 1;          // world / clan / private: the chat line itself has the play button "<Nghe N>"
+		if (v->n < VO_N) v->n++;
+		for (i = v->n - 1; i > 0; i--) v->it[i] = v->it[i - 1];
+		v->it[0].id = id; v->it[0].ms = (short)ms; v->it[0].ch = (char)ch; v->it[0].heard = 0;
+		vo_name(name, v->it[0].name, sizeof v->it[0].name);
+		v->unheard++;
+		return 1;
+	}
+	{
+		int id = vo_rint(r), ms = vo_rshort(r) & 0xFFFF, len = vo_rint(r), n, i;
+		unsigned char* buf;
+		short* pcm;
+		void* arr;
+		(void)id; (void)ms;
+		if (len <= 0 || len > 0x10000 || !vo_memory()) return 1;
+		arr = vo_newbytes(VO_AT(void*, r, 0x10), len);     // gn.rji is an sbyte[]
+		if (!arr) return 1;
+		vo_rfully(r, arr);
+		buf = v->mem + VO_ADPCM;
+		for (i = 0; i < len; i++) buf[i] = VO_AT(unsigned char, arr, 0x20 + i);
+		pcm = (short*)(v->mem + VO_PCM_PLAY);
+		n = vo_decode(buf, len, pcm, VO_RATE * 11);
+		{
+			int e = n > 0 ? vo_play(pcm, n) : 99;
+			if (e)
+			{
+				char t[64] = "Kh\xc3\xb4ng ph\xc3\xa1t \xc4\x91\xc6\xb0\xe1\xbb\xa3" "c \xc3\xa2m thanh, m\xc3\xa3 l\xe1\xbb\x97i ";
+				int k = 0; while (t[k]) k++;
+				if (e >= 100) t[k++] = (char)('0' + e / 100 % 10);
+				if (e >= 10) t[k++] = (char)('0' + e / 10 % 10);
+				t[k++] = (char)('0' + e % 10); t[k] = 0;
+				r4_dialog(r4_str(t));
+			}
+		}
+		return 1;
+	}
+}
+
+// ---------------- chat box key ----------------
+static void vo_caption(void* key, const char* text)
+{
+	r4_wbarrier(key, (void**)((char*)key + 0x20), r4_str(text));
+}
+static void vo_stop_send(void)
+{
+	vo_state* v = VO;
+	void* br = v->br;
+	int n, len, ms;
+	short* pcm;
+	if (!v->rec) return;
+	v->rec = 0;
+	n = vo_rec_stop(&pcm);
+	ms = n * 1000 / VO_RATE;
+	if (n < VO_RATE / 2 || !br || !VO_AT(unsigned char, br, 0x18))
+	{
+		if (VO_KEY) vo_caption(VO_KEY, "Ghi \xc3\xa2m");
+		if (n >= 0 && n < VO_RATE / 2 && br) r4_dialog(r4_str("Tin nh\xe1\xba\xafn tho\xe1\xba\xa1i qu\xc3\xa1 ng\xe1\xba\xafn."));
+		if (n == -2 && br) r4_dialog(r4_str(VO_MIC_ERR));
+		return;
+	}
+	if (ms > VO_MAXMS) ms = VO_MAXMS;
+	len = vo_encode(pcm, n > VO_RATE * VO_MAXMS / 1000 ? VO_RATE * VO_MAXMS / 1000 : n, v->mem + VO_ADPCM);
+	vo_upload(v->mem + VO_ADPCM, len, ms);
+	{
+		char line[16]; int k = 0, s = ++v->seq % 1000;
+		line[k++] = 1; line[k++] = 'V';
+		if (s >= 100) line[k++] = (char)('0' + s / 100);
+		if (s >= 10) line[k++] = (char)('0' + s / 10 % 10);
+		line[k++] = (char)('0' + s % 10); line[k] = 0;
+		r4_settext(VO_AT(void*, br, 0x10), r4_str(line));
+		VO_AT(unsigned char, VO_AT(void*, br, 0x10), 0x25) = 1;    // jb.tbb: "enter" was pressed
+		vo_brsend(br);
+	}
+	if (VO_KEY) vo_caption(VO_KEY, "Ghi \xc3\xa2m");
+}
+
+// chat box action (br.bng): our key
+R4_FN void voice_brcmd(void* br, int id, void* obj, const void* m)
+{
+	vo_state* v = VO;
+	if (id != VO_CMD || !br)
+		return;
+	if (v->rec)
+	{
+		vo_stop_send();
+		return;
+	}
+	{
+		int r = vo_memory() ? vo_rec_start() : 0;      // 1 = recording, 0 = failed, -1 = the platform already told the player
+		if (r <= 0)
+		{
+			if (!r) r4_dialog(r4_str(VO_MIC_ERR));
+			return;
+		}
+	}
+	v->rec = 1; v->br = br; v->start = r4_millis(); v->sec = -1;
+}
+
+#ifdef R4_TEST
+#define vo_dbg ((int*)((char*)R4_CLONE_DATA + 0xF00))
+#endif
+// drawing of the chat box (br.bnp): the key exists, shows the time, stops at 10 s
+R4_FN void voice_brpaint(void* br, void* g, const void* m)
+{
+	vo_state* v = VO;
+#ifdef R4_TEST
+	vo_dbg[0]++; if (br) vo_dbg[1] = VO_AT(unsigned char, br, 0x18);
+#endif
+	if (br && VO_AT(unsigned char, br, 0x18))
+	{
+		void* key = VO_KEY;
+		int bx, by, bw;
+		VO_BOX(br, bx, by, bw);
+#ifdef R4_TEST
+		vo_dbg[2] = bx; vo_dbg[3] = by; vo_dbg[4] = bw; vo_dbg[5] = key != 0;
+#endif
+		if (!key)
+		{
+			key = vo_newkey(r4_str("Ghi \xc3\xa2m"), br, VO_CMD, bx + bw - 76, VO_KEY_Y(by));
+			r4_wbarrier(R4_SF(fu), (void**)(R4_SF(fu) + 0x368), key);
+		}
+		VO_AT(int, key, 0x50) = bx + bw - 76;      // ca x, y: top right of the chat box
+		VO_AT(int, key, 0x54) = VO_KEY_Y(by);
+		if (v->rec && v->br == br)
+		{
+			int ms = (int)(r4_millis() - v->start), s = ms / 1000;
+			vo_rec_poll();
+			if (ms >= VO_MAXMS)
+				vo_stop_send();
+			else if (s != v->sec)
+			{
+				char t[24] = "G\xe1\xbb\xadi (0s)";
+				v->sec = s;
+				t[7] = (char)('0' + s);
+				vo_caption(key, t);
+			}
+		}
+	}
+#ifdef VO_KEY_FIRST
+	if (br && VO_AT(unsigned char, br, 0x18) && VO_KEY) vo_keypaint(VO_KEY, g);   // phones: the text field clips what is painted after it
+#endif
+	vo_brpaint_orig(br, g);
+	if (br && VO_AT(unsigned char, br, 0x18) && VO_KEY)
+	{
+#ifndef VO_KEY_FIRST
+		vo_keypaint(VO_KEY, g);
+#endif
+		if (vo_keyhit(VO_KEY))
+		{
+			bxh_clearkeys();
+			voice_brcmd(br, VO_CMD, 0, 0);
+		}
+	}
+}
+
+// every frame (game screen): recording for a closed chat box is dropped
+static void vo_tick(void)
+{
+	vo_state* v = VO;
+	if (v->rec == 1 && (!v->br || !VO_AT(unsigned char, v->br, 0x18)))
+	{
+		short* p;
+		v->rec = 0;
+		vo_rec_stop(&p);
+	}
+}
+
+// ---------------- speaker button (right of the trophy) ----------------
+static const char* vo_chname(int ch)
+{
+	return ch == 0 ? "Khu v\xe1\xbb\xb1" "c" : ch == 1 ? "Th\xe1\xba\xbf gi\xe1\xbb\x9bi" : ch == 2 ? "Bang h\xe1\xbb\x99i" : "Ri\xc3\xaang";
+}
+#ifdef R4_TEST
+// test build only: speaker with an empty list = record, tap again = play it back here (no server)
+static int vo_num(char* t, int k, int x) { char b[12]; int n = 0; if (x < 0) { t[k++] = '-'; x = -x; } do b[n++] = (char)('0' + x % 10); while ((x /= 10) && n < 11); while (n) t[k++] = b[--n]; return k; }
+static void vo_selftest(void)
+{
+	vo_state* v = VO;
+	char t[96]; int k = 0, n, i, loud = 0, len, m, e;
+	short* pcm;
+	if (!v->rec)
+	{
+		int r = vo_memory() ? vo_rec_start() : 0;
+		if (r > 0) { v->rec = 2; v->br = 0; v->start = r4_millis(); for (i = 0; i < 8; i++) { k = vo_num(t, k, vo_dbg[i]); t[k++] = ' '; } t[k] = 0; r4_dialog(r4_str(t)); }
+		else if (!r) r4_dialog(r4_str("TEST: rec_start loi"));
+		return;
+	}
+	v->rec = 0;
+	n = vo_rec_stop(&pcm);
+	for (i = 0; i < n; i++) if (pcm[i] > 300 || pcm[i] < -300) loud++;
+	if (n > 0 && !loud)                       // silent microphone (emulator): a tone, so the player is still tested
+		for (i = 0; i < n; i++) pcm[i] = (short)(((i / 9) & 1) ? 6000 : -6000);
+	len = n > 0 ? vo_encode(pcm, n, v->mem + VO_ADPCM) : 0;
+	m = len ? vo_decode(v->mem + VO_ADPCM, len, (short*)(v->mem + VO_PCM_PLAY), VO_RATE * 11) : 0;
+	e = m > 0 ? vo_play((short*)(v->mem + VO_PCM_PLAY), m) : 99;
+	t[k++] = 'n'; t[k++] = '='; k = vo_num(t, k, n); t[k++] = ' '; t[k++] = 'l'; t[k++] = '='; k = vo_num(t, k, loud);
+	t[k++] = ' '; t[k++] = 'p'; t[k++] = '='; k = vo_num(t, k, e); t[k] = 0;
+	r4_dialog(r4_str(t));
+}
+#endif
+static void vo_list(void)
+{
+	vo_state* v = VO;
+	void* vec; int i;
+#ifdef R4_TEST
+	if (!v->n || v->rec == 2) { vo_selftest(); return; }
+#endif
+	if (!v->n)
+	{
+		r4_dialog(r4_str("Ch\xc6\xb0" "a c\xc3\xb3 tin nh\xe1\xba\xafn tho\xe1\xba\xa1i n\xc3\xa0o."));
+		return;
+	}
+	vec = r4_newvec();
+	for (i = 0; i < v->n; i++)
+	{
+		char t[96]; int k = 0, j; const char* c = vo_chname(v->it[i].ch); int s = (v->it[i].ms + 500) / 1000;
+		for (j = 0; v->it[i].name[j] && k < 40; j++) t[k++] = v->it[i].name[j];
+		t[k++] = '\n';
+		for (j = 0; c[j] && k < 70; j++) t[k++] = c[j];
+		t[k++] = ' ';
+		if (s >= 10) t[k++] = (char)('0' + s / 10);
+		t[k++] = (char)('0' + s % 10); t[k++] = 's';
+		if (!v->it[i].heard) { t[k++] = ' '; t[k++] = '*'; }
+		t[k] = 0;
+		r4_vecadd(vec, r4_newcmd(r4_str(t), MTV_HA, VO_ITEM0 + i, 0));
+	}
+	v->unheard = 0;
+	vo_menu(vec);
+}
+// menu choice (panel action): 1 = handled
+R4_FN int voice_action(int id)
+{
+	vo_state* v = VO;
+	int k = id - VO_ITEM0;
+	if (k < 0 || k >= v->n)
+		return 0;
+	v->it[k].heard = 1;
+	vo_ask(v->it[k].id);
+	return 1;
+}
+
+// ---------------- "<Nghe N>" at the end of a chat line (world, private, clan): a tap plays it ----------------
+#ifndef vo_log
+#define vo_log(s)
+#endif
+static void vo_logstr(const char* tag, void* str)
+{
+	char b[160]; int k = 0, i, n = str ? VO_AT(int, str, 0x10) : -1;
+	for (i = 0; tag[i] && k < 40; i++) b[k++] = tag[i];
+	b[k++] = ' '; b[k++] = 'n'; b[k++] = '=';
+	if (n < 0) { b[k++] = '-'; b[k++] = '1'; }
+	else { int d = 1000; while (d) { if (n >= d || d == 1) b[k++] = (char)('0' + n / d % 10); d /= 10; } }
+	b[k++] = ' ';
+	for (i = 0; i < n && k < 150; i++) { unsigned c = VO_AT(unsigned short, str, 0x14 + 2 * i); b[k++] = c < 32 ? '^' : c < 127 ? (char)c : '?'; }
+	b[k++] = '\n'; b[k] = 0;
+	vo_log(b);
+}
+typedef struct { int st, id; } vo_scan;
+static void vo_feed(vo_scan* s, void* str)
+{
+	static const char pat[] = "<Nghe ";
+	int n = str ? VO_AT(int, str, 0x10) : 0, i;
+	for (i = 0; i < n && s->id <= 0; i++)
+	{
+		unsigned c = VO_AT(unsigned short, str, 0x14 + 2 * i);
+		if (s->st < 6)
+			s->st = c == (unsigned char)pat[s->st] ? s->st + 1 : (c == '<' ? 1 : 0);
+		else if (c >= '0' && c <= '9')
+		{
+			s->id = s->id * 10 - (int)(c - '0');      // negative while reading
+			if (s->id < -100000000) s->st = 0, s->id = 0;
+		}
+		else if (c == '>' && s->id < 0)
+			s->id = -s->id;
+		else
+			s->st = c == '<' ? 1 : 0, s->id = 0;
+	}
+}
+static int vo_textid(void* str)
+{
+	vo_scan s = { 0, 0 };
+	vo_feed(&s, str);
+	return s.id > 0 ? s.id : 0;
+}
+// tap on a row of the "Tin nhan" panel (ha.egl): rows are ha.ruk (+0x180), selected row ha.rvo (+0x230, 1-based)
+R4_FN void voice_egl(char* ha, const void* m)
+{
+	vo_log("egl\n");
+	int row = ha ? VO_AT(int, ha, 0x230) : 0;
+	void* list = ha ? VO_AT(void*, ha, 0x180) : 0;
+	if (row >= 1 && list && row - 1 < r4_vecsize(list))
+	{
+		void* ef = r4_vecat(list, row - 1);
+		int id = ef ? vo_textid(VO_AT(void*, ef, 0x10)) : 0;
+		if (id > 0)
+		{
+			vo_ask(id);
+			return;
+		}
+	}
+	vo_egl_orig(ha);
+}
+// tap on a clan chat message (ha.ego -> ha.dxp(message)): text in im.stn (+0x40) or the wrapped lines im.stl (+0x30)
+R4_FN void voice_dxp(char* ha, void* im, void* b, void* c, const void* m)
+{
+	vo_scan s = { 0, 0 };
+	vo_log("dxp\n");
+	if (im)
+	{
+		void* arr = VO_AT(void*, im, 0x30);
+		int i, n = arr ? (int)VO_AT(long long, arr, 0x18) : -1;
+		vo_logstr("stn", VO_AT(void*, im, 0x40));
+		vo_logstr("stg", VO_AT(void*, im, 0x18));
+		for (i = 0; i < n && i < 6; i++) vo_logstr("stl", VO_AT(void*, arr, 0x20 + 8 * i));
+	}
+	if (im)
+	{
+		vo_feed(&s, VO_AT(void*, im, 0x40));
+		if (s.id <= 0)
+		{
+			void* arr = VO_AT(void*, im, 0x30);
+			int n = arr ? (int)VO_AT(long long, arr, 0x18) : 0, i;
+			s.st = 0; s.id = 0;
+			for (i = 0; i < n && s.id <= 0; i++)
+				vo_feed(&s, VO_AT(void*, arr, 0x20 + 8 * i));
+		}
+	}
+	if (s.id > 0)
+	{
+		void* menu = *(void**)(R4_SF(dk) + 0xd0);
+		if (menu) VO_AT(unsigned char, menu, 0x10) = 0;     // the clan panel opened its menu just before
+		vo_ask(s.id);
+		return;
+	}
+	vo_dxp_orig(ha, im, b, c);
+}
+
+// clan panel tap (ha.ego): rows >= 6 are the clan messages me.lsq(+0x208).rjt(+0x20)[row - 6]; a chat message has no
+// item part, so the game's own code stops before ha.dxp. Voice lines are handled here, the rest goes on as before.
+static int vo_imid(void* im)
+{
+	vo_scan s = { 0, 0 };
+	if (!im) return 0;
+	vo_feed(&s, VO_AT(void*, im, 0x40));
+	if (s.id <= 0)
+	{
+		void* arr = VO_AT(void*, im, 0x30);
+		int n = arr ? (int)VO_AT(long long, arr, 0x18) : 0, i;
+		s.st = 0; s.id = 0;
+		for (i = 0; i < n && s.id <= 0; i++)
+			vo_feed(&s, VO_AT(void*, arr, 0x20 + 8 * i));
+	}
+	return s.id > 0 ? s.id : 0;
+}
+R4_FN void voice_ego(char* ha, const void* m)
+{
+	vo_log("ego\n");
+	int row = ha ? VO_AT(int, ha, 0x230) : -1;
+	char* me = row >= 6 ? (char*)r4_me() : 0;
+	void* gr = me ? VO_AT(void*, me, 0x208) : 0;
+	void* arr = gr ? VO_AT(void*, gr, 0x20) : 0;
+	if (arr && row - 6 < (int)VO_AT(long long, arr, 0x18))
+	{
+		int id = vo_imid(VO_AT(void*, arr, 0x20 + 8 * (row - 6)));
+		if (id > 0)
+		{
+			vo_ask(id);
+			return;
+		}
+	}
+	vo_ego_orig(ha);
+}
+
+// PC/older builds: a tapped clan message goes to dn.bzz(message) / dn.caa(message) (member popup)
+R4_FN void voice_bzz(void* dn, void* im, const void* m)
+{
+	int id = vo_imid(im);
+	vo_log(id > 0 ? "bzz voice\n" : "bzz\n");
+	if (id > 0) { vo_ask(id); return; }
+	vo_bzz_orig(dn, im);
+}
+R4_FN void voice_caa(void* dn, void* im, const void* m)
+{
+	int id = vo_imid(im);
+	vo_log(id > 0 ? "caa voice\n" : "caa\n");
+	if (id > 0) { vo_ask(id); return; }
+	vo_caa_orig(dn, im);
+}
+
+// PC: the clan panel paint (ha.eam) draws the member popup of the selected message through bo.bgt(me, message).
+// A voice message that has just been selected (not drawn in the last 0.6 s, or another one) is played once.
+R4_FN void* voice_bgt(void* me, void* im, const void* m)
+{
+	void* r = vo_bgt_orig(me, im);
+	int id = vo_imid(im);
+	if (im != VO->plat[6])
+	{
+		VO->plat[6] = im;
+		vo_log(id > 0 ? "bgt im voice\n" : "bgt im\n");
+		if (im)
+		{
+			void* arr = VO_AT(void*, im, 0x30);
+			int i, n = arr ? (int)VO_AT(long long, arr, 0x18) : -1;
+			vo_logstr(" stg", VO_AT(void*, im, 0x18));
+			vo_logstr(" stn", VO_AT(void*, im, 0x40));
+			for (i = 0; i < n && i < 4; i++) vo_logstr(" stl", VO_AT(void*, arr, 0x20 + 8 * i));
+		}
+	}
+	if (id > 0)
+	{
+		vo_state* v = VO;
+		long long now = r4_millis();
+		if (im != v->plat[4] || now - (long long)v->plat[5] > 600)
+		{
+			vo_log("eam voice\n");
+			vo_ask(id);
+		}
+		v->plat[4] = im;
+		v->plat[5] = (void*)now;
+	}
+	return r;
+}
+
+// Every message popup (bq: avatar, name, wrapped text lines bq.mfw +0x20) is painted by bq.bnb. When a popup that
+// contains "<Nghe N>" appears (another popup, another voice, or shown again after 0.6 s), the voice is played once.
+R4_FN void voice_bqpaint(void* bq, void* g, const void* m)
+{
+	if (bq)
+	{
+		vo_state* v = VO;
+		void* arr = VO_AT(void*, bq, 0x20);
+		int i, n = arr ? (int)VO_AT(long long, arr, 0x18) : 0;
+		vo_scan s = { 0, 0 };
+		long long now = r4_millis();
+		for (i = 0; i < n && s.id <= 0; i++)
+			vo_feed(&s, VO_AT(void*, arr, 0x20 + 8 * i));
+		if (s.id > 0 && (bq != v->plat[7] || now - (long long)v->plat[5] > 600))
+		{
+			vo_log("bq voice\n");
+			vo_ask(s.id);
+		}
+		if (bq != v->plat[7])
+		{
+			vo_log("bq\n");
+			for (i = 0; i < n && i < 8; i++) vo_logstr(" line", VO_AT(void*, arr, 0x20 + 8 * i));
+		}
+		v->plat[7] = bq;
+		v->plat[5] = (void*)now;
+	}
+	vo_bnb_orig(bq, g);
+}
+
+
+#define VO_PLAYER_ID 0x7A11CE
+static unsigned char vo_buffer[VO_MEMSIZE];
+static unsigned char* vo_memory(void)
+{
+	vo_state* v = VO;
+	if (!v->mem) v->mem = vo_buffer;
+	return v->mem;
+}
+static int vo_rec_start(void)
+{
+	vo_state* v = VO;
+	if (!Application_HasUserAuthorization_mB418451E98E7C23BA2A31DDF39BFB7253023B4F4(2, NULL))        // UserAuthorization.Microphone
+	{
+		Application_RequestUserAuthorization_mADBB6AC1C7EF417C7D11D2D8F1263985547F94AA(2, NULL);
+		r4_dialog(r4_str("Hãy cho phép game dùng micro rồi bấm Ghi âm lại."));
+		return -1;
+	}
+	if (v->plat[0])
+	{
+		il2cpp_gchandle_free((uint32_t)(intptr_t)v->plat[0]);
+		v->plat[0] = 0;
+	}
+	void* clip = (void*)Microphone_Start_mDA38C5376D122F27D9DEFD2AE811BAE460F2242E(NULL, (bool)0, 11, VO_RATE, NULL);
+	if (!clip)
+		return 0;
+	v->plat[0] = (void*)(intptr_t)il2cpp_gchandle_new((Il2CppObject*)clip, false);
+	return 1;
+}
+static void vo_rec_poll(void) {}
+static int vo_rec_stop(short** pcm)
+{
+	vo_state* v = VO;
+	uint32_t h = (uint32_t)(intptr_t)v->plat[0];
+	void* clip = h ? (void*)il2cpp_gchandle_get_target(h) : NULL;
+	int n = clip ? Microphone_GetPosition_m13F4C8EBE8536893D9AD8388B0E5B46D62E6A459(NULL, NULL) : 0, i;
+	short* o = (short*)(v->mem + VO_PCM_REC);
+	*pcm = o;
+	Microphone_End_mB368877FCC9EA1522914006671E637848A0F7CC6(NULL, NULL);
+	if (h) il2cpp_gchandle_free(h);
+	v->plat[0] = 0;
+	if (!clip)
+		return -1;
+	if (n <= 0)
+		return r4_millis() - v->start > 1500 ? -2 : 0;      // nothing came from the microphone: no permission
+	if (n > VO_RATE * 11) n = VO_RATE * 11;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* arr = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)n);
+	if (!arr || !AudioClip_GetData_m1F6480FFDA2E354A7D8C8DE40F61AAB5AF6B4A1D((AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*)clip, arr, 0, NULL))
+		return -1;
+	float* f = (float*)((char*)arr + 0x20);
+	for (i = 0; i < n; i++)
+	{
+		float x = f[i] * 32767.0f;
+		o[i] = x >= 32767.0f ? 32767 : x <= -32768.0f ? -32768 : (short)x;
+	}
+	return n;
+}
+IL2CPP_EXTERN_C const RuntimeMethod* Queue_1_Enqueue_m14504EB7E4AE1EA85E3D4D88BEBA493C1595B459_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Queue_1_Clear_mA97537FB9EF5D093E8FE7B6F07998561E48A5A0E_RuntimeMethod_var;
+static int vo_play(const short* pcm, int n)
+{
+	static bool inited = false;
+	if (!inited)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Enqueue_m14504EB7E4AE1EA85E3D4D88BEBA493C1595B459_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Clear_mA97537FB9EF5D093E8FE7B6F07998561E48A5A0E_RuntimeMethod_var);
+		inited = true;
+	}
+	il2cpp_codegen_runtime_class_init_inline(VoiceChat_t95455FAF7A6EFF846589AE89D53CD0B5FD86A08F_il2cpp_TypeInfo_var);
+	void* inst = NRO_AT(void*, nro_sf(VoiceChat_t95455FAF7A6EFF846589AE89D53CD0B5FD86A08F_il2cpp_TypeInfo_var), 0);
+	if (!inst) return 3;
+	void* fz = (void*)VoiceChat_dmr_mFD407A1135CCCBD334C10D0757B852B89AA71AF5((VoiceChat_t95455FAF7A6EFF846589AE89D53CD0B5FD86A08F*)inst, VO_PLAYER_ID, NULL);
+	if (!fz) return 4;
+	Queue_1_tBB15A96A0BD226BCEDC19339C7F969E4B3A42153* q = NRO_AT(Queue_1_tBB15A96A0BD226BCEDC19339C7F969E4B3A42153*, fz, 0x10);
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* src = NRO_AT(AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, fz, 0x18);
+	if (!q || !src) return 5;
+	bool taken = false;
+	Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149((RuntimeObject*)q, &taken, NULL);
+	Queue_1_Clear_mA97537FB9EF5D093E8FE7B6F07998561E48A5A0E_gshared(q, Queue_1_Clear_mA97537FB9EF5D093E8FE7B6F07998561E48A5A0E_RuntimeMethod_var);
+	for (int i = 0; i < n; i++)
+		Queue_1_Enqueue_m14504EB7E4AE1EA85E3D4D88BEBA493C1595B459_gshared(q, (float)pcm[i] * (1.0f / 32768.0f), Queue_1_Enqueue_m14504EB7E4AE1EA85E3D4D88BEBA493C1595B459_RuntimeMethod_var);
+	if (taken) Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA((RuntimeObject*)q, NULL);
+	NRO_AT(float, fz, 0x20) = Time_get_realtimeSinceStartup_m73B3CB73175D79A44333D59BB70F9EDE55EC9510(NULL);
+	AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(src, 1.0f, NULL);
+	if (!AudioSource_get_isPlaying_mC203303F2F7146B2C056CB47B9391463FDF408FC(src, NULL)) AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(src, NULL);
+	return 0;
+}
 // v43: "Xep hang" trophy to the right of the gift box (Tan Thu). Shared by PC, Android and iOS.
 // Picture /body/24483 (new resource), kept in fu.pxr (static +0x358, never read by the game) so it stays alive.
 // Tap -> message -108 byte 106, the server opens the ranking menu (dragon.t.RankBoard).

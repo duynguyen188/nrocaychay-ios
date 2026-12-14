@@ -71469,6 +71469,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_egy_m9532F18CE7DA67EF953DF4A7E31FFA06
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_bng_m46C2898116C164B5B16BE4FB6513E576559ED42E (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, int32_t ___0_a, RuntimeObject* ___1_b, const RuntimeMethod* method) 
 {
+	if (voice_action(___0_a))
+		return;
 	clone_action((char*)__this, ___0_a, (char*)___1_b);
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)

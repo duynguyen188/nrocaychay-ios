@@ -7331,6 +7331,7 @@ IL_0209:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void bq_bnb_m012FEC9832A5E46F6798D8DAC887281766DC1617 (bq_tC67AEE0FA9659A891749AF5599E9E2613F8302D1* __this, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, const RuntimeMethod* method) 
 {
+	voice_bqpaint(__this, ___0_a, NULL);
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{

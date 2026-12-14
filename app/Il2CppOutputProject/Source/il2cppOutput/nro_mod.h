@@ -105,6 +105,10 @@ IL2CPP_EXTERN_C void bxh_paint(void* g, void* gift, int x, int y, int a, const v
 IL2CPP_EXTERN_C void bxh_logo(void* g, void* img, int x, int y, int w, int h, const void* m);
 IL2CPP_EXTERN_C unsigned char bxh_logohit(int x, int y, int w, int h, const void* m);
 IL2CPP_EXTERN_C unsigned char bxh_cwc(const void* m);
+IL2CPP_EXTERN_C int voice_msg(char* msg);       // v48 voice messages
+IL2CPP_EXTERN_C int voice_action(int id);
+IL2CPP_EXTERN_C void voice_brpaint(void* br, void* g, const void* m);
+IL2CPP_EXTERN_C void voice_bqpaint(void* bq, void* g, const void* m);
 IL2CPP_EXTERN_C void* nro_ebl(int32_t i);
 IL2CPP_EXTERN_C void nro_eczbg(void* ha, void* g, int32_t x, int32_t y, int32_t w, int32_t h, const RuntimeMethod* m);
 IL2CPP_EXTERN_C void nro_box(void* g, int32_t x, int32_t y, int32_t w, int32_t h, const RuntimeMethod* m);
