@@ -65,6 +65,7 @@ IL2CPP_EXTERN_C void nro_coroutine(void* it);
 IL2CPP_EXTERN_C bool nro_is(void* obj, RuntimeClass* k);
 IL2CPP_EXTERN_C bool nro_cb_flag(void* cb, bool isMain, int32_t flagOffset);
 IL2CPP_EXTERN_C String_t* nro_path(String_t* p);
+IL2CPP_EXTERN_C bool nro_notch_tab2();
 IL2CPP_EXTERN_C String_t* nro_tab_name(String_t* tab1);
 IL2CPP_EXTERN_C String_t* nro_tab_label(String_t* tab1);
 IL2CPP_EXTERN_C void nro_close_tab2(void* dl);

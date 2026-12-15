@@ -7985,6 +7985,8 @@ IL_000d:
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Main_col_mF8851F1674B38E5EE6D114FF7C0A9AA30D3DA930 (const RuntimeMethod* method) 
 {
+	if (nro_notch_tab2())
+		return;
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
