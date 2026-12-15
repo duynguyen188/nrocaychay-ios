@@ -2734,7 +2734,7 @@ static void* vo_newkey(void* text, void* listener, int id, int x, int y) { ca_t3
 // Anchor the record button to that chat box (br.tf) so it rides up with it, and sit it right on top of the box
 // (small gap) so it never leaves the visible game area. A fixed-screen anchor got pushed off the top; a big
 // offset (-72) left a gap that also went off-screen, hence "bam sat ben tren khung chat" = hug the box top.
-#define VO_KEY_Y(by) ((by) - 40)
+#define VO_KEY_Y(by) ((by) - 60)
 #define VO_BOX(br, bx, by, bw) do { void* tf_ = NRO_AT(void*, br, 0x10); \
 	bx = tf_ ? NRO_AT(int32_t, tf_, 0x14) : 0; by = tf_ ? NRO_AT(int32_t, tf_, 0x18) : 0; \
 	bw = tf_ ? NRO_AT(int32_t, tf_, 0x1c) : NRO_AT(int32_t, R4_SF(dk), 0x98); } while (0)
