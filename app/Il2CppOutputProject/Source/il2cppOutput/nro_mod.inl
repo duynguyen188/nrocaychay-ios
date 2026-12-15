@@ -2730,11 +2730,13 @@ static void* vo_newkey(void* text, void* listener, int id, int x, int y) { ca_t3
 #define vo_menu(vec) r4_menu(NRO_AT(void*, R4_SF(dk), 0xd0), vec, bxh_spkx(), bxh_cvo() + 30)
 #define VO_MIC_ERR "Không mở được micro. Hãy cho phép game dùng micro trong Cài đặt của máy."
 #define VO_KEY_FIRST 1
-// phones: the keyboard covers the chat box, so the key sits just above it (same as Android)
-#define VO_KEY_Y(by) ((by) - 72)
-#define VO_BOX(br, bx, by, bw) do { void* tf_ = NRO_AT(void*, br, 0x10); \
-	bx = tf_ ? NRO_AT(int32_t, tf_, 0x14) : 0; by = tf_ ? NRO_AT(int32_t, tf_, 0x18) - 5 : 0; \
-	bw = tf_ ? NRO_AT(int32_t, tf_, 0x1c) : NRO_AT(int32_t, R4_SF(dk), 0x98); } while (0)
+// iOS uses the native keyboard, which covers the bottom of the screen; the game's chat-box coords land behind it,
+// so the record button vanished once the keyboard opened. Anchor it to the top-right of the screen instead, where
+// it stays visible while typing. x = bx + bw - 76 (set in voice.inc) => screen width - 76 (right edge).
+#define VO_KEY_Y(by) (by)
+#define VO_BOX(br, bx, by, bw) do { (void)(br); \
+	bx = 0; by = 48; \
+	bw = NRO_AT(int32_t, R4_SF(dk), 0x98); } while (0)
 // v47: voice messages (tin nhan thoai). Shared by PC, Android and iOS; the platform gives vo_rec_*, vo_play, vo_mem.
 // Send: centre soft key of the chat box (br.mht) "Ghi am" -> record (max 10 s) -> "Gui" -> IMA ADPCM 8 kHz is uploaded
 //       with message -121 sub 0, then the chat box sends the line "\x01V<n>" through its own listener, so the server knows
