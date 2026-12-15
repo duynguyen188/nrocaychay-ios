@@ -2730,8 +2730,8 @@ static void* vo_newkey(void* text, void* listener, int id, int x, int y) { ca_t3
 #define vo_menu(vec) r4_menu(NRO_AT(void*, R4_SF(dk), 0xd0), vec, bxh_spkx(), bxh_cvo() + 30)
 #define VO_MIC_ERR "Không mở được micro. Hãy cho phép game dùng micro trong Cài đặt của máy."
 #define VO_KEY_FIRST 1
-// the iPhone keyboard covers the lower half of the screen: the key sits high, right of the middle
-#define VO_KEY_Y(by) 44
+// phones: the keyboard covers the chat box, so the key sits just above it (same as Android)
+#define VO_KEY_Y(by) ((by) - 72)
 #define VO_BOX(br, bx, by, bw) do { void* tf_ = NRO_AT(void*, br, 0x10); \
 	bx = tf_ ? NRO_AT(int32_t, tf_, 0x14) : 0; by = tf_ ? NRO_AT(int32_t, tf_, 0x18) - 5 : 0; \
 	bw = tf_ ? NRO_AT(int32_t, tf_, 0x1c) : NRO_AT(int32_t, R4_SF(dk), 0x98); } while (0)
