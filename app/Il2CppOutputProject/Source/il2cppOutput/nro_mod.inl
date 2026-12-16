@@ -2333,6 +2333,9 @@ R4_FN void clone_bagtab(char* ha, void* g)	// ha.edq: the player's bag, on a wid
 // ---- tab "Chuc Nang": one more row "Xem boss" right below "Cai dat VIP" (gf+0x5b8). The list is the static string[] ha.rso
 // (static field 0x188), built by iq.exi; the game acts on the row NUMBER, so while its own code handles a tap the row is taken out.
 #define CL_BOSS_ROW "Xem boss"
+#define CL_GUIDE_ROW "H\xc6\xb0\xe1\xbb\x9bng d\xe1\xba\xabn"
+IL2CPP_EXTERN_C void boss_open(void);    // bang boss do hoa (dinh nghia o phan bang xep hang ben duoi)
+IL2CPP_EXTERN_C void guide_open(void);   // bang huong dan tan thu
 static void** cl_rso(void)
 {
 	char* h = MTV_HA;
@@ -2374,17 +2377,18 @@ R4_FN void clone_exi(char* iq)		// iq.exi: builds the list
 			at = k;
 	if (at < 0)
 		return;
-	n = (char*)r4_newlike(a, len + 1);
+	n = (char*)r4_newlike(a, len + 2);
 	for (k = 0; k < len; k++)
-		r4_wbarrier(n, (void**)(n + 0x20 + 8 * (k > at ? k + 1 : k)), CL_AT(void*, a, 0x20 + 8 * k));
+		r4_wbarrier(n, (void**)(n + 0x20 + 8 * (k > at ? k + 2 : k)), CL_AT(void*, a, 0x20 + 8 * k));
 	r4_wbarrier(n, (void**)(n + 0x20 + 8 * (at + 1)), r4_str(CL_BOSS_ROW));
+	r4_wbarrier(n, (void**)(n + 0x20 + 8 * (at + 2)), r4_str(CL_GUIDE_ROW));
 	r4_wbarrier(0, slot, n);
 }
 R4_FN void clone_efu(char* ha)		// ha.efu: a row of the list was tapped
 {
 	void** slot = cl_rso();
 	char *a = slot ? (char*)*slot : 0, *o;
-	int sel = CL_HA(ha, 0x230), at = cl_bossrow(a), len, k;
+	int sel = CL_HA(ha, 0x230), at = cl_bossrow(a), len, k, d;
 	if (at < 0 || sel < 0)
 	{
 		ORIG_efu(ha);
@@ -2392,21 +2396,27 @@ R4_FN void clone_efu(char* ha)		// ha.efu: a row of the list was tapped
 	}
 	if (sel == at)
 	{
-		r4_pet(102);		// server: menu of the boss lists
+		boss_open();		// mo bang boss do hoa (truoc day: r4_pet(102) menu chu)
+		return;
+	}
+	if (sel == at + 1)
+	{
+		guide_open();		// dong ngay duoi "Xem boss" = "Huong dan"
 		return;
 	}
 	len = CL_HA(a, 0x18);
-	o = (char*)r4_newlike(a, len - 1);
+	o = (char*)r4_newlike(a, len - 2);
 	for (k = 0; k < len; k++)
-		if (k != at)
-			r4_wbarrier(o, (void**)(o + 0x20 + 8 * (k > at ? k - 1 : k)), CL_AT(void*, a, 0x20 + 8 * k));
+		if (k != at && k != at + 1)
+			r4_wbarrier(o, (void**)(o + 0x20 + 8 * (k > at + 1 ? k - 2 : k)), CL_AT(void*, a, 0x20 + 8 * k));
 	r4_wbarrier(0, slot, o);
-	if (sel > at)
-		CL_HA(ha, 0x230) = sel - 1;
+	d = sel > at + 1 ? 2 : 0;	// 2 dong chen (boss + huong dan) nam truoc dong nay
+	if (d)
+		CL_HA(ha, 0x230) = sel - d;
 	ORIG_efu(ha);
 	if (*slot == o)
 		r4_wbarrier(0, slot, a);	// the game did not build a new list meanwhile
-	if (sel > at && CL_HA(ha, 0x230) == sel - 1)
+	if (d && CL_HA(ha, 0x230) == sel - d)
 		CL_HA(ha, 0x230) = sel;
 }
 
@@ -2730,13 +2740,10 @@ static void* vo_newkey(void* text, void* listener, int id, int x, int y) { ca_t3
 #define vo_menu(vec) r4_menu(NRO_AT(void*, R4_SF(dk), 0xd0), vec, bxh_spkx(), bxh_cvo() + 30)
 #define VO_MIC_ERR "Không mở được micro. Hãy cho phép game dùng micro trong Cài đặt của máy."
 #define VO_KEY_FIRST 1
-// iOS: opening the chat pushes the WHOLE game view up so the game's chat box stays above the native keyboard.
-// Anchor the record button to that chat box (br.tf) so it rides up with it, and sit it right on top of the box
-// (small gap) so it never leaves the visible game area. A fixed-screen anchor got pushed off the top; a big
-// offset (-72) left a gap that also went off-screen, hence "bam sat ben tren khung chat" = hug the box top.
-#define VO_KEY_Y(by) ((by) - 60)
+// phones: the keyboard covers the chat box, so the key sits just above it (same as Android)
+#define VO_KEY_Y(by) ((by) - 72)
 #define VO_BOX(br, bx, by, bw) do { void* tf_ = NRO_AT(void*, br, 0x10); \
-	bx = tf_ ? NRO_AT(int32_t, tf_, 0x14) : 0; by = tf_ ? NRO_AT(int32_t, tf_, 0x18) : 0; \
+	bx = tf_ ? NRO_AT(int32_t, tf_, 0x14) : 0; by = tf_ ? NRO_AT(int32_t, tf_, 0x18) - 5 : 0; \
 	bw = tf_ ? NRO_AT(int32_t, tf_, 0x1c) : NRO_AT(int32_t, R4_SF(dk), 0x98); } while (0)
 // v47: voice messages (tin nhan thoai). Shared by PC, Android and iOS; the platform gives vo_rec_*, vo_play, vo_mem.
 // Send: centre soft key of the chat box (br.mht) "Ghi am" -> record (max 10 s) -> "Gui" -> IMA ADPCM 8 kHz is uploaded
@@ -2745,6 +2752,9 @@ static void* vo_newkey(void* text, void* listener, int id, int x, int y) { ca_t3
 // Hear: server message 121 (id, channel, ms, name) is kept in a list; the speaker button (right of the trophy) opens a menu;
 //       a choice asks -121 sub 1 id, message 122 (id, ms, len, data) is decoded and played.
 #define VO_CMD 8090
+#define VO_REC_START 8092
+#define VO_REC_SEND 8093
+#define VO_REC_CANCEL 8094
 #define VO_ITEM0 8100
 #define VO_N 8
 #define VO_RATE 8000
@@ -2864,6 +2874,40 @@ static void vo_ask(int id)
 	w = vo_writer(m);
 	vo_wbyte(w, 1); vo_wint(w, id);
 	vo_send(m);
+}
+// Nut mic DOC LAP: gui tieng + kenh (sub 2), server tu phat ngay, khong can mo khung chat.
+static void vo_upload2(const unsigned char* data, int len, int ms, int ch)
+{
+	void* m = vo_msg_new(-123);
+	void* w; void* arr; int i;
+	if (!m) return;
+	w = vo_writer(m);
+	arr = vo_newbytes(VO_AT(void*, w, 0x10), len);
+	if (!arr) return;
+	for (i = 0; i < len; i++) VO_AT(unsigned char, arr, 0x20 + i) = data[i];
+	vo_wbyte(w, 2); vo_wbyte(w, ch); vo_wshort(w, ms); vo_wint(w, len); vo_warray(w, arr);
+	vo_send(m);
+}
+// Dung ghi am doc lap (tu nut loa) va gui ngay toi kenh khu vuc (ch 0).
+static void vo_standalone_send(void)
+{
+	vo_state* v = VO;
+	int n, len, ms;
+	short* pcm;
+	if (v->rec != 2) return;
+	v->rec = 0;
+	n = vo_rec_stop(&pcm);
+	if (n < VO_RATE / 2)
+	{
+		if (n >= 0) r4_dialog(r4_str("Tin nh\xe1\xba\xafn tho\xe1\xba\xa1i qu\xc3\xa1 ng\xe1\xba\xafn."));
+		else if (n == -2) r4_dialog(r4_str(VO_MIC_ERR));
+		return;
+	}
+	ms = n * 1000 / VO_RATE;
+	if (ms > VO_MAXMS) ms = VO_MAXMS;
+	len = vo_encode(pcm, n > VO_RATE * VO_MAXMS / 1000 ? VO_RATE * VO_MAXMS / 1000 : n, v->mem + VO_ADPCM);
+	vo_upload2(v->mem + VO_ADPCM, len, ms, 0);
+	r4_dialog(r4_str("\xc4\x90\xc3\xa3 g\xe1\xbb\xadi tin nh\xe1\xba\xafn tho\xe1\xba\xa1i."));
 }
 
 // managed string -> short UTF-8 (names only)
@@ -3061,6 +3105,12 @@ static void vo_tick(void)
 		v->rec = 0;
 		vo_rec_stop(&p);
 	}
+	if (v->rec == 2)   // ghi am doc lap tu nut loa: poll micro, tu gui khi du 10 giay
+	{
+		vo_rec_poll();
+		if ((int)(r4_millis() - v->start) >= VO_MAXMS)
+			vo_standalone_send();
+	}
 }
 
 // ---------------- speaker button (right of the trophy) ----------------
@@ -3103,12 +3153,20 @@ static void vo_list(void)
 #ifdef R4_TEST
 	if (!v->n || v->rec == 2) { vo_selftest(); return; }
 #endif
-	if (!v->n)
+	vec = r4_newvec();
+	if (v->rec == 2)   // dang ghi am doc lap tu nut loa: gui hoac huy
 	{
-		r4_dialog(r4_str("Ch\xc6\xb0" "a c\xc3\xb3 tin nh\xe1\xba\xafn tho\xe1\xba\xa1i n\xc3\xa0o."));
+		char tt[32]; int kk = 0; int ss = (int)((r4_millis() - v->start) / 1000);
+		const char* pp = "G\xe1\xbb\xadi tho\xe1\xba\xa1i (";
+		while (*pp) tt[kk++] = *pp++;
+		if (ss > 9) ss = 9; tt[kk++] = (char)('0' + ss); tt[kk++] = 's'; tt[kk++] = ')'; tt[kk] = 0;
+		r4_vecadd(vec, r4_newcmd(r4_str(tt), MTV_HA, VO_REC_SEND, 0));
+		r4_vecadd(vec, r4_newcmd(r4_str("Hu\xe1\xbb\xb7 ghi \xc3\xa2m"), MTV_HA, VO_REC_CANCEL, 0));
+		vo_menu(vec);
 		return;
 	}
-	vec = r4_newvec();
+	// nut loa luon hien canh cup: them muc ghi am doc lap (khong mo khung chat / ban phim)
+	r4_vecadd(vec, r4_newcmd(r4_str("Ghi \xc3\xa2m tin tho\xe1\xba\xa1i"), MTV_HA, VO_REC_START, 0));
 	for (i = 0; i < v->n; i++)
 	{
 		char t[96]; int k = 0, j; const char* c = vo_chname(v->it[i].ch); int s = (v->it[i].ms + 500) / 1000;
@@ -3129,7 +3187,20 @@ static void vo_list(void)
 R4_FN int voice_action(int id)
 {
 	vo_state* v = VO;
-	int k = id - VO_ITEM0;
+	int k;
+	if (id == VO_REC_START)
+	{
+		int r;
+		if (v->rec) { vo_standalone_send(); return 1; }   // dang ghi thi bam lan nua = gui
+		r = vo_memory() ? vo_rec_start() : 0;
+		if (r <= 0) { if (!r) r4_dialog(r4_str(VO_MIC_ERR)); return 1; }
+		v->rec = 2; v->br = 0; v->start = r4_millis(); v->sec = -1;
+		r4_dialog(r4_str("\xc4\x90ang ghi \xc3\xa2m... m\xe1\xbb\x9f l\xe1\xba\xa1i n\xc3\xbat loa \xc4\x91\xe1\xbb\x83 g\xe1\xbb\xadi."));
+		return 1;
+	}
+	if (id == VO_REC_SEND) { vo_standalone_send(); return 1; }
+	if (id == VO_REC_CANCEL) { if (v->rec == 2) { short* p; v->rec = 0; vo_rec_stop(&p); } return 1; }
+	k = id - VO_ITEM0;
 	if (k < 0 || k >= v->n)
 		return 0;
 	v->it[k].heard = 1;
@@ -3467,6 +3538,7 @@ static inline Color_tD001788D726C3A7F1379BEED0260B9591F440C1F rk_col_(const void
 typedef struct { int rank; short icon; short pad; unsigned int name, value, detail; } rk_row;
 typedef struct {
 	int open, tab, n, got;          // got: tab of the rows (-1 none)
+	int mode;                       // 0 = bang xep hang (msg 114), 1 = bang boss (msg 116)
 	int scroll, down, downx, downy, downscroll, moved;
 	long long asked;
 	unsigned int title;
@@ -3480,12 +3552,40 @@ typedef struct {
 #define RK ((rk_state*)((char*)R4_CLONE_DATA + 0xC00))
 typedef char rk_size_check[sizeof(rk_state) <= 0x300 ? 1 : -1];   // 0xC00..0xEFF (0xF00 is used)
 #define RK_AT(t, p, o) (*(t*)((char*)(p) + (o)))
+// Bang boss dung chung code bang xep hang (mode 1): msg 116, hoi -108 byte 115+tab, 3 tab.
+#define RK_BOSS_CMD 116
+#define RK_BOSS_ASK 115
+#define RK_GUIDE_ASK 118
+#define RK_BOSS_TABS 3
+#define rk_ntabs() (RK->mode ? RK_BOSS_TABS : RK_TABS)
+#define rk_askbase() (RK->mode == 2 ? RK_GUIDE_ASK : RK->mode == 1 ? RK_BOSS_ASK : RK_ASK)
 #define RK_SW (*(int*)(R4_SF(dk) + 0x98))
 #define RK_SH (*(int*)(R4_SF(dk) + 0x9c))
 
 // no tables of pointers (the linker of the build script has no 64-bit absolute relocations)
 static const char* rk_label(int i, int line)
 {
+	if (RK->mode)   // bang boss / huong dan: 3 tab, moi tab 1 dong
+	{
+		if (line) return 0;
+		if (RK->mode == 2)   // huong dan tan thu
+		{
+			switch (i)
+			{
+			case 0: return "UP QU\xc3\x81I";
+			case 1: return "S\xc4\x82N BOSS";
+			case 2: return "TRANG B\xe1\xbb\x8a";
+			}
+			return 0;
+		}
+		switch (i)
+		{
+		case 0: return "BOSS NHI\xe1\xbb\x86M V\xe1\xbb\xa4";
+		case 1: return "BOSS LINH TINH";
+		case 2: return "BOSS KH\xc3\x81" "C";
+		}
+		return 0;
+	}
 	switch (i * 2 + line)
 	{
 	case 0: return "TOP S\xe1\xbb\xa8" "C M\xe1\xba\xa0NH";
@@ -3617,22 +3717,55 @@ static void rk_ask(int tab)
 	s->asked = r4_millis();
 	rk_popclose();
 #ifndef RK_FAKE
-	r4_pet(RK_ASK + tab);
+	r4_pet(rk_askbase() + tab);
 #endif
 }
 
 R4_FN void rank_open(void)
 {
 	rk_state* s = RK;
-	if (!s->init)               // the page starts as zeros: got 0 would look like an empty tab 0
+	if (!s->init || s->mode != 0)   // the page starts as zeros; also reset when switching from the boss panel
 	{
 		s->init = 1;
 		s->got = -1;
 		s->tab = 0;
+		s->mode = 0;
 	}
 	s->open = 1;
 	s->down = 0;
-	rk_ask(s->tab >= 0 && s->tab < RK_TABS ? s->tab : 0);
+	rk_ask(s->tab >= 0 && s->tab < rk_ntabs() ? s->tab : 0);
+}
+
+// bang boss do hoa (dung chung code bang xep hang, mode 1): mo tu dong "Xem boss"
+R4_FN void boss_open(void)
+{
+	rk_state* s = RK;
+	if (!s->init || s->mode != 1)
+	{
+		s->init = 1;
+		s->got = -1;
+		s->tab = 0;
+		s->mode = 1;
+	}
+	s->open = 1;
+	s->down = 0;
+	rk_ask(s->tab >= 0 && s->tab < rk_ntabs() ? s->tab : 0);
+}
+
+// bang huong dan tan thu (dung chung code, mode 2): mo tu dong "Huong dan"
+R4_FN void guide_open(void)
+{
+	rk_state* s = RK;
+	if (!s->init || s->mode != 2)
+	{
+		s->init = 1;
+		s->got = -1;
+		s->tab = 0;
+		s->mode = 2;
+	}
+	s->open = 1;
+	s->down = 0;
+	rk_ask(s->tab >= 0 && s->tab < rk_ntabs() ? s->tab : 0);
 }
 
 // message 114 (see top). Returns 1 when used.
@@ -3641,7 +3774,7 @@ R4_FN int rank_msg(char* msg)
 	rk_state* s = RK;
 	void* r;
 	int tab, n, i;
-	if (!msg || RK_AT(short, msg, 0x10) != RK_CMD || !(r = RK_AT(void*, msg, 0x18)))
+	if (!msg || (RK_AT(short, msg, 0x10) != RK_CMD && RK_AT(short, msg, 0x10) != RK_BOSS_CMD) || !(r = RK_AT(void*, msg, 0x18)))
 		return 0;
 	tab = vo_rbyte(r);
 	rk_clear();
@@ -3706,7 +3839,7 @@ static void rk_paint(void* g)
 	rk_pic_at(g, RK_DIM, 0, 0, sw, sh);
 	rk_pic_at(g, RK_FRAME, x0, y0, w, w * RK_ART_H / RK_ART_W);
 	rk_pic_at(g, RK_CLOSE, RK_X(1500), RK_Y(94), RK_P(96), RK_P(96));
-	for (i = 0; i < RK_TABS; i++)
+	for (i = 0; i < rk_ntabs(); i++)
 	{
 		int y = RK_TAB_Y(i), cy = RK_Y(y + 56), fh = f ? rk_fonth(f) : 10;
 		const rk_color* c = i == s->tab ? &rk_white : &rk_gold;
@@ -3817,7 +3950,7 @@ static void rk_tap(int px, int py)
 			rk_popopen(i);
 		return;
 	}
-	for (i = 0; i < RK_TABS; i++)
+	for (i = 0; i < rk_ntabs(); i++)
 		if (rk_in(px, py, RK_X(97), RK_Y(RK_TAB_Y(i)), RK_P(464), RK_P(112)))
 		{
 			rk_ask(i);
