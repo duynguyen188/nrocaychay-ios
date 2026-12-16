@@ -3195,7 +3195,7 @@ R4_FN int voice_action(int id)
 		r = vo_memory() ? vo_rec_start() : 0;
 		if (r <= 0) { if (!r) r4_dialog(r4_str(VO_MIC_ERR)); return 1; }
 		v->rec = 2; v->br = 0; v->start = r4_millis(); v->sec = -1;
-		r4_dialog(r4_str("\xc4\x90ang ghi \xc3\xa2m... m\xe1\xbb\x9f l\xe1\xba\xa1i n\xc3\xbat loa \xc4\x91\xe1\xbb\x83 g\xe1\xbb\xadi."));
+		r4_dialog(r4_str("\xc4\x90" "ang ghi \xc3\xa2m... m\xe1\xbb\x9f l\xe1\xba\xa1i n\xc3\xbat loa \xc4\x91\xe1\xbb\x83 g\xe1\xbb\xadi."));
 		return 1;
 	}
 	if (id == VO_REC_SEND) { vo_standalone_send(); return 1; }
