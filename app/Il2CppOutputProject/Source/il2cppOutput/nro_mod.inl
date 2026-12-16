@@ -229,6 +229,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void hy_etz_mBFA8F24A209A3A19CB99D1A3EE8A3EBE
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ig_ewm_m357F8D9186A836FF48A531E00D74F8F2911764D3 (ig_tFD610F0CCC5FBDF0BCA35F299D8C51F24B173F54* __this, int32_t ___0_a, int32_t ___1_b, fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___2_c, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void io_exc_m1CF034AFB74AA2D639BFB8F5F38593BF2ECF0A49 (fj_tD238E6F6C2861B63F9B4C46DDEEC716055EE19AC* ___0_a, int32_t ___1_b, int32_t ___2_c, int32_t ___3_d, int32_t ___4_e, int32_t ___5_f, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* iq_exg_m1CD416CEF8F6FEFFECA1FC75ED8AFF1483C02C9C (const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_dza_m2410431ABA104E8845EF5635AC7512FC70F35928 (ha_t123F82CE697135A54BDC07003C039B6D00A26877* __this, const RuntimeMethod* method);
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iq_eyt_m100539859BB22A7498C5050E7BB5B67C9CC23B11 (iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iq_exi_m6E4510A3A2CB1BA2C7D17FAC52A88C961819888A (iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iq_eyq_m5F1222259B806C9F18E855386CB8AC4686259F86 (iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5* __this, const RuntimeMethod* method);
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void jb__ctor_m4AB17D9D192B5AC85AE2C87D1513D727F2B23882 (jb_t651F47C07C9AE415A769F45484E2E11A29613AE5* __this, const RuntimeMethod* method);
@@ -1950,7 +1952,7 @@ bool nro_skip() { bool s = nro_skip_next != 0; nro_skip_next = 0; return s; }
 #define r4_iteminfo(h, i) ha_dxi_m9960E91B25A1EEFE1F682F240CC28DC0A823BDBE((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), (Item_tFAF77888D49883A321EB596A7D93CB5615D37E95*)(i), NULL)
 #define r4_boxtab(h) ha_dze_m253EB0F50CEAD26B6F1E94BAEA6886A3DEE8174D((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL)
 #define r4_closepanel(h) ha_eey_m2485442DBC60018D4EB92FDB38B8467BCB805920((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL)
-static int64_t nro_cldata[512];
+static int64_t nro_cldata[768];   // 0x1800 bytes (v60: shop.inc state at 0x1600)
 #define R4_CLONE_DATA nro_cldata
 #define ORIG_edr(h, g) (nro_skip_next = 1, ha_edr_m83E5E012F47F448DC97DC074722B8CBE131E4266((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NRO_G, NULL))
 #define ORIG_edq(h, g) (nro_skip_next = 1, ha_edq_mA9DE4F07E243CC87D89F9C951414262F87AFD851((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NRO_G, NULL))
@@ -2318,9 +2320,11 @@ static void cl_usedpaint(char* ha, void* g)
 	}
 	r4_listend(ha, g);
 }
+static int sh_header(char* ha, void* g);	// v60: thanh "Chon shop" (shop block, gan bang xep hang)
 R4_FN void clone_header(char* ha, void* g)	// ha.edr: the tabs; our list is drawn right after them
 {
-	ORIG_edr(ha, g);
+	if (!sh_header(ha, g))
+		ORIG_edr(ha, g);
 	if (cl_usedtab(ha))
 		cl_usedpaint(ha, g);
 }
@@ -4047,11 +4051,313 @@ static void rk_fake(void)
 }
 #endif
 
+// ---- v60: shop nhieu tab -> thanh "Chon shop" + bang "Danh sach shop" (copy cua reg4\shop.inc, dung chung PC/APK)
+#define sh_ejt(g, x, y, w, h, s) hk_ejt_mCA6CB3100C26D4B8C6B982D334B5CBF5CBCC5AE7(NRO_G, x, y, w, h, s, (bool)1, NULL)
+#define SH_OTHER_OPEN (RK->open)      // iOS: bang boss / huong dan la RK->mode
+#define ha_dza(h, m) ha_dza_m2410431ABA104E8845EF5635AC7512FC70F35928((ha_t123F82CE697135A54BDC07003C039B6D00A26877*)(h), NULL)
+#define iq_exg(m) ((void*)iq_exg_m1CD416CEF8F6FEFFECA1FC75ED8AFF1483C02C9C(NULL))
+#define iq_eyt(q, m) iq_eyt_m100539859BB22A7498C5050E7BB5B67C9CC23B11((iq_tD34ECD3492D90DD1E4F5253814DBFA5A4CD8CCB5*)(q), NULL)
+#define sh_concat(a, b) ((void*)String_Concat_m9E3155FB84015C823606188F53B47CB44C444991((String_t*)(a), (String_t*)(b), NULL))
+// v60: shop panel (ha type 1) with 2+ tabs: the row of tabs becomes one bar "<current shop>  [Chon shop v]".
+// Tapping the button opens a list "Danh sach shop" over the panel; a row switches the shop tab the same way the
+// game does it (ha.dys -> ha.dza). Drawing of the bar: hook of ha.edr (clone_header). The list is drawn last in
+// dk.bxt and takes the pointer in dk.bwd (like rank.inc). All positions are in the panel's own coordinates
+// (the translate of g while ha.edr runs is kept, so the list lines up with the panel).
+// ha: +0x14 X, +0x18 Y, +0x1c W, +0x20 H, +0x28 tab width, +0xc0 type, +0xc4 tab, +0xc8 first tab x,
+//     +0xd0 int[] last tab per type, +0xd8 string[][] tab names, +0x140 int[] row per tab, +0x230 row, +0x480 flag
+#ifndef sh_ejt
+#define sh_ejt(g, x, y, w, h, s) hk_ejt(g, x, y, w, h, s, 1, 0)   // PopUp.paintPopUp (style 0 = tab, 1 = chosen tab)
+#endif
+#ifndef SH_OTHER_OPEN
+#define SH_OTHER_OPEN (RK->open || BO->open)
+#endif
+typedef struct {
+	char* ha;                       // the shop panel seen in the last frame
+	int seen, live, open, down;     // seen: bar drawn in this frame; live: in the last frame
+	int tx, ty, x0, w, n, cur, h;   // translate of g, bar x / width, tabs, current tab, panel height
+	int gx, gw;                     // the game's own row of tabs (may be wider than the panel)
+} sh_state;
+#define SH ((sh_state*)((char*)R4_CLONE_DATA + 0x1600))   // 0x1600..0x177F (hd.inc is not used any more)
+typedef char sh_size_check[sizeof(sh_state) <= 0x180 ? 1 : -1];
+#define SH_Y 52
+#define SH_H 25
+#define SH_BTN_W 66
+#define SH_FONT_ON (*(void**)(R4_SF(fi) + 0xb8))     // font of the chosen tab
+#define SH_FONT_OFF (*(void**)(R4_SF(fi) + 0xd0))    // font of the other tabs
+#define SH_TITLE "Danh s\xc3\xa1" "ch shop"
+#define SH_BTN "Ch\xe1\xbb\x8dn shop"
+
+static int sh_tabs(char* ha)
+{
+	char* t = CL_AT(char*, ha, 0xd8);
+	return t ? CL_HA(t, 0x18) : 0;
+}
+static int sh_is(char* ha) { return ha && CL_HA(ha, 0xc0) == 1 && sh_tabs(ha) >= 2; }
+
+// name of tab i: line 1 + " " + line 2 (the game shows the two lines one above the other)
+static void* sh_name(char* ha, int i)
+{
+	char *t = CL_AT(char*, ha, 0xd8), *e, *a, *b;
+	if (!t || i < 0 || i >= CL_HA(t, 0x18) || !(e = CL_AT(char*, t, 0x20 + 8 * i)) || CL_HA(e, 0x18) < 1)
+		return 0;
+	a = CL_AT(char*, e, 0x20);
+	b = CL_HA(e, 0x18) > 1 ? CL_AT(char*, e, 0x28) : 0;
+	if (!b || CL_HA(b, 0x10) < 1)
+		return a;
+	if (!a || CL_HA(a, 0x10) < 1)
+		return b;
+	return sh_concat(sh_concat(a, r4_str(" ")), b);
+}
+
+static void sh_text(void* g, void* f, void* s, int x, int y, int align)
+{
+	if (f && s)
+		r4_label(f, g, s, x, y, align);
+}
+static int sh_fh(void* f) { return f ? rk_fonth(f) : 10; }
+
+// small arrow pointing down, its top row at (x, y), 7 wide
+static void sh_arrow(void* g, int x, int y)
+{
+	int k;
+	r4_color(g, 0x4a2a08);
+	for (k = 0; k < 4; k++)
+		r4_fill(g, x + k, y + k, 7 - 2 * k, 1);
+}
+// check mark ending at the right near (x, y)
+static void sh_check(void* g, int x, int y)
+{
+	int k;
+	r4_color(g, 0x157a1e);
+	for (k = 0; k < 4; k++)
+		r4_fill(g, x + k, y + k, 2, 2);
+	for (k = 0; k < 7; k++)
+		r4_fill(g, x + 3 + k, y + 3 - k, 2, 2);
+}
+static void sh_more(void* g, int x, int y)   // ">" mark
+{
+	int k;
+	r4_color(g, 0x5a3a10);
+	for (k = 0; k < 4; k++)
+	{
+		r4_fill(g, x + k, y + k, 2, 1);
+		r4_fill(g, x + k, y + 6 - k, 2, 1);
+	}
+}
+
+// the button "Chon shop" inside the bar
+static void sh_btn_rect(sh_state* s, int* bx, int* by, int* bw, int* bh)
+{
+	*bw = SH_BTN_W;
+	if (*bw > s->w / 2)
+		*bw = s->w / 2;
+	*bx = s->x0 + s->w - 2 - *bw - 2;
+	*by = SH_Y + 2;
+	*bh = SH_H - 4;
+}
+
+// the list: (x, y, w) + title height, row height and gap
+typedef struct { int x, y, w, h, th, rh, gap, top; } sh_geom;
+static void sh_list_geom(sh_state* s, sh_geom* q)
+{
+	int avail;
+	q->w = s->w - 12;
+	if (q->w < 120)
+		q->w = 120;
+	q->x = s->x0 + (s->w - q->w) / 2;
+	q->y = SH_Y + SH_H + 6;
+	q->th = 24;
+	q->gap = 3;
+	q->rh = 26;
+	avail = s->h - 18 - q->y - q->th - 14;
+	if (s->n > 0 && s->n * (q->rh + q->gap) > avail)
+	{
+		q->rh = avail / s->n - q->gap;
+		if (q->rh < 14)
+			q->rh = 14;
+	}
+	q->top = q->y + q->th + 8;
+	q->h = q->top - q->y + s->n * (q->rh + q->gap) + 4;
+}
+
+// ha.edr for a shop: the bar instead of the tabs, then the line under it (as the game draws after its tabs)
+static int sh_header(char* ha, void* g)
+{
+	sh_state* s = SH;
+	int bx, by, bw, bh, fh;
+	void* f;
+	if (!sh_is(ha) || !g)
+		return 0;
+	if (s->ha != ha)
+	{
+		s->ha = ha;
+		s->open = 0;
+		s->down = 0;
+	}
+	s->seen = 1;
+	s->tx = R4_TX(g); s->ty = R4_TY(g);
+	s->n = sh_tabs(ha);
+	s->cur = CL_HA(ha, 0xc4);
+	s->gx = CL_HA(ha, 0xc8);
+	s->gw = CL_HA(ha, 0x28) * s->n;
+	s->x0 = 3;                                   // v60b: the bar fits the panel (the game's tabs can be wider)
+	s->w = CL_HA(ha, 0x1c) - 6;
+	s->h = CL_HA(ha, 0x20);
+	sh_ejt(g, s->x0, SH_Y, s->w - 1, SH_H, 1);
+	f = SH_FONT_ON;
+	fh = sh_fh(f);
+	sh_text(g, f, sh_name(ha, s->cur), s->x0 + 8, SH_Y + (SH_H - fh) / 2, 0);
+	sh_btn_rect(s, &bx, &by, &bw, &bh);
+	sh_ejt(g, bx, by, bw, bh, s->open ? 1 : 0);
+	f = SH_FONT_OFF;
+	fh = sh_fh(f);
+	sh_text(g, f, r4_str(SH_BTN), bx + (bw - 9) / 2, by + (bh - fh) / 2, 2);
+	sh_arrow(g, bx + bw - 12, by + bh / 2 - 1);
+	r4_color(g, 0xce5e0c);
+	r4_fill(g, 1, 0x4e, CL_HA(ha, 0x1c) - 2, 1);
+	return 1;
+}
+
+// list over the panel, drawn last in dk.bxt
+static void sh_paint(void* g)
+{
+	sh_state* s = SH;
+	sh_geom q;
+	int i, fh, cx;
+	void *on = SH_FONT_ON, *off = SH_FONT_OFF;
+	if (!s->open || !s->live || !s->ha)
+		return;
+	r4_move(g, -R4_TX(g), -R4_TY(g));
+	r4_clip(g, RK_SW, RK_SH);
+	r4_move(g, s->tx, s->ty);
+	sh_list_geom(s, &q);
+	r4_frame(g, q.x, q.y, q.w, q.h);
+	sh_ejt(g, q.x + 4, q.y + 4, q.w - 8, q.th, 1);
+	fh = sh_fh(on);
+	sh_text(g, on, r4_str(SH_TITLE), q.x + q.w / 2, q.y + 4 + (q.th - fh) / 2, 2);
+	cx = q.x + q.w - 4 - q.th;                       // close button "X" at the right of the title
+	sh_ejt(g, cx + 2, q.y + 6, q.th - 4, q.th - 4, 0);
+	fh = sh_fh(off);
+	sh_text(g, off, r4_str("X"), cx + q.th / 2, q.y + 6 + (q.th - 4 - fh) / 2, 2);
+	for (i = 0; i < s->n; i++)
+	{
+		int ry = q.top + i * (q.rh + q.gap), on_ = i == s->cur;
+		void* f = on_ ? on : off;
+		sh_ejt(g, q.x + 6, ry, q.w - 12, q.rh, on_ ? 1 : 0);
+		fh = sh_fh(f);
+		sh_text(g, f, sh_name(s->ha, i), q.x + 16, ry + (q.rh - fh) / 2, 0);
+		if (on_)
+			sh_check(g, q.x + q.w - 30, ry + q.rh / 2 - 1);
+		else
+			sh_more(g, q.x + q.w - 24, ry + q.rh / 2 - 3);
+	}
+}
+
+// switch the shop tab like ha.dys does after a tap on a tab
+static void sh_select(int k)
+{
+	sh_state* s = SH;
+	char *ha = s->ha, *a;
+	int type;
+	void* iq;
+	if (!ha || k < 0 || k >= sh_tabs(ha) || k == CL_HA(ha, 0xc4))
+		return;
+	type = CL_HA(ha, 0xc0);
+	CL_HA(ha, 0xc4) = k;
+	a = CL_AT(char*, ha, 0xd0);
+	if (a && type >= 0 && type < CL_HA(a, 0x18))
+		CL_HA(a, 0x20 + 4 * type) = k;
+	ha[0x480] = 0;
+	if ((iq = iq_exg(0)) != 0)
+		iq_eyt(iq, 0);
+	ha_dza(ha, 0);
+	a = CL_AT(char*, ha, 0x140);
+	if (a && k < CL_HA(a, 0x18))
+		CL_HA(ha, 0x230) = CL_HA(a, 0x20 + 4 * k);
+	s->cur = k;
+}
+
+// before the game's input: a press on the bar never reaches the game's tabs; while the list is open it takes all
+static void sh_input(void)
+{
+	sh_state* s = SH;
+	char* dk = R4_SF(dk);
+	int px, py, pressed = dk[0x49], held = dk[0x48], released = dk[0x4a], bx, by, bw, bh, i;
+	sh_geom q;
+	if (!s->live || !s->ha)
+	{
+		s->open = 0;
+		s->down = 0;
+		return;
+	}
+	px = RK_AT(int, dk, 0x4c) - s->tx;
+	py = RK_AT(int, dk, 0x50) - s->ty;
+	if (!s->open)
+	{
+		if (!rk_in(px, py, s->x0, SH_Y, s->w, SH_H) && !rk_in(px, py, s->gx, SH_Y, s->gw, SH_H))
+		{
+			if (released)
+				s->down = 0;
+			return;
+		}
+		sh_btn_rect(s, &bx, &by, &bw, &bh);
+		if (pressed)
+			s->down = 1;
+		if (released)
+		{
+			if (s->down && rk_in(px, py, bx - 4, SH_Y, bw + 8, SH_H))
+				s->open = 1;
+			s->down = 0;
+		}
+		if (pressed || held || released)
+			bxh_clearkeys();
+		return;
+	}
+	if (pressed)
+		s->down = 1;
+	if (released && s->down)
+	{
+		s->down = 0;
+		sh_list_geom(s, &q);
+		if (rk_in(px, py, q.x + q.w - 4 - q.th, q.y, q.th + 4, q.th + 6) || !rk_in(px, py, q.x, q.y, q.w, q.h))
+			s->open = 0;
+		else
+			for (i = 0; i < s->n; i++)
+				if (rk_in(px, py, q.x + 6, q.top + i * (q.rh + q.gap), q.w - 12, q.rh))
+				{
+					sh_select(i);
+					s->open = 0;
+					break;
+				}
+	}
+	bxh_clearkeys();
+}
+
+R4_FN void shop_after_bxt(void* g)
+{
+	sh_state* s = SH;
+	s->live = s->seen;
+	s->seen = 0;
+	if (!s->live)
+		s->open = 0;
+	if (SH_OTHER_OPEN)
+		return;
+	sh_paint(g);
+}
+R4_FN void shop_pre(void)
+{
+	if (SH_OTHER_OPEN)
+		return;
+	sh_input();
+}
+
+
 // iOS: called at the end of dk.bxt (the C++ of the game is edited, no trampoline)
 R4_FN void rank_after_bxt(void* g)
 {
 	if (RK->open)
 		rk_paint(g);
+	shop_after_bxt(g);	// v60
 }
 #ifndef RK_NO_BXT
 extern void T_bxt(V, V, V);
@@ -4064,6 +4370,7 @@ R4_FN void rank_bxt(V dk, V g, V m)
 // before the game's input update (phones: called by the gear hook of dk.bwd)
 R4_FN void rank_pre(void)
 {
+	shop_pre();	// v60 (tu bo qua khi RK dang mo)
 #ifdef RK_FAKE
 	rk_fake();
 #endif
