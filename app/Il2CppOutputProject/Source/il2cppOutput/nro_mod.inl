@@ -3599,11 +3599,22 @@ static const char* rk_label(int i, int line)
 	return 0;
 }
 
+// texture goc con song? (UnityEngine.Object.m_CachedPtr o +0x10; t+0x10 la Texture, xem rk_filter).
+// Unity co the giai phong texture khi dong bang (vd xem xep hang roi mo boss/huong dan) nhung vo C# van con
+// ("fake null") -> con tro khac 0 -> truoc day khong nap lai -> mat het khung. Giong ban sua PC (rank.inc).
+static int rk_texok(void* t)
+{
+	void* tex = t ? *(void**)((char*)t + 0x10) : 0;
+	return tex && *(void**)((char*)tex + 0x10);
+}
+
 // pictures are kept alive by GC handles (the state page is not seen by the garbage collector)
 static void* rk_pic(int k)
 {
 	rk_state* s = RK;
 	void* t = s->pic[k] ? il2cpp_gchandle_get_target(s->pic[k]) : 0;
+	if (t && !rk_texok(t))          // anh da bi Unity giai phong -> nap lai
+		t = 0;
 	if (!t)
 	{
 		char p[24] = "/body/", * q = p + 6;
@@ -3615,6 +3626,8 @@ static void* rk_pic(int k)
 			*q++ = (char)('0' + id / d % 10);
 		q[0] = '.'; q[1] = 'p'; q[2] = 'n'; q[3] = 'g'; q[4] = 0;
 		t = bxh_load(r4_str(p));
+		if (t && !rk_texok(t))      // khong goi rk_filter len texture chet; thu lai sau
+			t = 0;
 		if (t)
 			rk_filter(t);               // smooth scaling (the pictures are drawn smaller or larger than they are)
 		if (s->pic[k])
