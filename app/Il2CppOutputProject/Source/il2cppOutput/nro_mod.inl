@@ -1979,6 +1979,45 @@ static int64_t nro_cldata[768];   // 0x1800 bytes (v60: shop.inc state at 0x1600
 enum { CL_PUT = 2091, CL_USE, CL_TAKE, CL_AUTO, CL_CTAKE, CL_CBAG };
 #define CL_PET (*(char**)(R4_SF(bo) + 0xb0))
 
+// ---- NEN XANH cho item dang auto ("Them vao AutoItem"), giong PC/APK (clone.inc edh_hook):
+// fu.pso (static +0x78) = List<ItemAuto{int iconID; int id}>; o la auto khi template(+0x18).id(+0x10) va .iconID(+0x32) trung.
+// Goi o dau ha.edh(g,item,x,y,w,h): to kin phan trong o (x+1,y+1,w-2,h-2) truoc khi ve cham option + icon.
+static int r4_is_auto(char* item)
+{
+	char *tpl, *lst, *arr;
+	int n, k, id, icon;
+	if (!item)
+		return 0;
+	tpl = CL_AT(char*, item, 0x18);
+	if (!tpl)
+		return 0;
+	id = CL_AT(short, tpl, 0x10);
+	icon = CL_AT(short, tpl, 0x32);
+	lst = (char*)((fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_StaticFields*)R4_SF(fu))->___pso;
+	if (!lst)
+		return 0;
+	n = CL_AT(int, lst, 0x18);
+	arr = CL_AT(char*, lst, 0x10);
+	if (!arr)
+		return 0;
+	for (k = 0; k < n; k++)
+	{
+		char* ia = arr + 0x20 + 8 * k;
+		if (CL_AT(int, ia, 4) == id && CL_AT(int, ia, 0) == icon)
+			return 1;
+	}
+	return 0;
+}
+
+IL2CPP_EXTERN_C void nro_edh_autobg(void* g, void* item, int32_t x, int32_t y, int32_t w, int32_t h)
+{
+	if (g && r4_is_auto((char*)item))
+	{
+		r4_color(g, 0x2fa82f);
+		r4_fill(g, x + 1, y + 1, w - 2, h - 2);
+	}
+}
+
 static int cl_index(char* arr, char* item)
 {
 	int n, k;

@@ -150,6 +150,7 @@ IL2CPP_EXTERN_C void clone_paint(char* ha, void* g, unsigned char second);
 IL2CPP_EXTERN_C void clone_hide(char* ha);
 IL2CPP_EXTERN_C void clone_header(char* ha, void* g);
 IL2CPP_EXTERN_C void clone_bagtab(char* ha, void* g);
+IL2CPP_EXTERN_C void nro_edh_autobg(void* g, void* item, int32_t x, int32_t y, int32_t w, int32_t h);
 IL2CPP_EXTERN_C void clone_efe(char* ha);
 IL2CPP_EXTERN_C void menu_cpb(char* menu, void* vec, int b);
 IL2CPP_EXTERN_C void clone_efu(char* ha);

@@ -43700,6 +43700,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ha_edh_mDEEF86A026144EF9A87A4379D5303930
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ha_t123F82CE697135A54BDC07003C039B6D00A26877_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	nro_edh_autobg(___0_a, ___1_b, ___2_c, ___3_d, ___4_e, ___5_f);
 	int32_t V_0 = 0;
 	dwU5BU5D_tD96CFE947B1C92F7855C105E3AEC606ACAD93277* V_1 = NULL;
 	int32_t V_2 = 0;
