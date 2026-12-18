@@ -1982,9 +1982,14 @@ enum { CL_PUT = 2091, CL_USE, CL_TAKE, CL_AUTO, CL_CTAKE, CL_CBAG };
 // ---- NEN XANH cho item dang auto ("Them vao AutoItem"), giong PC/APK (clone.inc edh_hook):
 // fu.pso (static +0x78) = List<ItemAuto{int iconID; int id}>; o la auto khi template(+0x18).id(+0x10) va .iconID(+0x32) trung.
 // Goi o dau ha.edh(g,item,x,y,w,h): to kin phan trong o (x+1,y+1,w-2,h-2) truoc khi ve cham option + icon.
+// v62: hanh trang / ruong BAN SAO dung danh sach auto RIENG cua ban sao (tin 111 loai 5), khong dung fu.pso cua nguoi choi.
+#define CL_PAINTCLONE (((unsigned char*)R4_CLONE_DATA)[0xF7F])
+#define CL_AUTON (((unsigned char*)R4_CLONE_DATA)[0xF80])
+#define CL_AUTOIDS ((short*)((char*)R4_CLONE_DATA + 0xF82))
+#define CL_AUTOMAX 62
 static int r4_is_auto(char* item)
 {
-	char *tpl, *lst, *arr;
+	char *tpl, *lst, *arr, *h;
 	int n, k, id, icon;
 	if (!item)
 		return 0;
@@ -1993,6 +1998,16 @@ static int r4_is_auto(char* item)
 		return 0;
 	id = CL_AT(short, tpl, 0x10);
 	icon = CL_AT(short, tpl, 0x32);
+	h = MTV_HA;
+	// hanh trang ban sao, hoac tab "Ruong" (tab 0) cua bang ruong (type 2) dang mo ruong ban sao (0x225 == 3)
+	if (CL_PAINTCLONE || (h && h[0x10] && (unsigned char)h[0x225] == 3 && CL_AT(int, h, 0xc0) == 2 && CL_AT(int, h, 0xc4) == 0))
+	{
+		n = CL_AUTON > CL_AUTOMAX ? CL_AUTOMAX : CL_AUTON;
+		for (k = 0; k < n; k++)
+			if (CL_AUTOIDS[k] == id)
+				return 1;
+		return 0;
+	}
 	lst = (char*)((fu_t237CD959C086F54362DEECFDAC6FE2F08CF90B7F_StaticFields*)R4_SF(fu))->___pso;
 	if (!lst)
 		return 0;
@@ -2623,7 +2638,9 @@ R4_FN void clone_paint(char* ha, void* g, unsigned char second)	// ha.dzy
 	cl_prepare(ha);
 	cl_begin(ha);
 	cl_swap();
+	CL_PAINTCLONE = 1;
 	r4_bagpaint(ha, g);
+	CL_PAINTCLONE = 0;
 	cl_swap();
 	cl_end(ha);
 }
@@ -2643,6 +2660,19 @@ R4_FN void clone_msg(void* cb, char* msg)	// entry of the message handler
 	if (k == 4)
 	{
 		CL_JUNKSTATE = r4_readbyte(CL_AT(void*, msg, 0x18)) ? 2 : 1;
+		return;
+	}
+	if (k == 5)		// danh sach id vat pham ban sao dang bat auto
+	{
+		int i, cnt = r4_readbyte(CL_AT(void*, msg, 0x18)) & 255, hi;
+		for (i = 0; i < cnt; i++)
+		{
+			hi = r4_readbyte(CL_AT(void*, msg, 0x18)) & 255;
+			hi = hi << 8 | (r4_readbyte(CL_AT(void*, msg, 0x18)) & 255);
+			if (i < CL_AUTOMAX)
+				CL_AUTOIDS[i] = (short)hi;
+		}
+		CL_AUTON = (unsigned char)(cnt > CL_AUTOMAX ? CL_AUTOMAX : cnt);
 		return;
 	}
 	if (!(pet = CL_PET))
